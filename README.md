@@ -8,7 +8,8 @@ Hand-written static HTML, CSS and JavaScript. No frontend framework or bundler i
 - `assets/merchant-system.css` and `assets/merchant-pages.css`: shared visual system.
 - `TYPOGRAPHY.md`: Manrope sizes, weights, spacing and usage guidelines.
 - `api/signup.js` and `api/partner.js`: existing production form endpoints.
-- Root policy/SMS pages: shared corporate documents and disclosures.
+- `privacy/` and `terms/`: shared corporate policy pages.
+- The texting pages (`sms-disclosure`, `sms-signup`, `sms-consent-form`) and the texting section of the Terms were taken down on 2026-11-20 until texting is ready. Restore them from git history (the commit that removed them).
 
 ## Local preview
 

@@ -1,12 +1,17 @@
-// sleetpos.com pages must not mention texting while texting is off (owner, 2026-11-20).
-// The legal pages (privacy, terms, sms-*) are on sleetsystems.com and are left to the owner.
+// The public pages must not mention texting while texting is off (owner, 2026-11-20:
+// "come down until ready"). When texting is ready, restore the texting pages from git history
+// and change this test with them.
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const PAGES = ['product/index.html', ...['book', 'features', 'partnerships', 'signup', 'support', 'websites', 'store-signage'].map(p => `product/${p}/index.html`)];
+const PAGES = ['index.html', 'terms/index.html', 'product/index.html', ...['book', 'features', 'partnerships', 'signup', 'support', 'websites', 'store-signage'].map(p => `product/${p}/index.html`)];
+// The Privacy Policy still describes texting data (consent records may exist), so it is only
+// checked for links to the taken-down texting pages.
+const LINK_ONLY = ['privacy/index.html'];
+const TAKEN_DOWN = ['sms-disclosure', 'sms-signup', 'sms-consent-form'];
 // Texting wording only: a bare "text" (as in "easy-to-read text") is fine.
 const TEXTING = /\btexts\b|\btext(ed|ing)\b|\btext[- ]messag|\b(a|by|via) text\b|\bSMS\b|\bMMS\b|message and data rates|\breply stop\b/i;
 const TEXTING_LINK = /href\s*=\s*["'][^"']*\/sms-/i;
@@ -38,6 +43,17 @@ for (const name of PAGES) {
     assert.doesNotMatch(html, TEXTING_LINK, `${name} links a texting page`);
   });
 }
+
+for (const name of LINK_ONLY) {
+  test(`${name} does not link a texting page`, () => {
+    assert.doesNotMatch(fs.readFileSync(path.join(root, name), 'utf8'), TEXTING_LINK, name);
+  });
+}
+
+test('the texting pages stay down until texting is ready', () => {
+  for (const dir of TAKEN_DOWN) assert.equal(fs.existsSync(path.join(root, dir)), false, dir);
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8'), /\/sms-/, 'sitemap.xml');
+});
 
 test('the check catches the wording it is meant to catch', () => {
   for (const html of [

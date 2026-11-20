@@ -95,7 +95,7 @@ test('a failed animation falls back to a still without an image retry loop', () 
 
 test('the public entry pages all use the non-blocking opening script', () => {
   const root = path.join(__dirname, '..');
-  const pages = ['index.html', ...['book','features','partnerships','signup','support','websites','store-signage'].map(p => `product/${p}/index.html`), 'product/index.html', ...['privacy','terms','sms-disclosure','sms-signup','sms-consent-form'].map(p => `${p}/index.html`)];
+  const pages = ['index.html', ...['book','features','partnerships','signup','support','websites','store-signage'].map(p => `product/${p}/index.html`), 'product/index.html', ...['privacy','terms'].map(p => `${p}/index.html`)];
   for (const name of pages) {
     const html = fs.readFileSync(path.join(root, name), 'utf8');
     assert.equal((html.match(/<script async src="\/assets\/sleet-opening.js"><\/script>/g) || []).length, 1, name);
