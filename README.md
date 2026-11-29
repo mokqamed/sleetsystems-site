@@ -9,7 +9,7 @@ Hand-written static HTML, CSS and JavaScript. No frontend framework or bundler i
 - `TYPOGRAPHY.md`: Manrope sizes, weights, spacing and usage guidelines.
 - `api/signup.js` and `api/partner.js`: existing production form endpoints.
 - `privacy/` and `terms/`: shared corporate policy pages.
-- The texting pages (`sms-disclosure`, `sms-signup`, `sms-consent-form`) and the texting section of the Terms were taken down on 2026-11-20 until texting is ready. Restore them from git history (the commit that removed them).
+- `sms-disclosure/`, `sms-consent-form/` and the SMS section of `terms/` describe Sleet Systems account and service alerts for merchant contacts. Restored on 2026-11-29 for registration review, with a clear notice that alerts are not active. The consent form is printable paper evidence, with an unchecked choice and signature/date lines; it does not submit or save consent online. `/sms-signup` redirects to it. These pages do not enroll shoppers in independent merchants' programs or enable SMS delivery.
 
 ## Local preview
 
@@ -31,7 +31,7 @@ The root `vercel.json` redirects company-domain product links to `www.sleetpos.c
 
 The merchant website and matching dashboard auth styles are a coordinated release. Review proofs and verification records are in `../../Design/review/merchant-website-2026-10-06/`. The dashboard auth source is maintained in its own repository. Pushing `main` deploys each project through its existing Vercel integration; verify both production domains and the proxied merchant routes after release.
 
-Preserve form request contracts and authentication behavior while editing visuals. Use the typography guide rather than introducing page-local font stacks. Policy text has not changed in this revision; if it is changed later, synchronize the corresponding app legal documents.
+Preserve form request contracts and authentication behavior while editing visuals. Use the typography guide rather than introducing page-local font stacks. The SMS program terms changed on 2026-11-29; app links to the canonical brand-site policies receive the update. Keep any separately served legal copies synchronized before enabling texting.
 
 ## First-visit opening
 

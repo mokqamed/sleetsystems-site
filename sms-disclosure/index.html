@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="/assets/sleet-opening.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18447036836"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18447036836');
+</script>
+<!-- Event snippet for Contact conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Optional Sleet Systems account and service text alerts: consent, frequency, costs, help and cancellation." />
+<title>SMS Messaging Disclosure — Sleet Systems</title>
+<link rel="canonical" href="https://sleetsystems.com/sms-disclosure" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: #0f172a;
+    line-height: 1.6;
+    background: #ffffff;
+  }
+  .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+  .container-narrow { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: saturate(180%) blur(12px);
+    -webkit-backdrop-filter: saturate(180%) blur(12px);
+    border-bottom: 1px solid #e2e8f0;
+    transition: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  header.nav-hidden { transform: translateY(-100%); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { display: flex; align-items: center; text-decoration: none; }
+  .logo img { height: 34px; width: auto; display: block; }
+  .nav-links { display: flex; gap: 8px; align-items: center; list-style: none; }
+  .nav-links li { position: relative; }
+  .nav-top {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: #475569; text-decoration: none; font-weight: 500; font-size: 14.5px;
+    padding: 10px 12px; border-radius: 8px;
+    position: relative;
+    transition: color 0.18s ease;
+  }
+  .nav-top::after {
+    content: "";
+    position: absolute;
+    left: 12px; right: 12px; bottom: 4px;
+    height: 2px;
+    background: #60a5fa;
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.22s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  li:hover > .nav-top, .nav-top:focus-visible { color: #0f172a; }
+  li:hover > .nav-top::after, .nav-top:focus-visible::after { transform: scaleX(1); }
+  .nav-cta {
+    background: #2563eb; color: #ffffff !important; padding: 9px 16px;
+    border-radius: 8px; font-weight: 600 !important; font-size: 14.5px;
+    text-decoration: none;
+    display: inline-block;
+    margin-left: 10px;
+    transition: background 0.15s ease, transform 0.15s ease;
+  }
+  .nav-cta:hover { background: #1d4ed8; transform: translateY(-1px); }
+
+  .page-intro {
+    background: #060a14;
+    color: #ffffff;
+    padding: 64px 0 56px;
+  }
+  .page-eyebrow {
+    color: #60a5fa; font-weight: 600; font-size: 14px;
+    letter-spacing: 0.05em; text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .page-intro h1 {
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 800; letter-spacing: -0.03em; line-height: 1.08;
+    margin-bottom: 12px;
+  }
+  .page-intro .effective-date { font-size: 14.5px; color: #94a3b8; }
+
+  .legal-body { background: #ffffff; padding: 56px 0 80px; }
+  .legal-body h2 {
+    font-size: 20px; font-weight: 800; letter-spacing: -0.01em;
+    color: #0f172a;
+    margin: 36px 0 10px;
+  }
+  .legal-body p, .legal-body li { font-size: 15.5px; color: #334155; line-height: 1.75; }
+  .legal-body p { margin-bottom: 12px; }
+  .legal-body ul { padding-left: 22px; margin-bottom: 14px; }
+  .legal-body li { margin-bottom: 5px; }
+  .legal-body a { color: #2563eb; text-decoration: none; font-weight: 500; }
+  .legal-body a:hover { text-decoration: underline; }
+  .legal-nav {
+    margin-top: 44px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 14.5px; color: #64748b;
+  }
+  .legal-nav .current { font-weight: 700; color: #0f172a; }
+
+  footer {
+    background: #060a14;
+    color: #94a3b8;
+    padding: 36px 0;
+    font-size: 14px;
+  }
+  .footer-logo { display: inline-block; margin-bottom: 18px; }
+  .footer-logo img { height: 30px; width: auto; display: block; }
+  .footer-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  footer a { color: #cbd5e1; text-decoration: none; margin-left: 18px; }
+  footer a:hover { color: #ffffff; }
+  footer .footer-logo { margin-left: 0; }
+
+  @media (max-width: 860px) {
+    .nav-links li:not(:nth-last-child(-n+2)) { display: none; }
+    .logo img { height: 27px; }
+    .nav-top { padding: 10px 8px; font-size: 14px; }
+    .nav-cta { margin-left: 4px; padding: 8px 13px; font-size: 14px; }
+    .page-intro { padding: 44px 0 40px; }
+    .legal-body { padding: 40px 0 56px; }
+  }
+</style>
+<meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="stylesheet" href="/assets/merchant-documents.css" />
+<link rel="stylesheet" href="/assets/brand.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav class="nav">
+      <a href="/" class="logo">
+        <span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/#product" class="nav-top">Product</a></li>
+        <li><a href="/features/" class="nav-top">Features</a></li>
+        <li><a href="/partnerships/" class="nav-top">Partnerships</a></li>
+        <li><a href="/support" class="nav-top">Support</a></li>
+        <li><a href="https://sleetpos.com/login" class="nav-top">Log in</a></li>
+        <li><a href="/signup/" class="nav-cta">Sign up</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="page-intro">
+  <div class="container-narrow">
+    <div class="page-eyebrow">Legal</div>
+    <h1>SMS Messaging Disclosure</h1>
+    <p class="effective-date">Effective: April 30, 2026 · Updated: November 29, 2026</p>
+  </div>
+</div>
+
+<section class="legal-body">
+  <div class="container-narrow">
+    <h2>Who this program is for</h2>
+    <p><strong>Program: Sleet Systems account and service alerts (SleetPOS).</strong> Sleet Systems Inc sends these messages to merchant owners and authorized business contacts about their own SleetPOS account and service.</p>
+    <p><strong>Text alerts are not active yet.</strong> These pages are available for review. Viewing a page does not sign you up.</p>
+
+    <h2>What you can choose to receive</h2>
+    <p>Account and service notices, such as billing confirmations, scheduled maintenance, outage alerts and software update notices. Message frequency varies. Recurring messages may be sent using automated technology. <strong>Message and data rates may apply.</strong> Sleet Systems does not charge recipients a separate fee for these account alerts.</p>
+
+    <h2>Optional consent</h2>
+    <p>When enrollment opens, the <a href="https://sleetsystems.com/sms-consent-form">printable consent form</a> is provided separately with your Sleet Systems service agreement. To choose texts, check the blank box, enter your mobile number, and sign and date the form. Leave it blank to decline. <strong>Consent is not a condition of purchasing or using SleetPOS.</strong> A confirmation text will identify the program after enrollment is recorded.</p>
+    <p>This is a paper consent process. This website does not collect a mobile number or submit a text enrollment.</p>
+
+    <h2>Cancel or get help</h2>
+    <p><strong>Reply STOP to cancel.</strong> You may receive one opt-out confirmation, then no further program messages unless you opt in again. <strong>Reply HELP for help</strong> or email <a href="mailto:support@sleetsystems.com">support@sleetsystems.com</a>. Contact support if your mobile number changes.</p>
+
+    <h2>Independent merchant messages</h2>
+    <p>This consent covers Sleet Systems account alerts only. It does not enroll shoppers in a store's receipts, loyalty messages or promotions. Requesting a receipt does not provide marketing consent. Each merchant's marketing program requires its own consent.</p>
+
+    <h2>Privacy and delivery</h2>
+    <p>Mobile information and SMS opt-in data are not shared with third parties or affiliates for marketing or promotional purposes. See our <a href="https://sleetsystems.com/privacy">Privacy Policy</a> for how information is handled.</p>
+    <p>Carriers are not liable for delayed or undelivered messages. Delivery is not guaranteed and may not be available on every carrier. Full program terms appear in the <a href="https://sleetsystems.com/terms#sms">Terms of Service</a>.</p>
+
+    <div class="legal-nav">
+      <a href="/privacy">Privacy Policy</a> ·
+      <a href="https://sleetsystems.com/terms">Terms of Service</a> ·
+      <span class="current">SMS Messaging Disclosure</span> ·
+      <a href="https://sleetsystems.com/sms-consent-form">Text Consent Form</a>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <a href="/" class="footer-logo"><span class="sleet-wordmark sleet-wordmark-inverse" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
+    <div class="footer-row">
+      <span>© 2026 Sleet Systems Inc. All rights reserved.</span>
+      <span>
+        <a href="/">Home</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var header = document.querySelector("header");
+    var lastY = window.scrollY;
+    var ticking = false;
+    window.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        var y = window.scrollY;
+        if (y > lastY && y > 90) header.classList.add("nav-hidden");
+        else if (y < lastY) header.classList.remove("nav-hidden");
+        lastY = y;
+        ticking = false;
+      });
+    }, { passive: true });
+  })();
+</script>
+</body>
+</html>
