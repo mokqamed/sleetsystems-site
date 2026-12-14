@@ -1,0 +1,267 @@
+/* Policy pages only. Keep the site's white navigation separate from the reading column. */
+body {
+  -webkit-font-smoothing: antialiased;
+  /* Keep the lettered clauses in Manrope, including (c). */
+  font-variant-ligatures: no-common-ligatures;
+}
+.page-intro,
+.legal-body,
+footer {
+  color: #0c2132;
+}
+.page-intro {
+  background: #ffffff;
+}
+.page-intro .container-narrow {
+  position: relative;
+  padding: 76px 188px 52px 24px;
+}
+.page-intro .container-narrow::after {
+  content: "";
+  position: absolute;
+  right: 24px;
+  bottom: 0;
+  left: 24px;
+  height: 1px;
+  background: #dce3e8;
+}
+.page-eyebrow {
+  color: #016eb1;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+}
+.page-intro h1 {
+  margin: 12px 0 18px;
+  font-size: clamp(36px, 5.85vw, 52px);
+  font-weight: 620;
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+  color: #0c2132;
+  text-wrap: balance;
+}
+.page-intro .effective-date {
+  margin: 0;
+  color: #506275;
+  font-size: 15px;
+  line-height: 1.6;
+  text-wrap: balance;
+}
+
+/* Letterhead made with the site's own mark. The decorative sheets add no text or tab stops. */
+.page-eyebrow::before,
+.page-eyebrow::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 51px;
+  width: 100px;
+  height: 126px;
+  border-radius: 10px;
+  pointer-events: none;
+}
+.page-eyebrow::before {
+  transform: translate(11px, -43%) rotate(13deg);
+  background: linear-gradient(145deg, #e1f5ff, #b7e3fa 56%, #89c9ef);
+  box-shadow: inset 0 0 0 1px #016eb11a, 0 10px 22px -8px #0b58883d;
+}
+.page-eyebrow::after {
+  transform: translate(-8px, -49%) rotate(-8deg);
+  background:
+    url("/assets/sleet-mark.png") 16px 16px / 23px auto no-repeat,
+    linear-gradient(#88aabe, #88aabe) 16px 54px / 41px 4px no-repeat,
+    linear-gradient(#c0d3e0, #c0d3e0) 16px 69px / 68px 3px no-repeat,
+    linear-gradient(#c0d3e0, #c0d3e0) 16px 79px / 68px 3px no-repeat,
+    linear-gradient(#c0d3e0, #c0d3e0) 16px 89px / 51px 3px no-repeat,
+    linear-gradient(145deg, #ffffff 30%, #edf6fc);
+  box-shadow: inset 0 0 0 1px #0c456117, inset 0 -3px 3px #b8cee44d,
+    0 3px 5px #1b52631a, 0 12px 24px -9px #14537942;
+}
+
+.legal-body {
+  padding: 40px 0 80px;
+  background: #ffffff;
+}
+.legal-body h2 {
+  margin: 36px 0 12px;
+  color: #0c2132;
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.legal-body .container-narrow > h2:first-child {
+  margin-top: 0;
+}
+.legal-body p,
+.legal-body li {
+  font-size: 16.5px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: #0c2132;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.legal-body p {
+  margin: 0 0 14px;
+}
+.legal-body ul {
+  padding-left: 23px;
+  margin: 0 0 14px;
+}
+.legal-body li {
+  margin-bottom: 8px;
+}
+.legal-body li::marker {
+  color: #506275;
+}
+.legal-body li > ul {
+  margin: 8px 0 0;
+}
+.legal-body a {
+  color: #016eb1;
+  font-weight: 550;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.legal-body a:hover,
+.legal-body a:focus-visible {
+  color: #0c2132;
+}
+.legal-body section,
+.legal-body h2 {
+  scroll-margin-top: 84px;
+}
+.legal-nav {
+  margin-top: 44px;
+  padding-top: 22px;
+  border-top: 1px solid #dce3e8;
+  line-height: 1.8;
+  font-size: 14.5px;
+  color: #506275;
+}
+.legal-nav .current {
+  font-weight: 700;
+  color: #0c2132;
+}
+footer {
+  background: #f3f6f8;
+  border-top: 1px solid #dce3e8;
+  color: #506275;
+  padding: 40px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 18px;
+  text-decoration: none;
+}
+footer .sleet-wordmark {
+  color: #0c2132;
+}
+.footer-row,
+.footer-row > span:last-child {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+}
+.footer-row {
+  justify-content: space-between;
+}
+footer .footer-row button[data-cookie-choices] {
+  margin-left: 0;
+  color: #0c2132;
+}
+.footer-row a {
+  color: #0c2132;
+  font-weight: 550;
+  text-decoration: none;
+}
+.footer-row a:hover,
+.footer-row a:focus-visible {
+  color: #016eb1;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legal-body a:focus-visible,
+footer a:focus-visible {
+  outline: 2px solid #016eb1;
+  outline-offset: 4px;
+}
+
+@media (max-width: 740px) {
+  .page-intro .container-narrow {
+    padding: 48px 24px 32px;
+  }
+  .page-intro h1 {
+    margin: 10px 76px 14px 0;
+    font-size: clamp(31px, 9vw, 40px);
+  }
+  .page-intro .effective-date {
+    font-size: 14px;
+    text-wrap: balance;
+  }
+  .page-eyebrow {
+    font-size: 15px;
+  }
+  .page-eyebrow::before,
+  .page-eyebrow::after {
+    right: 12px;
+    top: 23px;
+    transform-origin: center;
+  }
+  .page-eyebrow::before {
+    transform: translate(10px, 0) scale(0.54) rotate(13deg);
+  }
+  .page-eyebrow::after {
+    transform: translate(-1px, -3px) scale(0.54) rotate(-8deg);
+  }
+  .legal-body {
+    padding: 28px 0 54px;
+  }
+  .legal-body h2 {
+    font-size: 21px;
+    margin: 30px 0 10px;
+  }
+  .legal-body p,
+  .legal-body li {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  footer {
+    padding: 32px 0;
+  }
+  .footer-row {
+    gap: 18px;
+  }
+}
+@media (max-width: 350px) {
+  header .container {
+    padding-inline: 14px;
+  }
+  header .nav-links {
+    gap: 4px;
+    white-space: nowrap;
+  }
+}
+@media print {
+  .page-eyebrow::before,
+  .page-eyebrow::after {
+    display: none;
+  }
+  .page-intro .container-narrow {
+    padding: 12px 24px 24px;
+  }
+  .page-intro h1 {
+    margin-right: 0;
+  }
+  .legal-body h2 {
+    break-after: avoid;
+  }
+}
