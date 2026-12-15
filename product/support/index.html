@@ -2,31 +2,7 @@
 <html lang="en">
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18447036836"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'AW-18447036836');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="SleetPOS support: reach a real person by email, usually within 24 hours. What to include, common questions, and contact details." />
@@ -40,13 +16,13 @@ function gtag_report_conversion(url) {
 <meta property="og:title" content="SleetPOS Support — Help for Your POS System" />
 <meta property="og:description" content="SleetPOS support: reach a real person by email, usually within 24 hours. What to include, common questions, and contact details." />
 <meta property="og:url" content="https://www.sleetpos.com/support" />
-<meta property="og:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta property="og:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="SleetPOS Support — Help for Your POS System" />
 <meta name="twitter:description" content="SleetPOS support: reach a real person by email, usually within 24 hours. What to include, common questions, and contact details." />
-<meta name="twitter:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta name="twitter:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,105 +30,115 @@ function gtag_report_conversion(url) {
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "I can't sign in to the iPhone app.",
+      "name": "What should I include in my email?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Try the \"Forgot password?\" link on the login screen — it sends a reset email. If that doesn't work, email support with the email address on the account and we'll reset it manually."
+        "text": "Include your store name, account email and which device you used. Tell us what happened and when. If the issue is visual, include a screenshot or recording."
       }
     },
     {
       "@type": "Question",
-      "name": "My products don't show on the iPhone app even though they're on the dashboard.",
+      "name": "I can’t sign in to the iPhone app.",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you don't see your products, your store may not be linked to the email you signed in with. Email support so we can verify the link."
+        "text": "Choose “Forgot password?” on the login screen to get a reset email. If that doesn’t work, email support with the address on your account so we can reset it manually."
       }
     },
     {
       "@type": "Question",
-      "name": "Where is my data stored?",
+      "name": "Why are products missing from the iPhone app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On Google Cloud servers in the United States. Your data is yours — we never sell it or share it with third parties for advertising. See our Privacy Policy for details."
+        "text": "If you see products on the dashboard but not in the app, your store may be linked to another email. Contact support so we can check."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are my store records kept?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your store records belong to you. We keep them on Google Cloud servers in the United States. We never sell them or share them with third parties for advertising. See our Privacy Policy for details."
       }
     }
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-<link rel="stylesheet" href="/assets/merchant.css" />
-<link rel="stylesheet" href="/assets/merchant-system.css" />
-<link rel="stylesheet" href="/assets/merchant-pages.css" />
-<script src="/assets/merchant-shell.js" defer></script>
 <meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
-<script defer src="/_vercel/insights/script.js"></script>
-<link rel="stylesheet" href="/assets/services-nav.css" />
-<link rel="stylesheet" href="/assets/brand.css" />
+
+<link rel="stylesheet" href="/assets/store/help.css">
+<link rel="stylesheet" href="/assets/store/base.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<script defer src="/assets/store/nav.js"></script>
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
 <body class="merchant-subpage">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="shell header-inner">
-<a class="brand" href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
-<nav id="site-nav" aria-label="Main navigation">
-<a href="/" data-main-tab="overview">Overview</a>
-<div class="services-menu">
-<button class="services-toggle" type="button" aria-expanded="false" aria-controls="services-panel">Products &amp; Services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-<div class="services-panel" id="services-panel" hidden>
-<a href="/features/"><strong>POS Systems</strong><span>Checkout, equipment &amp; kitchen displays</span></a>
-<a href="/websites/"><strong>Websites</strong><span>For cafés, shops &amp; other businesses</span></a>
-<a href="/store-signage/"><strong>Store Displays &amp; Signage</strong><span>Menu boards, light boxes &amp; shelving strips</span></a>
-</div></div>
-<a href="/#businesses">Your business</a><a href="/?view=pricing" data-main-tab="pricing">Pricing</a><a class="login-link" href="/login/">Log in</a><a class="button button-small" href="/book/">Book a demo</a>
-</nav>
-</div></header>
-<main id="main" class="subpage-main shell">
-<section class="page-intro" aria-labelledby="support-title"><p class="section-label">Support</p><h1 id="support-title">We read every message.</h1><p class="lead">Need help with SleetPOS? Reach out — a real person responds, usually within 24 hours.</p></section>
-<div class="page-layout">
-  <div class="page-copy content-section">    <div class="contact-card">
-      <div>
-        <div class="contact-label">Email support</div>
-        <div class="contact-value"><a href="mailto:support@sleetsystems.com">support@sleetsystems.com</a></div>
-        <div class="contact-sub">Best for account questions, bug reports, and anything that is not urgent.</div>
+<header class="site-header">
+  <div class="mast shell">
+    <a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems">
+      <img src="/assets/sleet-mark.svg" width="418" height="480" alt="">
+      <span class="brand-type">SleetPOS</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation" id="main-links">
+      <a href="/#processing">Payments</a>
+      <a href="/features/">Features</a>
+      <div class="site-more">
+        <button type="button" aria-expanded="false" aria-controls="more-links">More<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m1 1.5 5 5 5-5"/></svg></button>
+        <div id="more-links" hidden>
+          <a href="/?view=pricing" data-price-link>Get pricing</a>
+          <a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/support/" aria-current="page">Support</a><a href="/partnerships/">Partnerships</a>
+        </div>
       </div>
+      <a class="visit-mobile" href="/book/">Book a visit</a>
+      <a class="login-mobile" href="/login/">Log in</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="visit-wide" href="/book/">Book a visit</a>
+      <a class="login-wide" href="/login/">Log in</a>
+      <a class="book-link" href="/signup/">Sign up</a>
+      <button class="toggle-site" aria-label="Menu" aria-controls="main-links" aria-expanded="false" type="button"><i></i><i></i></button>
     </div>
-    <div class="turnaround">
-      <strong>Typical response time:</strong> within 24 hours, Monday through Friday. Urgent issues affecting active sales are addressed same-day.
-    </div>
-
-    <section class="content-section" aria-labelledby="include-title"><h2 id="include-title">What to include</h2>
-    <p>Please include the following so we can help you faster:</p>
-    <ul>
-      <li><strong>Store name and email</strong> on the SleetPOS account</li>
-      <li><strong>Device:</strong> the register, the iPhone app, or the web dashboard</li>
-      <li><strong>What happened:</strong> the action you took and what you saw</li>
-      <li><strong>Screenshot or screen recording</strong> if the issue is visual</li>
-      <li><strong>Approximate time</strong> the issue happened, so we can pull logs</li>
-    </ul></section></div>
-  <section class="content-section" aria-label="Support questions and contact details">    <h2>Frequently asked questions</h2>
-
-    <div class="faq-list">
-      <details class="faq">
-        <summary>I can't sign in to the iPhone app.</summary>
-        <div class="faq-a">Try the "Forgot password?" link on the login screen — it sends a reset email. If that doesn't work, email support with the email address on the account and we'll reset it manually.</div>
-      </details>
-      <details class="faq">
-        <summary>My products don't show on the iPhone app even though they're on the dashboard.</summary>
-        <div class="faq-a">If you don't see your products, your store may not be linked to the email you signed in with. Email support so we can verify the link.</div>
-      </details>
-      <details class="faq">
-        <summary>Where is my data stored?</summary>
-        <div class="faq-a">On Google Cloud servers in the United States. Your data is yours — we never sell it or share it with third parties for advertising. See our <a href="/privacy">Privacy Policy</a> for details.</div>
-      </details>
-    </div>
-
+  </div>
+</header>
+<main class="assistance support-page" id="main">
+  <div class="support-set">
+    <section class="shell support-contact" aria-labelledby="support-title">
+      <div>
+        <h1 id="support-title">Support</h1>
+        <a class="support-email" href="mailto:support@sleetsystems.com">support@sleetsystems.com<svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+        <p>We usually reply within 24 hours, Monday through Friday. We prioritize issues that interrupt sales.</p>
+      </div>
+      <div class="support-register" aria-hidden="true">
+        <img src="/assets/counter/register.png" alt="" fetchpriority="high">
+      </div>
     </section>
-</div>
+  </div>
+  <section class="shell support-questions" aria-labelledby="answers-title">
+    <h2 id="answers-title">Common questions</h2>
+    <div><details><summary>What should I include in my email?</summary>
+<p>Include your store name, account email and which device you used. Tell us what happened and when. If the issue is visual, include a screenshot or recording.</p></details>
+<details><summary>I can’t sign in to the iPhone app.</summary>
+<p>Choose “Forgot password?” on the login screen to get a reset email. If that doesn’t work, email support with the address on your account so we can reset it manually.</p></details>
+<details><summary>Why are products missing from the iPhone app?</summary>
+<p>If you see products on the dashboard but not in the app, your store may be linked to another email. Contact support so we can check.</p></details>
+<details><summary>Where are my store records kept?</summary>
+<p>Your store records belong to you. We keep them on Google Cloud servers in the United States. We never sell them or share them with third parties for advertising. See our <a href="/privacy">Privacy Policy</a> for details.</p></details></div>
+  </section>
 </main>
-<footer class="site-footer"><div class="shell footer-top"><div class="footer-brand"><a href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a><p>POS and business software<br />by Sleet Systems, New York.</p></div><div><h3>Products &amp; Services</h3><a href="/websites/">Websites</a><a href="/store-signage/">Store Displays &amp; Signage</a><a href="/#dual-price-labels">Dual-price labels</a><a href="/#difference">Why SleetPOS</a><a href="/#customer-promotions">Customer promotions</a><a href="/#product-views">Product views</a><a href="/features/">POS features</a><a href="/#food-service">Kitchen &amp; menus</a><a href="/#store-setup">Store setup</a><a href="/#compare">Compare POS systems</a><a href="/#businesses">Your business</a><a href="/?view=pricing">Pricing</a></div><div><h3>Let’s talk</h3><a href="/book/">Book a demo</a><a href="/support">Support</a><a href="/partnerships/">Partnerships</a><a href="mailto:support@sleetsystems.com">Email our team</a></div><div><h3>Your account</h3><a href="/login/">Log in</a><a href="/signup/">Sign up</a><a href="https://sleetsystems.com/">About Sleet Systems</a></div></div><div class="shell footer-bottom"><p>© 2026 Sleet Systems Inc.</p><div><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></footer>
+<footer class="site-footer">
+  <div class="shell">
+    <div class="store-map">
+      <div><a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems"><img src="/assets/sleet-mark.svg" width="33" height="38" alt=""><span class="footer-name">SleetPOS<small>Powered by Sleet Systems</small></span></a><a href="tel:+19149242638">914-924-2638</a></div>
+      <div><h2>Products</h2><a href="/#processing">Payments</a><a href="/features/">POS features</a><a href="/?view=pricing">Get pricing</a></div>
+      <div><h2>Services</h2><a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/partnerships/">Partnerships</a></div>
+      <div><h2>Get in touch</h2><a href="/book/">Book a visit</a><a href="mailto:sales@sleetsystems.com">Contact sales</a><a href="/support/">Support</a></div>
+      <div><h2>Account</h2><a href="/login/">Log in</a><a href="/signup/">Sign up</a></div>
+    </div>
+    <div class="fine"><a href="https://sleetsystems.com/">© 2026 Sleet Systems Inc.</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button></div>
+  </div>
+</footer>
 
 </body>
 </html>

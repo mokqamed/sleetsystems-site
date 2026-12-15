@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const root = path.join(__dirname, '..');
-const PAGES = ['index.html', 'product/index.html', ...['book', 'features', 'partnerships', 'signup', 'support', 'websites', 'store-signage'].map(p => `product/${p}/index.html`)];
+const PAGES = ['index.html', 'product/index.html', ...['book', 'dual-pricing', 'features', 'partnerships', 'signup', 'support', 'websites', 'store-signage'].map(p => `product/${p}/index.html`)];
 // Texting wording only: a bare "text" (as in "easy-to-read text") is fine.
 const TEXTING = /\btexts\b|\btext(ed|ing)\b|\btext[- ]messag|\b(a|by|via) text\b|\bSMS\b|\bMMS\b|message and data rates|\breply stop\b/i;
 const TEXTING_LINK = /href\s*=\s*["'][^"']*\/sms-/i;

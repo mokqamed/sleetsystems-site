@@ -2,31 +2,7 @@
 <html lang="en">
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18447036836"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'AW-18447036836');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="The terms governing use of software made by Sleet Systems Inc." />
@@ -35,9 +11,7 @@ function gtag_report_conversion(url) {
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>@font-face{font-family:Manrope;src:url(/assets/counter/manrope.ttf) format("truetype");font-weight:200 800;font-display:swap}</style>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -102,10 +76,12 @@ function gtag_report_conversion(url) {
   }
 </style>
 <meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
-<script defer src="/_vercel/insights/script.js"></script>
+
 <link rel="stylesheet" href="/assets/merchant-documents.css" />
 <link rel="stylesheet" href="/assets/brand.css" />
 <link rel="stylesheet" href="/assets/policies.css" />
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
 <body>
 
@@ -113,10 +89,10 @@ function gtag_report_conversion(url) {
   <div class="container">
     <nav class="nav">
       <a href="/" class="logo">
-        <span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span>
+        <span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span>
       </a>
       <ul class="nav-links">
-        <li><a href="/#product" class="nav-top">Product</a></li>
+        <li><a href="https://www.sleetpos.com/#showcase" class="nav-top">Product</a></li>
         <li><a href="/features/" class="nav-top">Features</a></li>
         <li><a href="/partnerships/" class="nav-top">Partnerships</a></li>
         <li><a href="/support" class="nav-top">Support</a></li>
@@ -133,14 +109,18 @@ function gtag_report_conversion(url) {
   <div class="container-narrow">
     <div class="page-eyebrow">Legal</div>
     <h1>Terms of Service</h1>
-    <p class="effective-date">Effective: April 30, 2026 · Updated: November 29, 2026</p>
+    <p class="effective-date">Effective April 30, 2026 · Updated <time datetime="2026-12-15">December 15, 2026</time></p>
   </div>
 </div>
 
 <section class="legal-body">
   <div class="container-narrow">
     <h2>Acceptance</h2>
-    <p>By using software made by Sleet Systems Inc, you agree to these Terms. If you do not agree, do not use the service.</p>
+    <p>These Terms govern your use of Sleet Systems Inc software and services. To create a SleetPOS account, you must check the box agreeing to these Terms and acknowledging our <a href="/privacy">Privacy Policy</a>. We record the version you reviewed and the date and time you accepted it. If you do not agree, do not create an account or use the service.</p>
+
+    <h2>Your SleetPOS Account</h2>
+    <p>Provide accurate information and keep your login private. If you sign up for a business, you confirm you have permission to act for it. Creating a login starts a request for access. You can use your store dashboard once we approve the request and link your store.</p>
+    <p>We may contact you about your account, a quote you requested or a visit you booked. Agreeing to these Terms does not sign you up for promotional messages or enable optional analytics or advertising. You can manage those website preferences in <strong>Cookie choices</strong>.</p>
 
     <h2>The Service</h2>
     <p>Our software is licensed to Merchants. Merchants are solely responsible for: (a) the goods and services they sell, (b) the accuracy of pricing, tax, and inventory data they enter, (c) compliance with laws applicable to their business, and (d) obtaining valid consent from End Customers before sending them messages.</p>
@@ -152,7 +132,7 @@ function gtag_report_conversion(url) {
     <p>To provide support, Sleet Systems may access your account, view your data and make changes on your behalf. We keep a record of each access and each change.</p>
 
     <h2>Fees</h2>
-    <p>Subscription fees, if any, are disclosed at sign-up and billed in accordance with the order form between Sleet Systems and the Merchant.</p>
+    <p>Creating a SleetPOS account is free. We explain any subscription fees before you agree to a paid service. Your order form sets out the fees and billing terms.</p>
 
     <h2>Disclaimer of Warranties</h2>
     <p>The service is provided "as is." To the maximum extent permitted by law, we disclaim all warranties, including merchantability and fitness for a particular purpose.</p>
@@ -192,14 +172,14 @@ function gtag_report_conversion(url) {
 
 <footer>
   <div class="container">
-    <a href="/" class="footer-logo"><span class="sleet-wordmark sleet-wordmark-inverse" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
+    <a href="/" class="footer-logo"><span class="sleet-wordmark sleet-wordmark-inverse" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
     <div class="footer-row">
       <span>© 2026 Sleet Systems Inc. All rights reserved.</span>
       <span>
         <a href="/">Home</a>
         <a href="/support">Support</a>
         <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+        <a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button>
       </span>
     </div>
   </div>

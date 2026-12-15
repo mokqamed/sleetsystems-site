@@ -1,0 +1,147 @@
+/* Offers and visits share the same form labels and controls. */
+:where(.offers,.conditions-area,.booking) h1{font:545 clamp(43px,5.2vw,86px)/1.045 Manrope,sans-serif;letter-spacing:-.056em}
+:where(.offers,.conditions-area,.booking) h2{font-size:clamp(30px,2.6vw,44px);line-height:1.12;font-weight:540;letter-spacing:-.045em}
+.offers,.booking,.conditions-area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:8%;padding-block:clamp(54px,6vw,105px)}
+.offers.shell,.conditions-area.shell{width:min(88%,1220px)}
+.offer-intro{padding-top:12px}
+.offers h1{font-size:clamp(40px,4.38vw,72px)}
+.offers label,.visit-form label{display:block;font-size:15px;letter-spacing:-.012em;font-weight:610;margin:20px 0 9px}
+.offer-intro label{margin-top:40px}
+.cash-field,.visit-form input,.visit-form select{display:flex;align-items:center;gap:12px;min-width:0;max-width:100%;width:100%;border:1px solid #adbdc9;border-radius:11px;background:white;padding:15px 16px;font-size:16px;line-height:1.4}
+.cash-field{font-size:25px;font-weight:550;max-width:468px}
+.cash-field span:last-child{font-size:15px;white-space:nowrap;color:var(--soft)}
+.cash-field input{border:none;outline:none;min-width:0;width:100%;padding:0}
+.cash-field:focus-within{border-color:var(--blue);outline:2px solid var(--blue)}
+#volume-note,#message{font-size:14px;color:#9d3e20;line-height:1.55;margin:13px 0}
+#message:empty,#volume-note:empty,#estimate:empty{display:none}
+.call-out{font-size:15px;max-width:400px;color:var(--soft);line-height:1.65;letter-spacing:-.012em;margin:18px 0 0}
+.call-out a,.visit-form a,.edit,.conditions-area a,.conditions a{white-space:nowrap;color:var(--blue);font-weight:600;text-underline-offset:4px}
+.call-out a:hover,.edit:hover,.visit-form a:hover,.conditions-area a:hover,.conditions a{text-decoration:underline}
+.offer-product{display:block;width:min(80%,414px);height:auto;max-height:312px;object-fit:contain;margin:32px auto 0;filter:drop-shadow(0 14px 12px #0c213222)}
+.offer-sheet{background:var(--cloud);padding:clamp(26px,3.1vw,52px);border-radius:22px}
+#options{display:flex;gap:5px;border-radius:35px;background:#e1e8ed;padding:4px;max-width:385px;margin-bottom:22px}
+#options button{padding:12px 16px;flex:1;border-radius:30px;font-weight:610;font-size:14px}
+#options button[aria-pressed=true]{background:white;box-shadow:0 2px 5px #1b284012}
+#plan-name{font-size:23px;letter-spacing:-.04em;font-weight:570}
+.price-steps #plan-name.preferred{font-size:clamp(27px,2.5vw,35px);line-height:1.13;text-wrap:balance;margin-bottom:12px}
+#cost{font-size:clamp(44px,4.25vw,72px);font-weight:540;letter-spacing:-.05em;margin:8px 0;line-height:1.13}
+#plan-description,.visit-form p{font-size:15px;color:var(--soft);line-height:1.55}
+.included{list-style:none;padding:20px 0 0;margin:24px 0 0;border-top:1px solid #d1dce4;font-size:15px;line-height:2.1;font-weight:505;letter-spacing:-.014em}
+.included li::before{content:"";display:inline-block;border:solid var(--blue);border-width:0 1.65px 1.65px 0;width:6px;height:11px;transform:rotate(45deg);margin:0 16px 1px 5px}
+.offers .printer{display:flex;align-items:center;gap:10px;font-size:15px;line-height:1.5;font-weight:535;margin:20px 0 24px;cursor:pointer}
+.printer input{appearance:auto;width:19px;height:19px;margin:0;accent-color:var(--ink)}
+.printer strong{margin-left:auto}
+.offer-sheet a.button{width:100%}
+.conditions{display:block;font-size:12.5px;color:var(--soft);line-height:1.6;margin:18px 0 0}
+.conditions-area{border-top:1px solid var(--line);grid-template-columns:32% 60%}
+.conditions-area details{border-bottom:1px solid var(--line);font-size:15px;line-height:1.6}
+.conditions-area details>p,.upgrade-list,.upgrade-footer{color:var(--soft);margin-bottom:24px}
+.conditions-area summary{font-weight:570;font-size:clamp(17px,1.42vw,23px);letter-spacing:-.027em;list-style:none;display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:24px;line-height:1.4}
+.conditions-area details:first-child summary{padding-top:8px}
+.conditions-area summary::-webkit-details-marker{display:none}
+.conditions-area summary::after{content:"+";font-size:26px;line-height:1;font-weight:400}
+.conditions-area details[open] summary::after{content:"−"}
+.upgrade-list article{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid var(--line);padding:18px 0}
+.upgrade-list h3,.upgrade-price strong{font-weight:630;font-size:16px;color:var(--ink)}
+.upgrade-price strong{display:block}
+.upgrade-detail{grid-column:1/-1}
+.booking{align-items:center;padding-top:clamp(38px,4vw,68px);gap:7%;grid-template-columns:49% 44%}
+.neighborhood{min-height:clamp(490px,45vw,700px);position:relative;isolation:isolate;background:#1a3247;color:white;display:flex;align-items:flex-end;padding:clamp(31px,3.5vw,70px);border-radius:20px;overflow:hidden}
+.neighborhood img,.neighborhood::after{width:100%;height:100%;object-fit:cover;object-position:68% center;position:absolute;inset:0;z-index:-2}
+.neighborhood::after{content:"";z-index:-1;background:linear-gradient(0deg,#03121fed 0%,#04152379 39%,transparent 75%)}
+.neighborhood p{margin:10px 0 0;font-size:clamp(15px,1.24vw,19px);line-height:1.5;letter-spacing:-.012em}
+.neighborhood h1{margin-bottom:22px}
+.book-side{max-width:510px;min-width:0}
+.booking:has(#times:not([hidden])){align-items:start}
+.booking:has(#times:not([hidden])) .neighborhood{position:sticky;top:calc(var(--mast) + 24px)}
+.visit-form #located{overflow-wrap:anywhere}
+.visit-form #chosen{font-weight:650;text-wrap:balance}
+.visit-form h2:focus{outline:none}
+.visit-form h2{margin-bottom:28px}
+.visit-form :where(input,select):focus{outline:2px solid var(--blue);outline-offset:1px}
+.visit-form button.button{margin:24px 0 0;min-width:172px}
+.visit-form button:disabled{color:#687685;background:#e3eaf0}
+.visit-form p.subnote,.visit-form #local-preview{font-size:13px;margin-top:12px}
+.visit-form #local-preview{color:#536477}
+.visit-form #location,.visit-form .summary{display:flex;justify-content:space-between;align-items:baseline;gap:18px;margin-bottom:24px;font-size:15px}
+/* The date and time stay together, with one tab stop for the month grid. */
+#times h2{margin-bottom:16px}
+.visit-calendar{padding:14px 16px 16px;border:1px solid var(--line);border-radius:20px}
+.calendar-heading,.time-heading{display:flex;align-items:center;gap:8px}
+.calendar-heading{margin:0 3px 9px}
+.calendar-heading h3,.time-heading h3{margin:0 auto 0 0;font-size:17px;font-weight:650;letter-spacing:-.028em}
+.calendar-heading button{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--cloud)}
+#prev-month svg{transform:rotate(180deg)}
+.calendar-heading button:disabled{background:transparent;color:#b7c3cc}
+.week,#days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));justify-items:center;align-items:center;row-gap:3px}
+.week{margin:4px 0 8px;color:var(--soft);font-size:12px;font-weight:590}
+#days button{height:38px;width:min(100%,38px);font-size:14px;font-weight:610;border-radius:50%;font-variant-numeric:tabular-nums}
+#days button:disabled{color:#a6b2bc;background:transparent;font-weight:480}
+#days button[aria-pressed="true"]{background:var(--ink);color:white}
+#days button:focus-visible,.calendar-heading button:focus-visible{outline-offset:1px}
+.time-heading{margin:21px 0 12px;flex-wrap:wrap;gap:3px 10px}
+#time-zone{font-size:12px;color:var(--soft)}
+#slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#slots button{min-height:49px;border-radius:12px;border:1px solid #ccd8e0;font-weight:600;font-size:14px;line-height:1.24}
+#slots button:disabled{background:var(--cloud);border-color:transparent;color:#677889}
+#slots button small{display:block;font-size:10px;font-weight:550}
+.visit-email{position:relative}
+.visit-email input{padding-right:60px}
+.visit-email #add-at{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:40px;height:40px;font-size:19px;line-height:1;border-radius:9px;background:#eaf5fc;color:#005d95}
+@media(hover:hover){
+ #days button:enabled:not([aria-pressed="true"]):hover,.calendar-heading button:enabled:hover,.visit-email #add-at:hover{background:#e0f2fc;color:#005985}
+ #slots button:enabled:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+}
+.visit-form #estimate{margin:18px 0 0}
+.visit-form #success p+p{margin-top:14px}
+.visit-form #visit-next{margin-top:22px;color:#fff;text-decoration:none}
+.visit-form #when{font-weight:620;color:var(--ink);overflow-wrap:anywhere}
+.visit-form #when span{display:block;margin-top:4px;font-size:14px;font-weight:500;color:var(--soft)}
+.remote-links{display:grid;grid-template-columns:1fr 1.13fr;gap:12px;margin-top:24px;border-top:1px solid var(--line);padding-top:22px}
+.remote-links a{display:flex;align-items:center;justify-content:center;text-align:center;gap:9px;min-height:52px;padding:12px 10px;border-radius:99px;border:1px solid #cbd8e1;background:white;color:var(--ink);font-size:15px;letter-spacing:-.02em;font-weight:610;line-height:1.3;text-decoration:none;transition:background .2s,border-color .2s}
+.remote-links svg{flex:none;color:var(--blue)}
+.remote-links a:hover{background:#edf7fd;border-color:#98cce9}
+.remote-links a:active{background:#dcedf8}
+.book-side #message{color:#93381c}
+@media(min-width:746px) and (max-width:1050px),(max-width:470px){
+ .remote-links{gap:8px;margin-top:18px;padding-top:16px}
+ .remote-links a{font-size:13px;gap:6px;padding-inline:4px}
+ .remote-links svg{width:17px;height:17px}
+ .visit-calendar{padding-inline:9px}
+ .time-heading h3{font-size:16px}
+}
+@media(min-width:746px) and (max-width:805px),(max-width:365px){
+ .remote-links{grid-template-columns:1fr}
+ .remote-links a{min-height:46px;font-size:14px;gap:9px}
+ .remote-links svg{width:19px;height:19px}
+ #days button{height:35px;width:min(100%,35px)}
+ .visit-form .summary{font-size:14px;gap:9px}
+}
+.book-side .conditions{max-width:452px}
+@media(max-width:970px){
+ .offers.shell,.conditions-area.shell{width:90%}
+ .offers,.booking{gap:5%;grid-template-columns:47% 48%}
+ .offer-sheet{padding:26px}
+ .neighborhood h1{font-size:42px}
+}
+@media(max-width:745px){
+ .offers,.conditions-area,.booking{grid-template-columns:100%;gap:32px;padding:36px 0 50px}
+ .offer-product{display:none}
+ .offer-intro{padding-top:0}
+ .offers h1{font-size:clamp(36px,9.4vw,52px)}
+ .offer-intro label{margin-top:26px}
+ .offer-sheet{padding:25px 21px}
+ .offers .printer,.included,.call-out{font-size:14px}
+ .printer strong{white-space:nowrap}
+ .conditions-area{gap:20px}
+ .booking{padding-top:18px}
+ .neighborhood{min-height:clamp(218px,55vw,320px);padding:23px 20px 26px;border-radius:15px}
+ .neighborhood p{font-size:14px;margin-top:7px}
+ .neighborhood h1{font-size:37px;margin-bottom:14px}
+ .neighborhood::after{background:linear-gradient(0deg,#03121ff2,#04152350 85%)}
+ .book-side{max-width:none}
+ .visit-form h2{font-size:28px;margin-bottom:18px}
+ #slots button{font-size:14px}
+ .booking:has(#times:not([hidden])) .neighborhood{position:relative;top:auto}
+ #options button{padding-inline:10px;font-size:13px}
+}

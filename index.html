@@ -2,37 +2,7 @@
 <html lang="en">
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Keep production analytics disabled in local previews. -->
-<script>
-  window.sleetLocalPreview = !location.hostname || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){ if (!window.sleetLocalPreview) window.dataLayer.push(arguments); }
-  if (!window.sleetLocalPreview) {
-    var googleTag = document.createElement('script');
-    googleTag.async = true;
-    googleTag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18447036836';
-    document.head.appendChild(googleTag);
-    gtag('js', new Date());
-    gtag('config', 'AW-18447036836');
-  }
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  if (window.sleetLocalPreview) { callback(); return false; }
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
+
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="Sleet Systems builds SleetPOS, connected business websites, and custom software for independent merchants. Explore equipment, services, and clear pricing." />
@@ -122,29 +92,22 @@ function gtag_report_conversion(url) {
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>@font-face{font-family:Manrope;src:url(/assets/counter/manrope.ttf) format("truetype");font-weight:200 800;font-display:swap}</style>
 <link rel="stylesheet" href="/assets/company.css" />
 <meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
-<script>
-  if (!window.sleetLocalPreview) {
-    var insights = document.createElement('script');
-    insights.defer = true;
-    insights.src = '/_vercel/insights/script.js';
-    document.head.appendChild(insights);
-  }
-</script>
+
 <link rel="stylesheet" href="/assets/terminal-scene.css" />
 <script src="/assets/terminal-scene.js" defer></script>
 <link rel="stylesheet" href="/assets/pos-product.css" />
 <link rel="stylesheet" href="/assets/brand.css" />
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <nav class="container navigation" aria-label="Main navigation">
-    <a class="brand" href="/" aria-label="Sleet Systems home"><span class="sleet-wordmark" role="img" aria-label="Sleet Systems"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">Sleet Systems</span></span></a>
+    <a class="brand" href="/" aria-label="Sleet Systems home"><span class="sleet-wordmark" role="img" aria-label="Sleet Systems"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">Sleet Systems</span></span></a>
     <div class="nav-links"><a href="#products">What we offer</a><a href="https://www.sleetpos.com/?view=pricing">Pricing</a><a href="#about">Our company</a><a href="#contact">Contact</a></div>
     <a class="button button-small" href="https://www.sleetpos.com/book">Book a demo</a>
   </nav>
@@ -173,10 +136,11 @@ function gtag_report_conversion(url) {
     <article class="service service-pos">
       <div class="service-title"><p class="service-category">At the counter</p><h3>SleetPOS</h3><p>Checkout, kitchen displays, printed kitchen tickets, modifiers and inventory—for food businesses and retailers.</p><a class="text-link" href="https://www.sleetpos.com/">See the complete POS offer <span aria-hidden="true">↗</span></a></div>
       <div class="service-detail">
-        <div class="price-line"><p class="custom-statement">Your business, set up with our team.</p></div>
-        <p class="detail-lead">POS system, cash drawer, scanner, label printer, receipt printer, and payment terminal. We walk your business with you, prepare the catalogue and configure how you sell.</p>
-        <div class="included-note"><p><strong>No monthly POS software fee while you process with SleetSystems.</strong> Processing is quoted after we review your past statements. Continued cloud access after leaving our processing requires a separate software subscription.</p></div>
-        <p class="detail-foot">A placement program and optional kitchen displays and kiosks are also available. <a href="https://www.sleetpos.com/?view=pricing">Compare equipment options and terms</a>.</p>
+        <div class="price-line"><p class="custom-statement">We help set up your catalog and checkout.</p></div>
+        <p class="detail-lead">Your setup includes a dual-screen POS system, card terminal, barcode scanner, receipt printer and cash drawer.</p>
+        <p>Add a label printer for <strong>$90</strong>.</p>
+        <div class="included-note"><p><strong>No monthly POS software fees as long as you process cards with us and your reported volume is accurate.</strong> Processing fees and offer terms apply. We quote your rate after reviewing your statements. If you stop processing with us, continued cloud access requires a separate monthly subscription.</p></div>
+        <p class="detail-foot">Placement is subject to approval. Kitchen displays and kiosks are optional. <a href="https://www.sleetpos.com/?view=pricing">Compare equipment options and terms</a>.</p>
       </div>
     </article>
 
@@ -206,6 +170,6 @@ function gtag_report_conversion(url) {
     </div>
   </section>
 </main>
-<footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="/"><span class="sleet-wordmark" role="img" aria-label="Sleet Systems"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">Sleet Systems</span></span></a><nav aria-label="Footer navigation"><a href="https://www.sleetpos.com/">SleetPOS</a><a href="https://www.sleetpos.com/websites">Websites</a><a href="https://www.sleetpos.com/store-signage">Store signage</a><a href="https://www.sleetpos.com/support">Product support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav></div><div class="footer-bottom"><p>© 2026 Sleet Systems Inc. All rights reserved.</p><p>Yonkers, New York</p></div></div></footer>
+<footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand" href="/"><span class="sleet-wordmark" role="img" aria-label="Sleet Systems"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">Sleet Systems</span></span></a><nav aria-label="Footer navigation"><a href="https://www.sleetpos.com/">SleetPOS</a><a href="https://www.sleetpos.com/websites">Websites</a><a href="https://www.sleetpos.com/store-signage">Store signage</a><a href="https://www.sleetpos.com/support">Product support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button></nav></div><div class="footer-bottom"><p>© 2026 Sleet Systems Inc. All rights reserved.</p><p>Yonkers, New York</p></div></div></footer>
 </body>
 </html>

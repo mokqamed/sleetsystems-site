@@ -2,34 +2,10 @@
 <html lang="en">
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18447036836"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'AW-18447036836');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Create your SleetPOS account. Tell us about your store and we set up your point of sale system — registers, inventory, and the owner dashboard." />
+<meta name="description" content="Create your SleetPOS account. Tell us about your store and create your login for the SleetPOS dashboard." />
 <title>Sign Up for SleetPOS — Get a POS System for Your Store</title>
 <link rel="canonical" href="https://www.sleetpos.com/signup" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
@@ -38,15 +14,15 @@ function gtag_report_conversion(url) {
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SleetPOS" />
 <meta property="og:title" content="Sign Up for SleetPOS — Get a POS System for Your Store" />
-<meta property="og:description" content="Create your SleetPOS account. Tell us about your store and we set up your point of sale system — registers, inventory, and the owner dashboard." />
+<meta property="og:description" content="Create your SleetPOS account. Tell us about your store and create your login for the SleetPOS dashboard." />
 <meta property="og:url" content="https://www.sleetpos.com/signup" />
-<meta property="og:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta property="og:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Sign Up for SleetPOS — Get a POS System for Your Store" />
-<meta name="twitter:description" content="Create your SleetPOS account. Tell us about your store and we set up your point of sale system — registers, inventory, and the owner dashboard." />
-<meta name="twitter:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta name="twitter:description" content="Create your SleetPOS account. Tell us about your store and create your login for the SleetPOS dashboard." />
+<meta name="twitter:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,86 +34,92 @@ function gtag_report_conversion(url) {
   }
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/assets/merchant.css" />
-<link rel="stylesheet" href="/assets/merchant-system.css" />
-<link rel="stylesheet" href="/assets/merchant-pages.css" />
-<script src="/assets/merchant-shell.js" defer></script>
 <meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
-<script defer src="/_vercel/insights/script.js"></script>
-<link rel="stylesheet" href="/assets/services-nav.css" />
-<link rel="stylesheet" href="/assets/brand.css" />
+
 <link rel="stylesheet" href="/assets/sleet-loading.css">
+<link rel="stylesheet" href="/assets/store/help.css">
+<link rel="stylesheet" href="/assets/store/base.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<script defer src="/assets/store/nav.js"></script>
+<link rel="stylesheet" href="/assets/store/signup-entry.css">
+<script type="module" src="/assets/store/signup-entry.js"></script>
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
 <body class="merchant-subpage">
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header"><div class="shell header-inner">
-<a class="brand" href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
-<nav id="site-nav" aria-label="Main navigation">
-<a href="/" data-main-tab="overview">Overview</a>
-<div class="services-menu">
-<button class="services-toggle" type="button" aria-expanded="false" aria-controls="services-panel">Products &amp; Services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-<div class="services-panel" id="services-panel" hidden>
-<a href="/features/"><strong>POS Systems</strong><span>Checkout, equipment &amp; kitchen displays</span></a>
-<a href="/websites/"><strong>Websites</strong><span>For cafés, shops &amp; other businesses</span></a>
-<a href="/store-signage/"><strong>Store Displays &amp; Signage</strong><span>Menu boards, light boxes &amp; shelving strips</span></a>
-</div></div>
-<a href="/#businesses">Your business</a><a href="/?view=pricing" data-main-tab="pricing">Pricing</a><a class="login-link" href="/login/">Log in</a><a class="button button-small" href="/book/">Book a demo</a>
-</nav>
-</div></header>
-
-<main id="main" class="subpage-main shell">
-
-<div class="page-intro">
-  <div class="signup-container">
-    <div class="page-eyebrow">Sign up</div>
-    <h1>Make SleetPOS<br />part of your business.</h1>
-    <p class="lead">Tell us a little about your business, then create your dashboard account. We’ll follow up to help you get set up.</p>
-  </div>
-</div>
-
-<section class="signup">
-  <div class="signup-container">
-    <div class="signup-grid">
-      <div class="points">
-        <div class="point">
-          <div class="point-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-6 9 6v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          </div>
-          <div>
-            <h3>Made for businesses like yours</h3>
-            <p>Restaurants, cafés, delis, convenience stores and independent retailers. Your products and routines shape the setup.</p>
-          </div>
-        </div>
-        <div class="point">
-          <div class="point-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-          </div>
-          <div>
-            <h3>We do the setup</h3>
-            <p>We help prepare your register, product catalogue and team for the way you work.</p>
-          </div>
-        </div>
-        <div class="point">
-          <div class="point-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          </div>
-          <div>
-            <h3>A person answers</h3>
-            <p>Talk with the team behind SleetPOS about your setup, questions and the features your business needs.</p>
-          </div>
+<header class="site-header">
+  <div class="mast shell">
+    <a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems">
+      <img src="/assets/sleet-mark.svg" width="418" height="480" alt="">
+      <span class="brand-type">SleetPOS</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation" id="main-links">
+      <a href="/#processing">Payments</a>
+      <a href="/features/">Features</a>
+      <div class="site-more">
+        <button type="button" aria-expanded="false" aria-controls="more-links">More<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m1 1.5 5 5 5-5"/></svg></button>
+        <div id="more-links" hidden>
+          <a href="/?view=pricing" data-price-link>Get pricing</a>
+          <a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/support/">Support</a><a href="/partnerships/">Partnerships</a>
         </div>
       </div>
-      <div class="form-panel">
-        <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+      <a class="login-mobile" href="/login/">Log in</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="login-wide" href="/login/">Log in</a>
+      <a class="book-link" href="/book/">Book a visit</a>
+      <button class="toggle-site" aria-label="Menu" aria-controls="main-links" aria-expanded="false" type="button"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section id="join" class="join shell" aria-label="Sign up">
+    <div class="join-panel">
+      <form id="join-email" class="join-step" method="post" novalidate>
+        <h1>Create your<br>free account.</h1>
+        <p class="join-lead">No credit card required. You’ll get dashboard access after approval.</p>
+        <label for="join-address">Email address</label>
+        <input id="join-address" type="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" required maxlength="200" placeholder="you@yourstore.com" aria-describedby="join-email-error">
+        <p class="join-error" id="join-email-error" role="alert"></p>
+        <button class="button join-action" type="submit" disabled>Continue<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+        <p class="join-login">Already have an account? <a href="/login/">Log in</a></p>
+      </form>
+      <form id="join-verify" class="join-step" method="post" novalidate hidden>
+        <h1>Check your<br>email.</h1>
+        <p class="join-lead">We sent a code to <bdi id="join-destination"></bdi> <button class="join-link" id="join-change" type="button">Change</button></p>
+        <label for="join-code">6-digit code <span>Valid for 10 minutes</span></label>
+        <input type="text" id="join-code" autocomplete="one-time-code" inputmode="numeric" spellcheck="false" required aria-describedby="join-code-error join-code-status">
+        <p class="join-error" id="join-code-error" role="alert"></p>
+        <p id="join-code-status" role="status"></p>
+        <p id="join-login" hidden><a class="join-link" href="/login/">Log in instead</a></p>
+        <button class="button join-action" type="submit">Verify email</button>
+        <p class="join-login"><button type="button" class="join-link" id="join-resend" disabled>Resend code</button></p>
+      </form>
+      <div id="doneView" class="join-step" hidden>
+        <h1 tabindex="-1">Account created.</h1>
+        <p class="join-lead">Your store is awaiting approval. We’ll email <strong id="doneEmail"></strong> when your dashboard is ready.</p>
+        <a id="signup-next" href="/book/#from-signup" class="button join-action">Book a visit</a>
+      </div>
+    </div>
+    <div class="join-photo"><img src="/assets/store/bodega.webp" srcset="/assets/store/bodega-small.webp 900w, /assets/store/bodega.webp 1920w" sizes="(max-width: 740px) 90vw, max(46vw, min(1320px, 130svh))" alt="Two people behind the candy counter in a New York bodega" width="1920" height="1280" fetchpriority="high"></div>
+  </section>
+
+  <div class="assistance account-page" id="existing-signup" hidden>
+  <div class="shell help-columns">
+    <div class="help-intro">
+      <h1>Sign up for SleetPOS</h1>
+      <p>Already have an account? <a href="/login/">Log in</a></p>
+      <img class="help-image" src="/assets/store/bodega.webp" srcset="/assets/store/bodega-small.webp 900w, /assets/store/bodega.webp 1920w" sizes="(max-width: 740px) 90vw, max(46vw, min(1320px, 130svh))" alt="Two people behind the candy counter in a New York bodega" width="1920" height="1280" loading="lazy">
+    </div>
+    <section class="help-action" aria-label="Create a dashboard account">
+      <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
         <div id="quiz">
 
           <div class="step" data-step="0">
-            <h3>What type of business do you run?</h3>
+            <h2>What type of business do you run?</h2>
             <div class="opts" data-key="storeType">
               <button type="button" class="opt">Restaurant / Takeout</button>
               <button type="button" class="opt">Bodega / C-Store</button>
@@ -158,7 +140,7 @@ function gtag_report_conversion(url) {
           </div>
 
           <div class="step" data-step="1">
-            <h3>How many registers do you need?</h3>
+            <h2>How many registers do you need?</h2>
             <div class="opts" data-key="registers">
               <button type="button" class="opt">1</button>
               <button type="button" class="opt">2</button>
@@ -168,7 +150,7 @@ function gtag_report_conversion(url) {
           </div>
 
           <div class="step" data-step="2">
-            <h3>What are you using today?</h3>
+            <h2>What are you using today?</h2>
             <div class="opts" data-key="currentPos">
               <button type="button" class="opt">Nothing — starting fresh</button>
               <button type="button" class="opt">An old cash register</button>
@@ -177,8 +159,7 @@ function gtag_report_conversion(url) {
           </div>
 
           <div class="step" data-step="3">
-            <h3 id="website-question">Do you need a website?</h3>
-            <p class="card-sub">A custom website for your business, with options to connect to SleetPOS. We’ll talk through what you need.</p>
+            <h2 id="website-question">Do you need a website?</h2>
             <div class="opts" data-key="websiteInterest" role="group" aria-labelledby="website-question">
               <button type="button" class="opt">Yes</button>
               <button type="button" class="opt">I have one that needs updating</button>
@@ -188,7 +169,7 @@ function gtag_report_conversion(url) {
           </div>
 
           <div class="step" data-step="4">
-            <h3>When do you want to start?</h3>
+            <h2>When do you want to start?</h2>
             <div class="opts" data-key="timeline">
               <button type="button" class="opt">As soon as possible</button>
               <button type="button" class="opt">Within a month</button>
@@ -198,23 +179,22 @@ function gtag_report_conversion(url) {
           </div>
 
           <div class="step" data-step="5">
-            <h3>Create your account</h3>
-            <p class="card-sub">Your login for the SleetPOS dashboard.</p>
-            <form id="signupForm" novalidate>
+            <h2>Create your account</h2>
+            <form id="signupForm" method="post" action="/api/signup" novalidate>
               <div class="field-row">
                 <div class="field">
                   <label for="s-name">Your name</label>
-                  <input id="s-name" name="name" type="text" autocomplete="name" required />
+                  <input maxlength="200" id="s-name" name="name" type="text" autocomplete="name" required />
                 </div>
                 <div class="field">
                   <label for="s-store">Store name</label>
-                  <input id="s-store" name="store" type="text" autocomplete="organization" required />
+                  <input maxlength="200" id="s-store" name="store" type="text" autocomplete="organization" required />
                 </div>
               </div>
               <div class="field-row">
                 <div class="field">
-                  <label for="s-email">Email</label>
-                  <input id="s-email" name="email" type="email" autocomplete="email" required />
+                  <div class="verified-address"><label for="s-email">Verified email</label><button id="s-email-change" type="button">Change</button></div>
+                  <input maxlength="200" id="s-email" name="email" readonly type="email" autocomplete="email" required />
                 </div>
                 <div class="field">
                   <label for="s-phone">Phone</label>
@@ -224,7 +204,7 @@ function gtag_report_conversion(url) {
               <div class="field-row">
                 <div class="field">
                   <label for="s-password">Password</label>
-                  <input id="s-password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required />
+                  <input id="s-password" name="password" maxlength="200" type="password" autocomplete="new-password" placeholder="At least 8 characters" required />
                 </div>
                 <div class="field">
                   <label for="s-confirm">Confirm password</label>
@@ -232,231 +212,53 @@ function gtag_report_conversion(url) {
                 </div>
               </div>
               <div class="field">
-                <label for="s-notes">Anything else we should know? (optional)</label>
-                <textarea id="s-notes" name="notes" style="min-height:56px;"></textarea>
+                <label for="s-volume">Estimated monthly card volume</label>
+                <select id="s-volume" name="monthlyCardVolumeRange" required>
+                  <option value="" disabled selected>Choose a range</option>
+                  <option value="under20">Under $20,000</option>
+                  <option value="20to30">$20,000 – $29,999</option>
+                  <option value="30to40">$30,000 – $39,999</option>
+                  <option value="40plus">$40,000 or more</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="s-notes">Notes (optional)</label>
+                <textarea maxlength="5000" id="s-notes" name="notes"></textarea>
               </div>
               <div class="hp" aria-hidden="true">
                 <label for="s-website">Website</label>
                 <input id="s-website" name="website" type="text" tabindex="-1" autocomplete="off" />
               </div>
+              <label class="signup-agreement" for="s-agreement">
+                <input type="checkbox" id="s-agreement" value="2026-12-15" required autocomplete="off">
+                <span>I agree to the <a href="/terms" target="_blank" rel="noopener">Terms of Service</a> and acknowledge the <a href="/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+              </label>
               <button type="submit" class="button form-submit" id="signupSubmit">Create account</button>
               <p class="form-status" id="signupStatus" role="status"></p>
             </form>
           </div>
 
         </div>
-
-        <div id="doneView" style="display:none; text-align:center; padding: 24px 0 12px;">
-          <div style="width:56px;height:56px;border-radius:50%;background:#dcfce7;color:#166534;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          </div>
-          <h3 style="margin-bottom:8px;">Account created.</h3>
-          <p style="color:#475569;font-size:15px;max-width:340px;margin:0 auto;">We are setting up your store. We will email you at <strong id="doneEmail"></strong> as soon as it is ready.</p>
-          <div style="margin:26px auto 0;max-width:360px;padding:18px 20px;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc;">
-            <p style="color:#0f172a;font-size:15px;font-weight:600;margin:0 0 6px;">Want to get going today?</p>
-            <p style="color:#475569;font-size:14px;margin:0 0 14px;">Book a quick call and we will walk you through everything — your products, your hardware, your first sale.</p>
-            <a href="/book" class="button" style="width:100%;justify-content:center;">Book a meeting</a>
-          </div>
-        </div>
-
-        <div class="card-foot" id="cardFoot">
-          <button type="button" class="back-btn" id="backBtn">Back</button>
-          <button type="button" class="skip-btn" id="skipBtn">Skip to sign up</button>
-          <p class="login-hint">Already have an account? <a href="/login/">Log in</a></p>
-        </div>
+      <div class="card-foot" id="cardFoot">
+        <button type="button" class="back-btn" id="backBtn">Back</button>
+        <button type="button" class="skip-btn" id="skipBtn">Skip to sign up</button>
       </div>
-    </div>
+    </section>
   </div>
-</section>
-
+  </div>
 </main>
+<footer class="site-footer">
+  <div class="shell">
+    <div class="store-map">
+      <div><a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems"><img src="/assets/sleet-mark.svg" width="33" height="38" alt=""><span class="footer-name">SleetPOS<small>Powered by Sleet Systems</small></span></a><a href="tel:+19149242638">914-924-2638</a></div>
+      <div><h2>Products</h2><a href="/#processing">Payments</a><a href="/features/">POS features</a><a href="/?view=pricing">Get pricing</a></div>
+      <div><h2>Services</h2><a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/partnerships/">Partnerships</a></div>
+      <div><h2>Get in touch</h2><a href="/book/">Book a visit</a><a href="mailto:sales@sleetsystems.com">Contact sales</a><a href="/support/">Support</a></div>
+      <div><h2>Account</h2><a href="/login/">Log in</a><a href="/signup/">Sign up</a></div>
+    </div>
+    <div class="fine"><a href="https://sleetsystems.com/">© 2026 Sleet Systems Inc.</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button></div>
+  </div>
+</footer>
 
-<footer class="site-footer"><div class="shell footer-top"><div class="footer-brand"><a href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a><p>POS and business software<br />by Sleet Systems, New York.</p></div><div><h3>Products &amp; Services</h3><a href="/websites/">Websites</a><a href="/store-signage/">Store Displays &amp; Signage</a><a href="/#dual-price-labels">Dual-price labels</a><a href="/#difference">Why SleetPOS</a><a href="/#customer-promotions">Customer promotions</a><a href="/#product-views">Product views</a><a href="/features/">POS features</a><a href="/#food-service">Kitchen &amp; menus</a><a href="/#store-setup">Store setup</a><a href="/#compare">Compare POS systems</a><a href="/#businesses">Your business</a><a href="/?view=pricing">Pricing</a></div><div><h3>Let’s talk</h3><a href="/book/">Book a demo</a><a href="/support">Support</a><a href="/partnerships/">Partnerships</a><a href="mailto:support@sleetsystems.com">Email our team</a></div><div><h3>Your account</h3><a href="/login/">Log in</a><a href="/signup/">Sign up</a><a href="https://sleetsystems.com/">About Sleet Systems</a></div></div><div class="shell footer-bottom"><p>© 2026 Sleet Systems Inc.</p><div><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></footer>
-
-<script>
-  (function () {
-    var answers = {};
-    var current = 0;
-    var firstStep = true;
-    var steps = document.querySelectorAll(".step");
-    var TOTAL = steps.length;
-    var fill = document.getElementById("progressFill");
-    var backBtn = document.getElementById("backBtn");
-    var otherWrap = document.getElementById("otherWrap");
-    var otherInput = document.getElementById("otherInput");
-
-    function show(n) {
-      current = n;
-      steps.forEach(function (s) {
-        s.classList.toggle("active", Number(s.dataset.step) === n);
-      });
-      const activeHeading = document.querySelector('.step.active h3');
-      if (activeHeading && !firstStep) { activeHeading.tabIndex = -1; activeHeading.focus({ preventScroll: true }); }
-      firstStep = false;
-      document.querySelectorAll('.opts').forEach(function (group) {
-        group.querySelectorAll('.opt').forEach(function (button) {
-          button.setAttribute('aria-pressed', String(answers[group.dataset.key] === button.textContent.trim()));
-        });
-      });
-      fill.style.width = ((n + 1) / TOTAL * 100) + "%";
-      backBtn.classList.toggle("show", n > 0);
-      document.getElementById("skipBtn").classList.toggle("hide", n === TOTAL - 1);
-      if (n !== 0) otherWrap.classList.remove("show");
-    }
-    document.getElementById("skipBtn").addEventListener("click", function () {
-      show(TOTAL - 1);
-    });
-
-    document.querySelectorAll(".opts").forEach(function (group) {
-      group.addEventListener("click", function (e) {
-        var b = e.target.closest(".opt");
-        if (!b) return;
-        if (b.dataset.other) {
-          otherWrap.classList.add("show");
-          otherInput.focus();
-          return;
-        }
-        answers[group.dataset.key] = b.textContent.trim();
-        show(current + 1);
-      });
-    });
-
-    function otherGo() {
-      var v = otherInput.value.trim();
-      if (!v) { otherInput.focus(); return; }
-      answers.storeType = "Other: " + v;
-      show(1);
-    }
-    document.getElementById("otherGo").addEventListener("click", otherGo);
-    otherInput.addEventListener("keydown", function (e) {
-      if (e.key === "Enter") { e.preventDefault(); otherGo(); }
-    });
-
-    backBtn.addEventListener("click", function () {
-      if (current > 0) show(current - 1);
-    });
-
-    var form = document.getElementById("signupForm");
-    var btn = document.getElementById("signupSubmit");
-    var status = document.getElementById("signupStatus");
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var data = {
-        name: form.name.value.trim(),
-        store: form.store.value.trim(),
-        email: form.email.value.trim(),
-        phone: form.phone.value.trim(),
-        password: form.password.value,
-        notes: form.notes.value.trim(),
-        website: form.website.value,
-        storeType: answers.storeType || "",
-        registers: answers.registers || "",
-        currentPos: answers.currentPos || "",
-        timeline: answers.timeline || "",
-        websiteInterest: answers.websiteInterest || ""
-      };
-      status.className = "form-status";
-      if (!data.name || !data.store || !data.email || !data.phone || !data.password) {
-        status.textContent = "Please fill in your name, store name, email, phone, and password.";
-        status.className = "form-status err";
-        return;
-      }
-      if (!form.email.validity.valid) {
-        status.textContent = "Enter a valid email address.";
-        status.className = "form-status err";
-        form.email.focus();
-        return;
-      }
-      if (data.phone.replace(/[^0-9]/g, "").length < 10) {
-        status.textContent = "That phone number looks too short — we use it to call you and get your store set up.";
-        status.className = "form-status err";
-        return;
-      }
-      if (data.password.length < 8) {
-        status.textContent = "Your password needs at least 8 characters.";
-        status.className = "form-status err";
-        return;
-      }
-      if (data.password !== form.confirm.value) {
-        status.textContent = "The passwords do not match.";
-        status.className = "form-status err";
-        return;
-      }
-      btn.disabled = true;
-      btn.setAttribute('aria-busy', 'true');
-      btn.textContent = "Creating your account…";
-      fetch("/api/signup", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data)
-      }).then(function (r) {
-        if (r.status === 409) throw new Error("exists");
-        if (!r.ok) throw new Error("bad status " + r.status);
-        return r.json();
-      }).then(function () {
-        btn.removeAttribute('aria-busy');
-        gtag_report_conversion(); // Google Ads "Contact" conversion: account created
-        document.getElementById("quiz").style.display = "none";
-        document.getElementById("cardFoot").style.display = "none";
-        document.getElementById("progressFill").style.width = "100%";
-        document.getElementById("doneEmail").textContent = data.email;
-        document.getElementById("doneView").style.display = "block";
-      }).catch(function (err) {
-        if (err.message === "exists") {
-          status.innerHTML = 'This email already has an account. <a href="/login/" style="color:#2563eb;font-weight:600;">Log in instead</a>, or use a different email.';
-        } else {
-          status.textContent = "Something went wrong. You can email us directly at sales@sleetsystems.com.";
-        }
-        status.className = "form-status err";
-        btn.disabled = false;
-        btn.removeAttribute('aria-busy');
-        btn.textContent = "Create account";
-      });
-    });
-
-    // arriving from an industry card on the front page: preselect the store
-    // type and start at question two
-    var pre = new URLSearchParams(location.search).get("type");
-    if (pre && pre !== "other") {
-      var valid = Array.prototype.some.call(
-        document.querySelectorAll('.opts[data-key="storeType"] .opt'),
-        function (b) { return b.textContent.trim() === pre; }
-      );
-      if (valid) {
-        answers.storeType = pre;
-        show(1);
-      } else {
-        show(0);
-      }
-    } else if (pre === "other") {
-      show(0);
-      otherWrap.classList.add("show");
-      otherInput.focus();
-    } else {
-      show(0);
-    }
-  })();
-
-  // banner hides scrolling down, returns scrolling up
-
-</script>
-
-<script>
-// phone formats itself as (555) 123-4567 while they type
-(function () {
-  var el = document.getElementById("s-phone");
-  if (!el) return;
-  el.addEventListener("input", function () {
-    var d = el.value.replace(/[^0-9]/g, "");
-    if (d.length === 11 && d.charAt(0) === "1") d = d.slice(1);
-    d = d.slice(0, 10);
-    var out = d;
-    if (d.length > 6) out = "(" + d.slice(0, 3) + ") " + d.slice(3, 6) + "-" + d.slice(6);
-    else if (d.length > 3) out = "(" + d.slice(0, 3) + ") " + d.slice(3);
-    else if (d.length > 0) out = "(" + d;
-    el.value = out;
-  });
-})();
-</script>
 </body>
 </html>

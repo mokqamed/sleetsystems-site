@@ -1,0 +1,71 @@
+/* A real thermal-label canvas runs through the printer's original slot. */
+.print-demo .outlet{display:block;text-align:initial;border:0}
+.print-demo .printed{display:block;padding:0;width:100%}
+.print-demo .outlet canvas,.design-proof canvas{display:block;width:100%;height:auto}
+.print-demo .outlet canvas{mix-blend-mode:multiply}
+.print-demo .shelf-fallback{display:block;padding:8%;font-size:2.6cqw;line-height:1.35}
+.print-demo .cut-paper{
+  position:absolute;left:6%;width:88%;top:0;transform-origin:top;
+  background:#fffefa;box-shadow:0 1cqw 2.4cqw #0f141f66;animation:shelf-cut .29s ease-in forwards
+}
+@keyframes shelf-cut{from{transform:rotateX(10deg)}to{transform:translateY(110%) rotateX(12deg)}}
+.shelf-controls{display:flex;align-items:stretch;gap:9px}
+.shelf-controls .design-launch{align-items:center;justify-content:center;gap:7px}
+.shelf-controls .design-launch svg{width:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.shelf-controls .design-launch:disabled{opacity:.6}
+@container (max-width:378px){
+  #business-demo .shelf-controls{gap:6px}
+  #business-demo .shelf-controls button{padding-inline:10px;font-size:12px}
+  .shelf-controls .long-word{display:none}
+}
+@container (max-width:305px){
+  #business-demo .shelf-controls button{padding-inline:8px}
+  .shelf-controls .design-launch svg{display:none}
+}
+.shelf-editor{
+  width:min(414px,100vw - 24px);max-width:none;padding:0;border:0;border-radius:24px;
+  max-height:calc(100dvh - 24px);overscroll-behavior:contain;
+  background:#f8fbfc;color:var(--ink);box-shadow:0 22px 110px #0c213238;
+  font:600 14px/1.3 Manrope,sans-serif;letter-spacing:-.018em
+}
+.shelf-editor::backdrop{background:#0c213256;backdrop-filter:blur(7px)}
+.shelf-editor form{display:grid;gap:15px;padding:18px 22px 22px}
+.shelf-editor header,.design-fields,.design-confirm{display:flex;align-items:center;justify-content:space-between}
+.shelf-editor header strong{font-size:24px;letter-spacing:-.045em;font-weight:650}
+.shelf-editor .dismiss-design{
+  display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#e7eff2;font-size:23px;font-weight:450
+}
+.design-proof{display:grid;place-items:center;aspect-ratio:1.8;margin:0 4%;box-shadow:0 1px 2px #0c213224,0 7px 17px #0c21320c}
+.design-styles{display:grid;grid-template-columns:1fr 1.25fr 1fr;padding:4px;border-radius:40px;background:#e7eff2}
+.design-styles button{min-height:37px;font-size:13px;font-weight:630;letter-spacing:-.018em;border-radius:30px}
+.design-styles button[aria-pressed=true]{background:white;box-shadow:0 2px 6px #0c21321f}
+.design-name{display:grid;gap:7px}
+.design-name input{
+  border:1px solid #cbd9df;background:white;border-radius:11px;font:500 16px/1.4 Manrope,sans-serif;
+  width:100%;min-width:0;padding:10px 12px;user-select:text
+}
+.design-fields{justify-content:flex-start;gap:22px}
+.design-fields label{display:flex;align-items:center;gap:8px;min-height:32px;cursor:pointer}
+.design-fields input{margin:0;accent-color:var(--ink);width:18px;height:18px;cursor:pointer}
+.design-confirm{padding-top:14px;border-top:1px solid #dce5e8}
+.design-confirm span{font-size:13px;color:#4d6375}
+.shelf-editor .button{font-size:14px;min-height:43px;padding:10px 18px}
+@media(max-width:355px),(max-height:625px){
+  .shelf-editor form{gap:10px;padding:13px 15px 15px}
+  .design-confirm{padding-top:9px}
+  .shelf-editor .button{padding:9px 13px;font-size:13px}
+  .design-styles button{font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .shelf-editor[open]{animation:shelf-editor-in .29s cubic-bezier(.2,.8,.2,1)}
+  @keyframes shelf-editor-in{from{opacity:0;transform:translateY(10px) scale(.965)}}
+}
+#examples .open-designer{
+  margin-left:auto;letter-spacing:-.018em;font-size:14px;font-weight:650;
+  border-radius:30px;padding:10px 16px;background:#eaf4fa;color:#004d76
+}
+#examples .open-designer:hover{background:#d9effa}
+@media(max-width:480px){
+  #examples .dialog-top{flex-wrap:wrap;padding-block:12px}
+  #examples .open-designer{order:1;margin:0;font-size:13px;padding:7px 13px}
+}

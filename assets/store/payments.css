@@ -1,0 +1,94 @@
+/* The photo and dedicated 4:3 films fill the same frame on every tab. */
+.pay-stage{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:20px;background:#e8f1f7}
+.pay-stage :is(.tap,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pay-stage video{cursor:pointer}
+.pay-stage .transport{right:clamp(9px,1.15vw,18px);bottom:clamp(9px,1.15vw,18px)}
+@media(max-width:740px){
+ .pay-stage{margin:20px 0 0;border-radius:16px}
+ .pay-stage .transport{width:40px;height:40px}
+}
+#processing{display:grid;grid-template-columns:51% 42%;align-items:center;justify-content:space-between;gap:0}
+.pay-tabs{display:flex;gap:clamp(18px,2vw,33px);border-bottom:1px solid var(--line)}
+.pay-tabs button{position:relative;font-size:clamp(14px,1.05vw,16px);font-weight:600;letter-spacing:-.018em;white-space:nowrap;color:var(--soft);padding:13px 0 15px}
+.pay-tabs button:hover,.pay-tabs [aria-selected=true]{color:var(--ink)}
+.pay-tabs button[aria-selected=true]::after{content:"";position:absolute;height:3px;border-radius:14px;inset:auto 0 -1px;background:var(--ink)}
+.payment-copy{padding:0 6% 3% 0;display:grid;grid-template-columns:minmax(0,1fr)}
+.payment-copy [role=tabpanel]{grid-area:2/1}
+/* Reserve the largest panel's height so the tab under the pointer never moves. */
+@media(min-width:741px){
+ .payment-copy [role=tabpanel][hidden]{display:block!important;visibility:hidden;pointer-events:none}
+}
+#overview-view .payment-copy h2{font-size:clamp(50px,5.05vw,84px);line-height:1.015;margin:clamp(25px,3vw,48px) 0 18px;max-width:12ch;letter-spacing:-.057em}
+#overview-view .payment-copy #base-plan h2{font-size:clamp(35px,3.25vw,56px);max-width:none}
+#base-plan h2 span{display:block;font-size:clamp(83px,8vw,129px);font-weight:525;letter-spacing:-.07em;margin-bottom:5px}
+.payment-copy p{font-size:clamp(16px,1.24vw,21px);line-height:1.5;color:var(--soft);letter-spacing:-.014em;max-width:38ch}
+#base-plan p{font-size:clamp(14px,1.04vw,17px);max-width:49ch}
+.payment-copy .actions{margin-top:clamp(24px,2.3vw,40px);gap:12px 24px}
+.processing .plain{font-size:14px}
+.transport{position:absolute;right:18px;bottom:18px;border-radius:100%;display:grid;place-items:center;height:43px;width:43px;background:#ffffffea;box-shadow:0 1px 6px #0c21320e;transition:background .25s}
+.transport:hover{background:#cfe5f6}
+.transport path{display:none}
+.transport[data-mode=play] .play-it,.transport[data-mode=replay] .replay-it,.transport[data-mode=pause] .pause-it{display:block}
+.labels{overflow:hidden;background:#e8f2f8}
+.label-inner{position:relative;display:grid;grid-template-columns:44.5% 55.5%;align-items:center;min-height:0}
+.shelf-text{position:relative;z-index:1;padding:clamp(52px,5vw,84px) 0 clamp(76px,6vw,96px) 3%}
+#overview-view .shelf-text h2{max-width:15ch;line-height:1.045;font-size:clamp(40px,4.2vw,72px);text-wrap:balance}
+.shelf-text p{font-size:clamp(16px,1.36vw,22px);letter-spacing:-.02em;line-height:1.44;margin-top:18px;max-width:35ch;text-wrap:pretty}
+.label-options{display:grid;justify-items:start;margin-top:clamp(21px,2vw,36px);gap:0}
+.label-options .button{margin-bottom:16px}
+.label-options a{display:flex;align-items:center;gap:10px;min-height:44px;padding:9px 0;font-size:clamp(14px,1.12vw,18px);line-height:1.36;font-weight:620;letter-spacing:-.021em;text-wrap:pretty}
+.label-options a:last-child{font-size:clamp(13px,1vw,16px);color:#415769}
+.label-options svg{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
+.label-options a:hover{color:#00598a;text-decoration:underline;text-underline-offset:4px}
+.shelf-movie{position:relative;width:110%;aspect-ratio:4/3;display:grid}
+.label-picture,.shelf-movie video{display:block;width:100%;height:100%}
+.shelf-movie video{position:absolute;inset:0;object-fit:cover;mask-image:linear-gradient(to right,transparent,#000 3%)}
+/* Keep the controls and the model note inside the same frame. */
+.label-inner small{position:absolute;bottom:24px;left:1.4%;color:var(--soft);font-size:12px;z-index:1}
+.shelf-movie .transport{right:max(20px,5vw)}
+@media(min-width:1580px){
+ .shelf-movie{width:calc(100% + (100vw - 1376px)/2);max-width:1100px}
+ .shelf-movie video{mask-image:linear-gradient(to right,transparent,#000 5%,#000 94%,transparent)}
+}
+@media(max-width:1080px){
+ .payment-copy{padding-right:0}
+ .pay-tabs{gap:0;justify-content:space-between}
+ .pay-tabs button{font-size:14px}
+ .payment-copy .actions{gap:9px 18px}
+ #processing{grid-template-columns:48% 47%}
+ .label-inner small{left:0}
+ .shelf-text{padding-left:0;padding-right:4%}
+ .shelf-movie{min-height:100%}
+ .label-options a{max-width:29ch}
+}
+@media(max-width:885px){
+ #processing{grid-template-columns:47.5% 49%}
+ #overview-view .payment-copy h2{font-size:43px}
+ .pay-tabs button{font-size:13px}
+ .payment-copy .actions{gap:6px 12px}
+ .processing .plain{font-size:13px}
+ .payment-copy .button{font-size:14px;padding-inline:17px}
+ #overview-view .payment-copy #base-plan h2{font-size:32px}
+}
+@media(max-width:740px){
+ #processing{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .payment-copy{display:contents}
+ .pay-tabs{order:-1}
+ .pay-tabs button{font-size:clamp(13px,3.5vw,16px)}
+ #overview-view .payment-copy h2,#overview-view .payment-copy #base-plan h2{font-size:clamp(35px,8.7vw,49px);max-width:100%;margin:25px 0 12px}
+ #base-plan h2 span{display:inline;font-size:inherit;font-weight:inherit;letter-spacing:inherit}
+ .payment-copy p,#base-plan p{font-size:14px;max-width:44ch}
+ .payment-copy .actions{gap:10px 18px;margin-top:21px}
+ .label-inner{display:flex;flex-direction:column;gap:0}
+ .shelf-text{padding:46px 0 14px;width:100%}
+ #overview-view .shelf-text h2{font-size:clamp(35px,9.2vw,49px);max-width:17ch}
+ .shelf-text p{margin-top:14px}
+ .label-options .button{margin-bottom:12px}
+ .label-options a{max-width:100%}
+ .shelf-movie{width:111.11%;min-height:0}
+ .shelf-movie video{mask-image:linear-gradient(transparent,#000 5%)}
+ .shelf-movie .transport{bottom:13px;right:5%}
+ .label-inner small{bottom:18px;background:#e8f2f8e0;border-radius:5px;padding:4px 7px;font-size:11px}
+}
+@media(max-width:365px){.pay-tabs button{font-size:12px}.payment-copy .actions{gap:7px 12px}}
+

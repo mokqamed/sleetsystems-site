@@ -1,0 +1,58 @@
+/* The cup and the two phones share a camera, shadows and counter plane. */
+#showcase[data-store=cafe] .hero-text:has(#cafe-order:not([hidden])) #business-mode{
+  background:#ffffff87;box-shadow:inset 0 0 0 1px #ffffff9e;color:var(--ink)
+}
+#showcase[data-store=cafe] .hero-text:has(#cafe-order:not([hidden])) #business-mode:hover{background:white}
+#business-demo .daybreak-demo{
+  width:min(106cqw,91cqh);aspect-ratio:10/9;bottom:9%;color:var(--tint);pointer-events:none
+}
+#business-demo[data-scene=cafe] .order-foot .scene-pill{
+  color:white;background:var(--ink);box-shadow:none
+}
+#business-demo[data-scene=cafe] .order-foot .scene-pill:hover{background:#1c3950}
+.daybreak-portrait,.daybreak-value{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.daybreak-value text{font:650 5.85px system-ui,sans-serif;fill:white;letter-spacing:-.14px}
+.daybreak-demo[data-device=google] text{font-family:TestStore,Arial,sans-serif;font-weight:700;font-size:5.42px}
+.daybreak-award{
+  position:absolute;top:6.6%;left:1%;width:56%;display:grid;justify-items:center;line-height:1.18;
+  opacity:0;transform:translateY(16%);font-size:clamp(13px,3.55cqw,24px)
+}
+.daybreak-award b{font-size:clamp(23px,7.3cqw,60px);letter-spacing:-.052em;font-weight:680}
+.daybreak-award>span{display:flex;align-items:center;font-weight:610;letter-spacing:-.025em;gap:.3em;margin-top:.23em}
+.daybreak-award svg{width:1.12em;stroke:white;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;fill:none;border-radius:50%;background:#246348}
+.daybreak-demo.no-order .daybreak-award svg{display:none}
+.daybreak-demo.is-earned .daybreak-award{opacity:1;transform:none}
+.daybreak-announcement{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.daybreak-controls{display:flex;align-items:center;gap:10px}
+.daybreak-controls .pass-replay{
+  display:grid;place-items:center;width:44px;aspect-ratio:1;background:#ffffff8f;border:1px solid white;
+  border-radius:50%;box-shadow:0 4px 13px #1423310d
+}
+.daybreak-controls .pass-replay:hover{background:white}
+.pass-replay svg{width:46%;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:no-preference){
+  .daybreak-demo.is-earned .daybreak-award{transition:opacity .24s ease-out,transform .48s cubic-bezier(.17,.81,.32,1)}
+  .daybreak-value text{transform-box:fill-box;transform-origin:center}
+  .daybreak-demo.is-earned:not(.no-order) text{animation:earned-points .65s ease-out}
+  .daybreak-demo.is-scanning .pass-beam{
+    position:absolute;top:48.8%;left:60.25%;width:22.3%;height:2px;border-radius:100%;
+    rotate:2.2deg;background:#ed4936;box-shadow:0 0 6px 2px #ff463190;animation:read-code .64s ease-in-out both
+  }
+  .daybreak-demo[data-device=google] .pass-beam{top:62.5%;left:59.95%}
+  @keyframes read-code{0%{opacity:0}18%,75%{opacity:1}100%{opacity:0;translate:-.5cqw 16cqw}}
+  @keyframes earned-points{45%{scale:1.15}}
+}
+@media(max-width:549px),(max-width:710px) and (min-height:550px),(max-width:1100px) and (max-aspect-ratio:1/1){
+  #business-demo .daybreak-demo{width:min(102cqw,92cqh);bottom:max(14%,(100cqh - 91cqw)*.5 + 6%)}
+}
+@media(max-height:680px){
+  #business-demo .daybreak-demo{width:min(106cqw,88cqh);bottom:16%}
+  .daybreak-controls .pass-replay{width:38px}
+  .daybreak-award{font-size:clamp(11px,3.9cqw,19px)}
+  .daybreak-award b{font-size:clamp(18px,7.3cqw,42px)}
+  .daybreak-award{top:5.6%}
+}
+@container (max-width:340px){
+  #business-demo .daybreak-controls{gap:5px}
+  #business-demo .daybreak-controls .scene-choices button{font-size:12px;padding-inline:9px}
+}

@@ -1,58 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-storefront>
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Google tag (gtag.js) -->
 
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  if (['www.sleetpos.com', 'sleetpos.com', 'sleetsystems.com', 'www.sleetsystems.com'].includes(location.hostname)) {
-    var tag = document.createElement('script');
-    tag.async = true;
-    tag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18447036836';
-    document.head.appendChild(tag);
-    gtag('config', 'AW-18447036836');
-  }
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="SleetPOS brings checkout, kitchen displays, kitchen tickets, modifiers and inventory together for restaurants, cafés, delis and retail. Our team helps set up your business." />
-<title>SleetPOS | POS for Restaurants, Cafés & Retail</title>
+<meta name="description" content="Card processing, dual pricing and point of sale for independent retailers, cafés and restaurants." />
+<title>SleetPOS | All-in-one POS for small businesses</title>
 <link rel="canonical" href="https://www.sleetpos.com/" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SleetPOS" />
-<meta property="og:title" content="SleetPOS | POS for Restaurants, Cafés & Retail" />
-<meta property="og:description" content="SleetPOS brings checkout, kitchen displays, kitchen tickets, modifiers and inventory together for restaurants, cafés, delis and retail. Our team helps set up your business." />
+<meta property="og:title" content="SleetPOS | All-in-one POS for small businesses" />
+<meta property="og:description" content="Card processing, dual pricing and point of sale for independent retailers, cafés and restaurants." />
 <meta property="og:url" content="https://www.sleetpos.com/" />
-<meta property="og:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta property="og:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SleetPOS | POS for Restaurants, Cafés & Retail" />
-<meta name="twitter:description" content="SleetPOS brings checkout, kitchen displays, kitchen tickets, modifiers and inventory together for restaurants, cafés, delis and retail. Our team helps set up your business." />
-<meta name="twitter:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta name="twitter:title" content="SleetPOS | All-in-one POS for small businesses" />
+<meta name="twitter:description" content="Card processing, dual pricing and point of sale for independent retailers, cafés and restaurants." />
+<meta name="twitter:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -119,15 +89,14 @@ function gtag_report_conversion(url) {
       "applicationSubCategory": "All-in-one point of sale (POS) system",
       "operatingSystem": "Android, iOS, Web",
       "url": "https://www.sleetpos.com/",
-      "description": "SleetPOS is a point of sale system for restaurants, cafés, delis, convenience stores and independent retailers. It supports kitchen displays, printed kitchen tickets, item modifiers, checkout, inventory, dual-price shelf labels, customer display promotions, an owner dashboard and an iPhone app. Sleet Systems provides hands-on store setup and catalogue preparation.",
-      "image": "https://www.sleetpos.com/assets/og-sleetpos.jpg",
+      "description": "Card processing, dual pricing and point of sale for independent retailers, cafés and restaurants.",
+      "image": "https://www.sleetpos.com/assets/store/share.jpg",
       "screenshot": "https://www.sleetpos.com/assets/current_register_cafe.webp",
       "featureList": [
         "Fast checkout with barcode scanning",
         "Kitchen display system for paid menu orders",
         "Printed pickup slips and restaurant kitchen tickets",
         "Item modifiers and add-ons",
-        "Team-assisted store setup and product-and-price barcode catalogue preparation",
         "Live inventory",
         "Cash and card pricing on every sale",
         "Customer-facing display with promotions",
@@ -164,70 +133,265 @@ function gtag_report_conversion(url) {
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="preload" as="image" href="/assets/pos-cafe-20261010.webp" />
-<link rel="stylesheet" href="/assets/merchant.css" />
-<script src="/assets/merchant-shell.js" defer></script>
-<script src="/assets/merchant.js" defer></script>
-<link rel="stylesheet" href="/assets/terminal-scene.css" />
-<script src="/assets/terminal-scene.js" defer></script>
-<link rel="stylesheet" href="/assets/showcase.css" />
-<link rel="stylesheet" href="/assets/merchant-system.css" />
-<link rel="stylesheet" href="/assets/product-views.css" />
-<link rel="stylesheet" href="/assets/hero-showcase.css" />
-<script src="/assets/showcase.js" defer></script>
-<link rel="stylesheet" href="/assets/label-showcase.css" />
-<link rel="stylesheet" href="/assets/business-features.css" />
-<script type="module" src="/assets/label-showcase.js"></script>
-<link rel="stylesheet" href="/assets/pos-product.css" />
-<link rel="stylesheet" href="/assets/services-nav.css" />
-<link rel="stylesheet" href="/assets/services.css" />
-<link rel="stylesheet" href="/assets/brand.css" />
+<link rel="preload" as="font" type="font/ttf" crossorigin href="/assets/counter/manrope.ttf">
 <link rel="stylesheet" href="/assets/sleet-loading.css">
+
+<link rel="stylesheet" href="/assets/store/main.css">
+<link rel="stylesheet" href="/assets/label-showcase.css">
+<link rel="stylesheet" href="/assets/store/sales.css">
+<script type="module" src="/assets/store/home.js"></script>
+<link rel="stylesheet" href="/assets/store/base.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<script defer src="/assets/store/nav.js"></script>
+<link rel="preload" as="image" href="/assets/store/card-face.svg" media="(prefers-reduced-motion: no-preference)" fetchpriority="low">
+<link rel="stylesheet" href="/assets/store/counter-floor.css">
+<link rel="stylesheet" href="/assets/store/scenes.css">
+<link rel="stylesheet" href="/assets/store/counter-order.css">
+<link rel="stylesheet" href="/assets/store/cafe-pass.css">
+<link rel="stylesheet" href="/assets/store/grocery-demo.css">
+<link rel="stylesheet" href="/assets/store/convenience-demo.css">
+<link rel="stylesheet" href="/assets/store/payments.css">
+<link rel="stylesheet" href="/assets/store/passes.css">
+<link rel="stylesheet" href="/assets/store/quote.css">
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
-<body>
+<body class="merchant-store">
+<div id="sleet-arrival" role="status" aria-label="Loading SleetPOS">
+  <div class="crystal">
+    <svg viewBox="0 0 418 480" fill="none" stroke="#0f97be" stroke-width="6" stroke-linecap="round" aria-hidden="true">
+      <path pathLength="2" d="M209 240V38 M209 240V440"/>
+      <path pathLength="2" d="M209 240 381 139 M209 240 36 339"/>
+      <path pathLength="2" d="M209 240 381 339 M209 240 36 139"/>
+      <path pathLength="4" d="M209 114 147 83 M209 114 271 83 M209 369 147 395 M209 369 271 395"/>
+      <path pathLength="4" d="M310 180 313 108 M310 180 374 215 M104 298 103 372 M104 298 43 265"/>
+      <path pathLength="4" d="M310 298 313 373 M310 298 374 263 M104 181 104 108 M104 181 43 214"/>
+    </svg>
+    <img src="/assets/sleet-mark.svg" width="418" height="480" fetchpriority="high" alt="">
+  </div>
+  <span class="arrival-credit" aria-hidden="true">Powered by Sleet Systems</span>
+</div>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="shell header-inner">
-<a class="brand" href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
-<nav id="site-nav" aria-label="Main navigation">
-<a href="/" data-main-tab="overview">Overview</a>
-<div class="services-menu">
-<button class="services-toggle" type="button" aria-expanded="false" aria-controls="services-panel">Products &amp; Services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-<div class="services-panel" id="services-panel" hidden>
-<a href="/features/"><strong>POS Systems</strong><span>Checkout, equipment &amp; kitchen displays</span></a>
-<a href="/websites/"><strong>Websites</strong><span>For cafés, shops &amp; other businesses</span></a>
-<a href="/store-signage/"><strong>Store Displays &amp; Signage</strong><span>Menu boards, light boxes &amp; shelving strips</span></a>
-</div></div>
-<a href="/#businesses">Your business</a><a href="/?view=pricing" data-main-tab="pricing">Pricing</a><a class="login-link" href="/login/">Log in</a><a class="button button-small" href="/book/">Book a demo</a>
-</nav>
-</div></header>
+<header class="site-header">
+  <div class="mast shell">
+    <a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems">
+      <img src="/assets/sleet-mark.svg" width="418" height="480" alt="">
+      <span class="brand-type">SleetPOS</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation" id="main-links">
+      <a href="/#processing">Payments</a>
+      <a href="/features/">Features</a>
+      <div class="site-more">
+        <button type="button" aria-expanded="false" aria-controls="more-links">More<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m1 1.5 5 5 5-5"/></svg></button>
+        <div id="more-links" hidden>
+          <a href="/?view=pricing" data-price-link>Get pricing</a>
+          <a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/support/">Support</a><a href="/partnerships/">Partnerships</a>
+        </div>
+      </div>
+      <a class="visit-mobile" href="/book/">Book a visit</a>
+      <a class="login-mobile" href="/login/">Log in</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="visit-wide" href="/book/">Book a visit</a>
+      <a class="login-wide" href="/login/">Log in</a>
+      <a class="book-link" href="/signup/">Sign up</a>
+      <button class="toggle-site" aria-label="Menu" aria-controls="main-links" aria-expanded="false" type="button"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
 <main id="main">
-<div id="overview-view" class="page-view">
-<section class="merchant-hero shell" id="showcase" aria-labelledby="hero-title">
-  <div class="merchant-hero-copy">
-    <h1 id="hero-title">Your business.<br />One POS.</h1>
-    <p>From the morning rush to the last sale. Checkout, kitchen and inventory—set up for your business.</p>
-    <div class="merchant-hero-actions"><a class="button" href="/book/">Book a demo</a><a class="text-link" href="/#features">Explore SleetPOS</a></div>
-  </div>
-  <div class="merchant-hero-visual">
-    <div class="pos-product">
-      <img class="pos-product-image" src="/assets/pos-cafe-20261010.webp" width="6140" height="4912" alt="SleetPOS terminal showing the café checkout with a croissant, latte and iced latte" fetchpriority="high" />
-    </div>
-  </div>
-</section>
-<div class="merchant-strip"><div class="shell"><p>Built for independent businesses.</p><ul><li>Restaurants</li><li>Cafés</li><li>Delis</li><li>Retail &amp; more</li></ul></div></div>
-<nav class="feature-jumps shell" aria-label="Explore more SleetPOS features"><a href="#food-service">Kitchen &amp; menus</a><a href="#store-setup">We set up your business</a><a href="#compare">Compare POS systems</a></nav>
-<section class="label-feature" id="dual-price-labels" aria-labelledby="labels-title">
-  <span class="anchor-alias" id="shelf-labels" aria-hidden="true"></span>
-  <div class="shell">
-    <div class="label-feature-heading">
-      <div><p class="section-label">Custom label designs</p><h2 id="labels-title">Labels that fit<br />what you sell.</h2></div>
-      <div><p>Choose a size, arrange your product details, and print labels for your shelves and packages. See a current shelf label, product layout examples, and upcoming logo and nutrition concepts.</p><a class="text-link" href="/book/">See label printing in a demo</a></div>
-    </div>
-    <div class="label-showcase" id="label-animation" data-label-showcase role="region" aria-label="Animated label designs" aria-busy="true">
+  <div id="overview-view">
+    <section class="daylight" id="showcase" aria-labelledby="hero-title">
+      <div class="counter-scene">
+        <div class="shell stage-inner" id="product-views">
+          <div class="hero-text">
+            <button type="button" class="business-toggle" id="change-business" aria-controls="business-picker" aria-haspopup="dialog" aria-expanded="false" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11v9h16v-9M9 20v-6h6v6M2 8l2-5h16l2 5a3.33 3.33 0 0 1-6.67 0 3.33 3.33 0 0 1-6.66 0A3.33 3.33 0 0 1 2 8ZM8.67 8l.66-5m6 5-.66-5"/></svg>
+              <span>small businesses.</span><svg class="business-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+            </button>
+            <h1 id="hero-title">All-in-one POS for <span aria-live="polite" aria-atomic="true">small businesses.</span></h1>
+            <div class="actions">
+              <a class="button" href="/features/">Explore features</a>
+              <button type="button" class="button" id="cafe-order" aria-controls="business-demo" hidden>Build a latte</button>
+              <button type="button" class="button" id="business-mode" aria-controls="business-demo turntable" hidden>Rotate POS</button>
+              <button class="film watch" type="button" data-open="checkout-film" aria-haspopup="dialog" aria-controls="checkout-film">
+                <span class="cue" aria-hidden="true"><svg class="cue-play" width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M2 1.7Q2 .5 3.2 1.25L13 7.3Q14 8 13 8.7L3.2 14.75Q2 15.5 2 14.3Z" fill="currentColor"/></svg><svg class="cue-code" width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" fill="currentColor"><path d="M1 2h1.5v14H1zm3 0h3v14H4zm4.5 0h1v14h-1zm3 0h2v14h-2zm3.5 0h1v14h-1zm3 0h3v14h-3z"/></svg></span>
+                <span class="watch-label">Watch checkout</span>
+              </button>
+            </div>
+          </div>
+          <section id="business-demo" aria-label="Try SleetPOS" hidden></section>
+          <div class="model-space">
+            <div data-feature-turntable id="turntable" role="group" aria-label="Explore the SleetPOS register">
+              <div class="model">
+                <img class="poster" src="/assets/store/turntable.webp" alt="SleetPOS dual-screen register on a graphite stand" width="1536" height="1344" fetchpriority="high">
+                <canvas tabindex="0" aria-label="3D register. Drag or use arrow keys to turn. Tap a screen for a closer look. Home resets the view."></canvas>
+                <button type="button" class="inspect" aria-label="Expand register">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+                </button>
+                <div class="zoom"><button type="button" data-zoom="-.18" aria-label="Zoom out">−</button><button type="button" data-zoom=".18" aria-label="Zoom in">+</button></div>
+              </div>
+              <div class="model-caption"><svg class="turn-hint" viewBox="0 0 32 20" aria-hidden="true"><path d="M10 15c-5-.8-8-2.6-8-5 0-3.4 6-6 14-6s14 2.6 14 6-6 6-14 6m4-4-4 4 4 3"/></svg><span class="detail" aria-live="polite">Hold and drag to rotate</span></div>
+              <div class="views" role="group" aria-label="Register angles">
+                <button type="button" data-perspective="counter" aria-pressed="true">360°</button>
+                <button type="button" data-perspective="cashier">Cashier</button>
+                <button type="button" data-perspective="side">Side</button>
+                <button type="button" data-perspective="customer">Customer</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <dialog id="inspect" aria-label="Expanded register"></dialog>
+    </section>
+    <section class="shell processing" id="processing" aria-label="Payments">
+      <div class="payment-shot">
+        <div class="card-art" aria-hidden="true"><img src="/assets/sleet-mark.svg" width="418" height="480" alt=""></div>
+        <div class="pay-stage">
+          <img class="tap" src="/assets/store/payment.webp" width="1536" height="1024" alt="A customer tapping a phone at the card terminal">
+          <video id="pay-film" playsinline muted preload="none" hidden></video>
+          <button type="button" class="transport" data-mode="play" aria-controls="pay-film" aria-label="Play" hidden><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="pause-it" fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="play-it" fill="currentColor" d="M6 4.5 20 12 6 19.5Z"/><path class="replay-it" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 8a8.3 8.3 0 1 1-1 6M5 3v5h5"/></svg></button>
+        </div>
+      </div>
+      <div class="payment-copy">
+        <div role="tablist" aria-label="Payment features" class="pay-tabs">
+          <button id="tab-processing" role="tab" aria-selected="true" aria-controls="base-plan" type="button">Processing</button>
+          <button id="tab-wallet" role="tab" aria-selected="false" aria-controls="passes" tabindex="-1" type="button" data-film="wallet">Wallet passes</button>
+          <button id="tab-prices" role="tab" aria-selected="false" aria-controls="both-prices" tabindex="-1" type="button" data-film="pricing">Dual pricing</button>
+          <button id="tab-display" role="tab" aria-selected="false" aria-controls="buyer-view" tabindex="-1" type="button" data-film="lemon">Display ads</button>
+        </div>
+        <div id="base-plan" role="tabpanel" aria-labelledby="tab-processing">
+          <h2><span>$0</span> in monthly fees for&nbsp;POS&nbsp;software.</h2>
+          <p>You qualify while you process cards with Sleet and report accurate volume. Processing fees and terms apply.</p>
+          <div class="actions"><a class="button" href="/?view=pricing">Get pricing</a><a href="mailto:sales@sleetsystems.com?subject=Card%20processing%20statement%20review&amp;body=I%27d%20like%20a%20processing%20comparison.%20Please%20tell%20me%20how%20to%20share%20my%20statement%20securely." class="plain">Request a rate review</a></div>
+        </div>
+        <div id="passes" role="tabpanel" aria-labelledby="tab-wallet" hidden>
+          <h2>Wallet passes.</h2>
+          <p>Customers save your rewards pass in Apple Wallet or Google Wallet. Their points update after each qualifying sale.</p>
+          <div class="actions"><a class="button" href="#rewards">See both passes</a><a class="plain" href="/features/#f-apple-wallet">Watch a scan</a></div>
+        </div>
+        <div id="both-prices" role="tabpanel" aria-labelledby="tab-prices" hidden>
+          <h2>Cash or card.</h2>
+          <p>Show both prices on the shelf and at checkout, before customers choose how to pay.</p>
+          <div class="actions"><a class="button" href="#dual-price-labels">See shelf labels</a><a class="plain" href="/features/#f-pricing">Explore dual pricing</a></div>
+        </div>
+        <div id="buyer-view" role="tabpanel" aria-labelledby="tab-display" hidden>
+          <h2><strong>Your</strong> ads at <span><strong>your</strong> checkout.</span></h2>
+          <p id="ad-message"><span>Show specials between sales and suggest an add-on beside the cart to help raise average order value.</span><span hidden><strong>$1,050 more in your pocket!</strong><br><small>30-day example · 10 extra lattes a day. After added costs, before tax.</small></span></p>
+          <div class="ad-samples" role="group" aria-label="Choose an ad">
+            <button type="button" aria-controls="pay-film" aria-pressed="true" data-ad="lemon">Lemon water</button>
+            <button type="button" aria-controls="pay-film" aria-pressed="false" data-ad="lunch">Lunch special</button>
+            <button type="button" aria-controls="pay-film" aria-pressed="false" data-ad="ads">Holiday café</button>
+          </div>
+          <div class="actions"><button class="button" type="button" id="swap-display" data-film="customer" aria-controls="pay-film">See the cart</button><button class="plain" type="button" id="turn-to-customer">Turn the register</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="labels" id="dual-price-labels" aria-labelledby="labels-title">
+      <div class="shell label-inner">
+        <div class="shelf-text">
+          <h2 id="labels-title">Avoid fines of up to $500 per violation.</h2>
+          <p>Show cash and credit card prices side by side to help meet New York’s disclosure rules.</p>
+          <div class="label-options">
+            <button type="button" class="button" data-open="examples" aria-haspopup="dialog" aria-controls="examples">Label sizes</button>
+            <a href="/dual-pricing/">What is dual pricing and how do I stay compliant?<svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 10h14m-6-6 6 6-6 6"/></svg></a>
+            <a href="https://dos.ny.gov/credit-card-surcharge-guidance" target="_blank" rel="noopener">New York pricing guide<svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+          </div>
+        </div>
+        <div class="shelf-movie">
+          <a class="label-picture" href="/features/#f-shelf-label" aria-label="Watch the full shelf label demo">
+            <video id="shelf-film" muted playsinline width="1440" height="1080" preload="none" poster="/assets/store/peel.webp" src="/assets/store/peel.mp4" aria-label="The printer prints both prices for sparkling water. The label peels off and sticks to the shelf."></video>
+          </a>
+          <button type="button" class="transport" data-mode="play" aria-label="Play" aria-controls="shelf-film"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="pause-it" fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="play-it" fill="currentColor" d="M6 4.5 20 12 6 19.5Z"/><path class="replay-it" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 8a8.3 8.3 0 1 1-1 6M5 3v5h5"/></svg></button>
+        </div>
+        <small>Printer model may vary.</small>
+      </div>
+    </section>
+    <section class="shell rewards" id="rewards" aria-labelledby="rewards-title" data-wallet="apple">
+      <div class="pass-copy">
+        <h2 id="rewards-title">Your store in<br>their wallet.</h2>
+        <p>Give regulars a rewards pass with your logo, your colors and their points.</p>
+        <div class="pass-options" role="group" aria-label="Preview a rewards pass">
+          <button type="button" data-platform="apple" aria-pressed="true" aria-controls="pass-art">Apple Wallet</button>
+          <button type="button" data-platform="google" aria-pressed="false" aria-controls="pass-art">Google Wallet</button>
+        </div>
+        <div class="pass-actions">
+          <button type="button" class="button watch" id="watch-pass" aria-haspopup="dialog" aria-controls="pass-film" data-pass-view="wallet">
+            <span class="cue" aria-hidden="true"><svg class="cue-play" width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M2 1.7Q2 .5 3.2 1.25L13 7.3Q14 8 13 8.7L3.2 14.75Q2 15.5 2 14.3Z" fill="currentColor"/></svg></span>
+            Watch at checkout
+          </button>
+          <button type="button" id="watch-phone" aria-haspopup="dialog" aria-controls="pass-film" data-pass-view="phone">
+            <svg width="16" height="20" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="2.5" y="1" width="11" height="18" rx="2.6"/><path d="M6.5 16.3h3"/></svg>
+            Phone view
+          </button>
+        </div>
+      </div>
+      <div class="pass-art" id="pass-art" aria-live="polite">
+        <div class="art-layer grove">
+          <div class="pass-face"><img class="pass-card" src="/assets/store/apple-pass.webp" width="1080" height="1476" loading="lazy" alt="Grove Market’s green Apple Wallet pass with citrus artwork and 120 points for Alex"></div>
+        </div>
+        <div class="art-layer daybreak" aria-hidden="true">
+          <div class="pass-face"><img class="pass-card" src="/assets/store/google-pass.webp" width="1080" height="1950" loading="lazy" alt="Daybreak Café’s Google Wallet pass with a coffee illustration and 74 points for Alex"></div>
+        </div>
+      </div>
+    </section>
+    <dialog class="paper" id="pass-film" aria-labelledby="pass-name">
+      <div class="dialog-top"><h2 id="pass-name">Apple Wallet</h2><button class="dismiss" aria-label="Close" type="button">×</button></div>
+      <div class="pass-player">
+        <video id="wallet-demo" class="promo-movie" controls muted playsinline preload="none" poster="/assets/counter/features/apple-wallet.webp" src="/assets/counter/features/apple-wallet.mp4" aria-label="Grove Market scans the pass. The purchase earns 15 points, bringing the balance from 120 to 135."></video>
+        <div class="pass-controls" hidden>
+          <button type="button" class="transport" data-mode="play" aria-label="Play" aria-controls="wallet-demo"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path class="pause-it" fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="play-it" fill="currentColor" d="M6 4.5 20 12 6 19.5Z"/><path class="replay-it" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 8a8.3 8.3 0 1 1-1 6M5 3v5h5"/></svg></button>
+          <input aria-label="Video position" aria-controls="wallet-demo" type="range" min="0" max="1000" value="0">
+          <button type="button" class="pass-expand" aria-label="Full screen" aria-controls="wallet-demo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="actions"><a class="button" href="/book/">Book a visit</a><a class="plain" href="/features/#f-wallet">Explore rewards</a></div>
+    </dialog>
+    <section class="shell discover" id="difference" aria-labelledby="discover-title">
+      <div class="section-start"><h2 id="discover-title">Inside SleetPOS</h2><a class="plain" href="/features/">All features</a></div>
+      <div class="reel-rail" id="demo-rail">
+<div class="reel" role="group" aria-label="Featured demos 1 of 3"><a href="/features/#f-checkout" class="chapter scan"><span class="still"><img src="/assets/store/scan.webp" alt="Toy car at the scanner" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Checkout</span></a>
+<a href="/features/#f-modifiers" class="chapter coffee"><span class="still"><img src="/assets/store/coffee.webp" alt="Latte sizes from Small to XL and four milk choices on the register" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Menu modifiers</span></a>
+<a href="/features/#f-lemon" class="chapter ads"><span class="still"><img src="/assets/counter/features/lemon.webp" alt="Lemon water video on the customer display" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Display ads</span></a>
+<a href="/features/#f-counting" class="chapter stock"><span class="still"><img src="/assets/store/stock.webp" alt="Scanning inventory on a phone" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Stock counts</span></a>
+</div>
+<div class="reel" role="group" aria-label="Featured demos 2 of 3">
+<a href="/features/#f-wallet" class="chapter demo-wallet"><span class="still"><img src="/assets/counter/features/wallet.webp" alt="Two branded rewards passes on phones" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Wallet passes</span></a>
+<a href="/features/#f-shelf-label" class="chapter demo-shelf-label"><span class="still"><img src="/assets/store/print.webp" alt="A label with both cash and card prices" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Shelf labels</span></a>
+<a href="/features/#f-kitchen-display" class="chapter demo-kitchen-display"><span class="still"><img src="/assets/counter/features/kitchen-display.webp" alt="Order tickets on a dedicated kitchen display" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Kitchen display</span></a>
+<a href="/features/#f-kitchen-tickets" class="chapter demo-kitchen-tickets"><span class="still"><img src="/assets/counter/features/kitchen-tickets.webp" alt="Printed table and pickup tickets" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Kitchen tickets</span></a>
+</div>
+<div class="reel" role="group" aria-label="Featured demos 3 of 3">
+<a href="/features/#f-invoices" class="chapter demo-invoices"><span class="still"><img src="/assets/counter/features/invoices.webp" alt="A phone camera framing a supplier invoice" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Invoice scanning</span></a>
+<a href="/features/#f-reports" class="chapter demo-reports"><span class="still"><img src="/assets/counter/features/reports.webp" alt="The day’s sales by payment method" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Daily reports</span></a>
+<a href="/features/#f-hours" class="chapter demo-hours"><span class="still"><img src="/assets/counter/features/hours.webp" alt="A list of employee shifts on a phone" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Shift history</span></a>
+<a href="/features/#f-clock" class="chapter demo-clock"><span class="still"><img src="/assets/counter/features/clock.webp" alt="Clocking in at the register" width="1600" height="900" loading="lazy"></span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10.65" stroke="currentColor" stroke-width="1.55"/><path d="M10 7.9 16.5 12 10 16.1Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round"/></svg>Time clock</span></a>
+</div>
+</div>
+      <div class="more-products"><button class="plain" data-open="compare" type="button">Compare systems</button>
+        <div class="reel-controls" role="group" aria-label="Browse featured demos" hidden>
+          <span class="reel-steps" aria-hidden="true"><i></i><i></i><i></i></span>
+          <button type="button" aria-label="Previous demos" aria-controls="demo-rail" data-reel-step="-1" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+          <button type="button" aria-label="Next demos" aria-controls="demo-rail" data-reel-step="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="invitation" aria-label="Store visits">
+      <img src="/assets/store/visit.webp" loading="lazy" alt="" width="1536" height="1024">
+      <div class="shell"><h2>See it in<br>your store.</h2><a class="button" href="/book/">Book a visit</a></div>
+    </section>
+    <dialog id="business-picker" aria-label="Choose your business">
+      <button type="button" data-business="cafe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v5a7 7 0 0 1-14 0ZM17 9h2a3 3 0 0 1 0 6h-2M7 3v2m4-2v2M2 21h17"/></svg>Café</button>
+      <button type="button" data-business="grocery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h20l-2.4 10a2 2 0 0 1-2 1.5H6.4a2 2 0 0 1-2-1.5ZM5 9l5-6m9 6-5-6M8 13l.5 4m3.5-4v4m4-4-.5 4"/></svg>Grocery store</button>
+      <button type="button" data-business="restaurant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h20M4 17a8 8 0 1 1 16 0M12 9V6m-2 0h4M4 20h16"/></svg>Restaurant</button>
+      <button type="button" data-business="convenience"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11v9h16v-9M9 20v-6h6v6M2 8l2-5h16l2 5a3.33 3.33 0 0 1-6.67 0 3.33 3.33 0 0 1-6.66 0A3.33 3.33 0 0 1 2 8ZM8.67 8l.66-5m6 5-.66-5"/></svg>Convenience store</button>
+      <button type="button" data-business="all"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>All-in-one POS for small businesses</button>
+    </dialog>
+    <dialog class="paper" id="checkout-film" aria-label="Checkout"><div class="dialog-top"><h2>Checkout</h2><button class="dismiss" aria-label="Close" type="button">×</button></div><video class="promo-movie" controls muted playsinline preload="none" src="/assets/counter/features/checkout.mp4" aria-label="Scan a toy car into a grocery cart"></video><div class="actions"><a class="button" href="/book/">Book a visit</a><a class="plain" href="/features/">All features</a></div></dialog>
+    <dialog class="paper" id="examples" aria-label="Label sizes"><div class="dialog-top"><h2>Label sizes</h2><button type="button" class="open-designer" aria-haspopup="dialog">Design a shelf label</button><button class="dismiss" aria-label="Close" type="button">×</button></div><div class="label-showcase" id="label-animation" data-label-showcase role="region" aria-label="Animated label designs" aria-busy="true">
       <div class="label-controls">
         <h3 class="label-selector-title">Choose a label style.</h3>
         <div class="label-choices" role="group" aria-label="Label examples"></div>
@@ -238,153 +402,114 @@ function gtag_report_conversion(url) {
         <div class="label-stage-meta"><span class="label-example-status"></span><span class="label-dimensions"></span></div>
         <div class="label-paper" id="animated-label-paper"><img alt="" /></div>
       </div>
-      <p class="label-preview-note">The cash and card shelf label uses the current designer. Portrait and large-format labels are layout examples. Logo and nutrition layouts are upcoming concepts. All examples use sample content.</p>
+      <p class="label-preview-note">Sample layouts. Logo and nutrition designs are previews. Printer model may vary.</p>
       <p class="label-announcement" role="status" aria-live="polite"></p>
     </div>
-    <div class="label-feature-visuals">
-      <figure class="label-shelf-proof"><img id="shelf-label-preview" src="/assets/shelf_after_1600.webp" width="1600" height="1146" alt="Printed shelf labels beneath candy products, each showing the product name, barcode, cash price and card price" loading="lazy" /><figcaption>Cash and card prices, right where customers choose.</figcaption></figure>
-      <div class="label-print-output">
-        <figure class="label-detail-proof" id="label-closeup"><div class="printed-label-detail"><img src="/assets/label-closeup.png" width="914" height="508" alt="Enlarged sample SleetPOS label for Granola, 12 oz: cash $4.99, card $5.19, with a barcode" loading="lazy" /></div><figcaption>Your product. Both prices. One clear label.<span>Sample design, shown larger.</span></figcaption></figure>
-      </div>
-    </div>
-    <div class="label-workflow">
-      <div><h3>Both prices, calculated.</h3><p>Cash and card prices follow your store’s dual-pricing settings.</p></div>
-      <div><h3>Print at the register.</h3><p>Pick products or scan them into a batch, then print your labels.</p></div>
-      <div><h3>Print from your dashboard.</h3><p>Select a batch in your dashboard and send it to your store’s connected label printer.</p></div>
-    </div>
-  </div>
-</section>
-<section class="customer-promotions" id="customer-promotions" aria-labelledby="promotions-title">
-  <div class="shell promotions-layout" id="panel-customer">
-    <div class="promotions-copy">
-      <p class="section-label">Customer promotions</p>
-      <h2 id="promotions-title">Promote more of<br />what you sell.</h2>
-      <p>Turn waiting time into selling time. Product videos between sales. Featured offers at checkout.</p>
-      <a class="text-link" href="/book/">See promotions in a demo</a>
-    </div>
-    <div class="promotions-demo"><div class="customer-toolbar"><div class="display-mode-switch" role="group" aria-label="Customer display preview"><button type="button" aria-pressed="true" aria-controls="customer-ad-video customer-preview" data-display-mode="video">Between sales</button><button type="button" aria-pressed="false" aria-controls="customer-ad-video customer-preview" data-display-mode="cart">During checkout</button></div><button class="customer-video-toggle" type="button" aria-controls="customer-ad-video">Play video</button></div><div class="customer-media" id="customer-video"><div class="customer-device-window"><div class="terminal-scene customer-device" data-terminal-scene="customer-cutout" role="img" aria-label="SleetPOS viewed from the customer side, showing a product video on its screen"><img class="terminal-background" src="/assets/pos-customer-cutout.png" width="2000" height="1600" alt="" loading="lazy" /><div class="terminal-screen customer-screen"><img class="customer-video-poster" src="/assets/customer-redbull-poster.jpg" width="1920" height="1080" alt="" /><video id="customer-ad-video" width="1920" height="1080" muted loop playsinline preload="none" poster="/assets/customer-redbull-poster.jpg" aria-label="Red Bull product advertisement"><source src="/assets/customer-redbull.mp4" type="video/mp4" /></video><img id="customer-preview" src="/assets/current_customer_cart.webp" width="1366" height="768" alt="SleetPOS customer display showing the sale and a latte promotion" hidden /></div></div></div></div><button class="screen-expand" type="button" data-expand="customer-preview" data-title="Customer-facing display" hidden>View full screen <span aria-hidden="true">↗</span></button></div>
-  </div>
-</section>
-<section class="section shell food-service" id="food-service" aria-labelledby="food-title">
-  <div class="food-intro"><p class="section-label">From the counter to the kitchen</p><h2 id="food-title">Take the order.<br />Keep it moving.</h2><p>Their order, their way. Every choice stays with it.</p><a class="text-link" href="/features/#g-food">Explore food &amp; drink features</a></div>
-  <figure class="food-visual"><div class="food-visual-pos"><div class="pos-product"><img class="pos-product-image" src="/assets/pos-cafe-20261010.webp" width="6140" height="4912" alt="SleetPOS terminal with café products and an active checkout" loading="lazy" /></div></div><figcaption>Café products · actual SleetPOS checkout</figcaption></figure>
-  <div class="food-capabilities">
-    <a href="/features/#f-modifiers"><h3>Modifiers &amp; add-ons</h3><p>Choices, extras, made their way.</p><span class="feature-arrow" aria-hidden="true">↗</span></a>
-    <a href="/features/#f-kitchen-display"><h3>Kitchen display</h3><p>Paid menu orders, ready for prep.</p><span class="feature-arrow" aria-hidden="true">↗</span></a>
-    <a href="/features/#f-kitchen-tickets"><h3>Kitchen &amp; pickup tickets</h3><p>The order in your team’s hands.</p><span class="feature-arrow" aria-hidden="true">↗</span></a>
-  </div>
-</section>
-<section class="section shell merchant-difference" id="difference" aria-labelledby="difference-title">
-  <span class="anchor-alias" id="hardware" aria-hidden="true"></span><span class="anchor-alias" id="product" aria-hidden="true"></span>
-  <div class="section-heading"><h2 id="difference-title">Your day has enough<br />manual work.</h2><p>Less typing. More time for your business.</p></div>
-  <div class="benefit-grid">
-    <article id="invoices"><h3>Less invoice entry.</h3><p>Upload. Review. Update your stock and costs.</p><span>Invoice scanning &amp; review</span></article>
-    <article><h3>Cases in. Units counted.</h3><p>Receive by the carton. Track every item—even in mixed cases.</p><span>Carton &amp; unit tracking</span></article>
-  </div>
-</section>
-
-  <section class="software-section" id="features" aria-labelledby="software-title">
-    <div class="shell">
-      <span class="anchor-alias" id="iphone" aria-hidden="true"></span><span class="anchor-alias" id="checkout" aria-hidden="true"></span>
-      <div class="section-heading"><div><h2 id="software-title">See what changes<br />in your day.</h2></div><p>Your counter. Your phone. Your business in view.</p></div>
-      <div class="screen-tabs" role="tablist" aria-label="Explore SleetPOS screens"><button id="tab-checkout" type="button" role="tab" aria-controls="panel-checkout" aria-selected="true">At the register</button><button id="tab-owner" type="button" role="tab" aria-controls="panel-owner" aria-selected="false" tabindex="-1">On your phone</button></div>
-      <div class="screen-panel" id="panel-checkout" role="tabpanel" aria-labelledby="tab-checkout" tabindex="0"><div class="screen-copy"><h3>Keep your counter moving.</h3><p>Your bestsellers and item options, ready to tap.</p></div><img id="register-preview" src="/assets/current_register_cafe.webp" width="1920" height="1080" alt="Actual SleetPOS checkout screen with products, cart and payment controls" loading="lazy" /><button class="screen-expand" type="button" data-expand="register-preview" data-title="SleetPOS register">View full screen <span aria-hidden="true">↗</span></button></div>
-
-      <div class="screen-panel owner-panel" id="panel-owner" role="tabpanel" aria-labelledby="tab-owner" tabindex="0" hidden><div class="screen-copy"><h3>Stay informed when you step away.</h3><p>Sales, top sellers and inventory. Wherever you are.</p></div><img id="phone-preview" src="/assets/iphone_dashboard.webp" width="1000" height="2026" alt="SleetPOS iPhone app displaying sales and top-selling products" loading="lazy" /><button class="screen-expand" type="button" data-expand="phone-preview" data-title="SleetPOS iPhone app">View full screen <span aria-hidden="true">↗</span></button></div>
-      <a class="light-link" href="/features/">Explore all POS features</a>
-    </div>
-  </section>
-
-  <section class="section shell" id="businesses" aria-labelledby="businesses-title">
-    <span class="anchor-alias" id="industries" aria-hidden="true"></span>
-    <div class="section-heading"><div><h2 id="businesses-title">Built around<br />what you sell.</h2></div><p>Made for the way you work.</p></div>
-    <div class="business-grid business-grid-wide">
-      <article class="business-story"><h3>Restaurants &amp; takeout</h3><p>Modifiers. Kitchen tickets. Kitchen displays.</p><a href="/book/" class="text-link">See your restaurant workflow</a></article>
-      <article class="business-story cafe-story" id="cafes"><h3>Cafés &amp; coffee shops</h3><p>Drink options. Add-ons. Customer promotions.</p><a href="/book/" class="text-link">See it for your café</a></article>
-      <article class="business-story"><h3>Delis &amp; convenience stores</h3><p>Fresh food. Packaged goods. Dual-price labels.</p><a href="/book/" class="text-link">See it for your store</a></article>
-      <article class="business-story"><h3>Retail &amp; specialty shops</h3><p>Inventory. Wholesale. Everyday checkout.</p><a href="/book/" class="text-link">See it for your shop</a></article>
-    </div>
-    <p class="business-other">Another business? <a href="/book/">Let’s build your setup.</a></p>
-  </section>
-
-<section class="assisted-setup" id="store-setup" aria-labelledby="setup-title"><div class="shell">
-  <div class="setup-layout"><div class="setup-copy"><p class="section-label">Hands-on setup by our team</p><h2 id="setup-title">Two scans.<br />We take it from there.</h2><p>We walk your business with you. Scan the product barcode and its price barcode, then review and load your catalogue together.</p><a class="text-link" href="/features/#g-setup">See how setup works</a></div>
-  <figure class="setup-visual"><img id="setup-preview" src="/assets/store-setup-demo.jpg" width="1440" height="800" alt="Sleet Store Setup software with a sample product catalogue and the product-and-price barcode workflow" loading="lazy" /><figcaption>Our store setup software · sample catalogue <button class="screen-expand" type="button" data-expand="setup-preview" data-title="Sleet Store Setup">View full screen <span aria-hidden="true">↗</span></button></figcaption></figure></div>
-  <ol class="setup-steps"><li><span>01</span><h3>Scan the product.</h3></li><li><span>02</span><h3>Scan the price barcode.</h3></li><li><span>03</span><h3>We review &amp; load it.</h3></li></ol>
-  <aside class="setup-example" aria-labelledby="setup-example-title"><div><p class="section-label">One merchant’s experience</p><h3 id="setup-example-title">Days to hours.</h3></div><dl class="setup-times"><div><dt>Previous Clover setup</dt><dd>2–3 <span>days</span><small>Reported by the merchant</small></dd></div><div><dt>SleetPOS setup</dt><dd>2–3 <span>hours</span><small>Reported by our team</small></dd></div></dl><p class="setup-example-note">One merchant’s installation experience, not a benchmark or timing guarantee. Setup needs vary.</p></aside>
-</div></section>
-<section class="section shell pos-comparison" id="compare" aria-labelledby="compare-title">
-<div class="section-heading"><div><p class="section-label">SleetPOS, side by side</p><h2 id="compare-title">Expect more<br />from your POS.</h2></div><p>See the difference. Then compare.</p></div>
-<div class="comparison-highlights" aria-label="SleetPOS highlights">
-  <a href="/#dual-price-labels"><div class="comparison-image label-image"><img src="/assets/label-closeup.png" width="914" height="508" alt="SleetPOS cash and card shelf label" loading="lazy" /></div><span>Both prices. One label. <span aria-hidden="true">↗</span></span></a>
-  <a href="/#customer-promotions"><div class="comparison-image ad-image"><img src="/assets/customer-redbull-poster.jpg" width="1920" height="1080" alt="Product advertisement from the customer display video demo" loading="lazy" /><span class="visual-play" aria-hidden="true">▶</span></div><span>More eyes on what you sell. <span aria-hidden="true">↗</span></span></a>
-  <a href="/#store-setup"><div class="comparison-image setup-image"><img src="/assets/store-setup-demo.jpg" width="1440" height="800" alt="SleetPOS assisted catalogue setup software" loading="lazy" /></div><span>We help you get started. <span aria-hidden="true">↗</span></span></a>
-</div>
-<p class="comparison-scroll-hint" id="comparison-scroll-hint">Scroll across the table to compare all five systems.</p>
-<div class="comparison-scroll" role="region" aria-label="POS system comparison" aria-describedby="comparison-scroll-hint comparison-method" tabindex="0"><table class="comparison-table"><caption>US product offerings · reviewed October 6, 2026 · hardware, plans and setup requirements vary.</caption><thead><tr><th scope="col">What matters to your business</th><th scope="col">SleetPOS<small>Built in. Backed by our team.</small></th><th scope="col">Clover</th><th scope="col">Toast</th><th scope="col">Square</th><th scope="col">Lightspeed<small>Product family varies</small></th></tr></thead><tbody>
-<tr><th scope="row">Built-in cash + card shelf labels</th><td><span class="available"><span aria-hidden="true">✓ </span>Built in</span><small>Both prices. One label.</small></td><td>Not documented</td><td>Not documented</td><td>Not documented</td><td>Not documented</td></tr>
+</dialog>
+    <dialog class="paper" id="compare" aria-label="Compare systems"><div class="dialog-top"><h2>Compare systems</h2><button class="dismiss" aria-label="Close" type="button">×</button></div><p class="comparison-scroll-hint" id="comparison-scroll-hint">Scroll across the table to compare all five systems.</p>
+<div class="comparison-scroll" role="region" aria-label="POS system comparison" aria-describedby="comparison-scroll-hint comparison-method" tabindex="0"><table class="comparison-table"><caption>US product offerings · reviewed October 6, 2026 · hardware, plans and service requirements vary.</caption><thead><tr><th scope="col">What matters to your business</th><th scope="col">SleetPOS<small>Built in. Backed by our team.</small></th><th scope="col">Clover</th><th scope="col">Toast</th><th scope="col">Square</th><th scope="col">Lightspeed<small>Product family varies</small></th></tr></thead><tbody>
+<tr><th scope="row">Built-in cash + card shelf labels</th><td><span class="available"><span aria-hidden="true">✓ </span>Built in</span><small>Optional label printer +$90</small></td><td>Not documented</td><td>Not documented</td><td>Not documented</td><td>Not documented</td></tr>
 <tr><th scope="row">Video promotions on the customer display</th><td><span class="available"><span aria-hidden="true">✓ </span>Built-in video playlist</span><small>Promote what you sell between sales</small></td><td>Custom integration</td><td>Video not documented</td><td>Video not documented</td><td>Video not documented</td></tr>
-<tr><th scope="row">Help building your catalogue</th><td><span class="available"><span aria-hidden="true">✓ </span>We do it with you</span><small>On-site product + price scans, review and import</small></td><td>Provider-dependent</td><td>Onboarding / import</td><td>Optional setup service</td><td>Onboarding / import</td></tr>
 <tr><th scope="row">Custom features for your business</th><td><span class="available"><span aria-hidden="true">✓ </span>Work directly with our team</span><small>Scoped and quoted for your business</small></td><td>Partner development</td><td>Your developers / partners</td><td>Partner development</td><td>APIs / development partners</td></tr>
 <tr><th scope="row">Kitchen display system</th><td><span class="available"><span aria-hidden="true">✓ </span>Sleet Kitchen</span><small>Optional kitchen display hardware</small></td><td>Plan + KDS add-on</td><td>KDS module<small>Hardware required</small></td><td>Paid plan + KDS add-on</td><td>Restaurant product</td></tr>
 <tr><th scope="row">Printed kitchen tickets</th><td><span class="available"><span aria-hidden="true">✓ </span>Kitchen &amp; pickup tickets</span><small>Uses the configured register printer</small></td><td>Compatible printer required</td><td>Compatible printer required</td><td>Printer setup required</td><td>Restaurant product</td></tr>
 <tr><th scope="row">Item modifiers &amp; options</th><td><span class="available"><span aria-hidden="true">✓ </span>Built in</span><small>Required choices and priced extras</small></td><td>Plan-dependent</td><td>Supported</td><td>Supported</td><td>Restaurant product</td></tr>
-<tr><th scope="row">Standard POS software plan</th><td><span class="available"><span aria-hidden="true">✓ </span>Included while processing with us</span><small>Continued cloud use after leaving requires a subscription</small></td><td>Subscription plans</td><td>Plan-dependent<small>Eligible no-monthly option</small></td><td>Free or paid plans</td><td>Subscription plans</td></tr>
+<tr><th scope="row">Standard POS software plan</th><td><span class="available"><span aria-hidden="true">✓ </span>Included while you process cards with us and report accurate volume.</span><small>Processing fees and terms apply. Continued cloud use after leaving requires a subscription.</small></td><td>Subscription plans</td><td>Plan-dependent<small>Eligible no-monthly option</small></td><td>Free or paid plans</td><td>Subscription plans</td></tr>
 </tbody></table></div>
 <div class="comparison-notes" id="comparison-method"><p>Plans, hardware and integrations vary. “Not documented” means the exact built-in workflow was not established in the linked sources, not that it is unavailable. The shelf-label row compares printed cash/card labels, not payment pricing. Lightspeed kitchen features refer to Restaurant; labels and displays refer to Retail.</p><p>SleetPOS optional hardware and services have separate terms. <a href="/?view=pricing">See pricing and placement terms.</a></p></div>
 <details class="comparison-sources"><summary>Sources &amp; comparison details</summary><div>
-<section><h3>Clover</h3><p><a href="https://www.clover.com/Kitchen-display-system">Kitchen display</a> · <a href="https://www.clover.com/pos/accessories">Printers</a> · <a href="https://docs.clover.com/dev/docs/understand-merchant-service-plans">Modifiers &amp; plans</a> · <a href="https://www.clover.com/pos-solutions/boutique-clothing">Retail label apps</a> · <a href="https://docs.clover.com/dev/docs/using-custom-activities-with-rest-pay-display">Custom video activities</a> · <a href="https://docs.clover.com/dev/docs/importing-inventory">Inventory import</a> · <a href="https://www.clover.com/pos/integration-services">Integration services</a> · <a href="https://www.clover.com/pricing">Software plans</a></p></section>
-<section><h3>Toast</h3><p><a href="https://pos.toasttab.com/hardware/kitchen-display-system">Kitchen display</a> · <a href="https://support.toasttab.com/en/article/Managing-Prep-Stations-with-Multi-Location-Management">Kitchen tickets</a> · <a href="https://support.toasttab.com/en/article/Creating-Modifier-Groups-and-Modifiers-1492803987509">Modifiers</a> · <a href="https://support.toasttab.com/en/article/Get-Started-Toast-for-Restaurant-Retail?lang=en_US">Retail labels</a> · <a href="https://support.toasttab.com/en/article/Guest-Facing-Display">Customer display</a> · <a href="https://support.toasttab.com/en/article/Guest-facing-display-upsell-offers?lang=en_US">Display offers</a> · <a href="https://support.toasttab.com/en/article/Toast-for-Restaurant-Retail-Build-Your-Import-Template">Catalogue import help</a> · <a href="https://support.toasttab.com/en/article/Get-Help-Toast-for-Restaurant-Retail">Mobile Smart Scan</a> · <a href="https://doc.toasttab.com/doc/devguide/apiCustomIntegrationOverview.html">Custom integrations</a> · <a href="https://pos.toasttab.com/pricing">Software plans</a> · <a href="https://support.toasttab.com/en/article/Toast-Dual-Pricing-FAQ">Dual pricing</a></p></section>
-<section><h3>Square</h3><p><a href="https://squareup.com/help/us/en/article/8171-complete-orders-with-square-kds">Kitchen display</a> · <a href="https://squareup.com/help/us/en/article/5194-print-order-tickets">Kitchen tickets</a> · <a href="https://squareup.com/help/us/en/article/5119-create-and-manage-item-modifiers">Modifiers</a> · <a href="https://squareup.com/help/us/en/article/6093-create-and-print-bar-code-labels-with-square-for-retail">Barcode labels</a> · <a href="https://squareup.com/help/us/en/article/5424-customize-digital-receipts-and-invoices">Customer display branding</a> · <a href="https://squareup.com/us/en/sales/implementation-services">Implementation services</a> · <a href="https://squareup.com/us/en/partner-directory">Development partners</a> · <a href="https://squareup.com/us/en/point-of-sale/retail/pricing">Software plans</a></p></section>
-<section><h3>Lightspeed</h3><p><a href="https://www.lightspeedhq.com/pos/restaurant/kitchen-display-system/">Restaurant KDS</a> · <a href="https://k-series-support.lightspeedhq.com/hc/en-us/articles/4403006478107-How-printing-works">Restaurant tickets</a> · <a href="https://k-series-support.lightspeedhq.com/hc/en-us/articles/51623634913051-Understanding-modifiers-and-modifier-groups">Restaurant modifiers</a> · <a href="https://retail-support.lightspeedhq.com/hc/en-us/articles/228842627-Printing-labels">Retail labels</a> · <a href="https://retail-support.lightspeedhq.com/hc/en-us/articles/360042245893-Setting-up-Customer-Facing-Display">Retail customer display</a> · <a href="https://x-series-support.lightspeedhq.com/hc/en-us/articles/25533754435483-Retail-POS-X-Series-onboarding-FAQ">Retail onboarding</a> · <a href="https://retail-support.lightspeedhq.com/hc/en-us/articles/229129828-Submitting-an-import-request">Retail imports</a> · <a href="https://www.lightspeedhq.com/pos/retail/api/">Custom integrations</a> · <a href="https://www.lightspeedhq.com/pos/retail/pricing/">Retail plans</a> · <a href="https://www.lightspeedhq.com/pos/restaurant/pricing/">Restaurant plans</a></p></section>
-</div></details><div class="comparison-action"><a class="button" href="/book/">See what SleetPOS can do for you</a></div>
-</section>
-<section class="merchant-custom" id="possibilities"><div class="shell custom-layout"><div><p class="section-label">Built by Sleet Systems</p><h2>Your business doesn’t<br />have to fit a template.</h2></div><div><p>Custom features. Connected websites. Built with the team behind your POS, scoped for your business.</p><a class="text-link" href="/book/">Talk through your idea</a></div></div></section>
-<section class="placement-overview"><div class="shell"><div><p class="section-label">Your way to get started</p><h2>Own your setup.<br />Or choose placement.</h2></div><div><p>Buy it outright, or use our hardware through eligible placement while processing with us. Explore what’s included and the full terms.</p><a class="button button-outline" href="/?view=pricing">See pricing &amp; placement</a></div></div></section>
-<section class="section shell product-view-gallery" id="product-views" aria-labelledby="product-views-title"><div class="section-heading"><div><h2 id="product-views-title">Take a closer look.</h2></div><p>The hardware. The software. Every angle.</p></div><div class="view-grid"><article class="view-card"><div class="view-card-image"><div class="pos-product"><img class="pos-product-image" src="/assets/pos-cafe-20261010.webp" width="6140" height="4912" alt="Cashier view of the SleetPOS terminal with the café checkout" loading="lazy" /></div></div><div class="view-card-copy"><h3>At the counter</h3></div></article><article class="view-card"><div class="view-card-image"><div class="terminal-scene view-scene" data-terminal-scene="profile-view" role="img" aria-label="Side profile"><img class="terminal-background" src="/assets/pos-view-profile.webp" width="2336" height="1744" alt="" loading="lazy" /></div></div><div class="view-card-copy"><h3>Hardware profile</h3></div></article><article class="view-card"><div class="view-card-image"><div class="terminal-scene view-scene" data-terminal-scene="customer-view" role="img" aria-label="Customer view"><img class="terminal-background" src="/assets/pos-view-customer.webp" width="2336" height="1744" alt="" loading="lazy" /><img class="terminal-screen" src="/assets/current_customer_cart.webp" width="1920" height="1080" alt="" /></div></div><div class="view-card-copy"><h3>Your customer’s view</h3></div></article><article class="view-card"><div class="view-card-image"><div class="software-detail"><img src="/assets/current_register_cafe.webp" width="1920" height="1080" alt="Actual SleetPOS register with café products, a three-item cart and one discounted Latte" /></div></div><div class="view-card-copy"><h3>The software</h3></div></article></div><a class="text-link" href="/#showcase">Back to overview</a></section>
-<section class="more-services shell" id="services" aria-labelledby="services-title"><div class="service-heading"><h2 id="services-title">More for your business.</h2><p>Build on your POS with a custom website and coordinated store displays. Give customers more ways to discover what you sell.</p></div><div class="offering-grid"><article><figure class="service-visual"><a href="/websites/?demo=cafe" aria-label="Explore the interactive café website demo"><img class="offering-demo-image" src="/assets/cafe-demo-home-20261010.webp" width="1440" height="830" loading="lazy" alt="Custom café website with a large editorial headline, store photography and a featured iced latte" /></a><figcaption>A working website concept. Open the animation, menu and pop-ups.</figcaption></figure><h3>Websites</h3><p>Your own look, your products and your customer journey. Choose a custom website with online ordering and SleetPOS integration tailored to your store.</p><a class="text-link" href="/websites/">Explore website design</a></article><article><figure class="service-visual signage-visual"><div class="signage-art" role="img" aria-label="Illustrative café menu boards with coffee prices and a croissant feature, a matching illuminated café sign and branded shelving strip">
-<div class="sample-boards"><div class="coffee-board"><span class="board-brand">Corner café</span><h2>Something<br />to sip.</h2><dl><div><dt>Espresso</dt><dd>3.00</dd></div><div><dt>Latte</dt><dd>4.50</dd></div><div><dt>Iced latte</dt><dd>5.00</dd></div></dl><span class="board-note">Hot or iced. Your call.</span></div><div class="pastry-board"><span>Fresh from the oven</span><h2>Make it<br />a good morning.</h2><img src="/assets/service-croissant.png" loading="lazy" width="1024" height="1024" alt="" /><p>Butter croissant <b>3.50</b></p></div></div>
-<div class="sample-lightbox">Corner café <span>Coffee &amp; fresh bakes</span></div><div class="sample-shelfstrip"><span>Fresh picks</span><span>Find your next favorite.</span></div>
-</div><figcaption>Illustrative signage concepts with sample items and prices.</figcaption></figure><h3>Store Displays &amp; Signage</h3><p>Custom menu boards, light boxes and shelving strips. Bring your brand together and put featured products where customers can see them.</p><a class="text-link" href="/store-signage/">Explore store signage</a></article></div></section>
-<section class="closing-section" id="getting-started"><div class="shell"><div><h2>Let’s walk through<br />your working day.</h2><p>Your business. Your questions. Your live demo.</p></div><a class="button button-white" href="/book/">Book your live demo</a></div></section>
-
-
-</div>
-<div id="pricing-view" class="page-view" hidden>
-<div class="pricing-top shell"><a class="back-overview" href="/">Back to the system</a><p>Hardware, processing and optional services. All in one place.</p></div>
-  <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
-    <div class="shell"><div class="section-heading"><div><p class="section-label">Clear options</p><h1 id="pricing-title">Choose how you<br />get started.</h1></div><p>Own your equipment from day one, or use it through our placement program.</p></div>
-      <div class="pricing-grid">
-        <article class="price-option purchase-option"><h3>Buy your hardware</h3><div class="price"><strong>$700</strong><span>one-time hardware purchase</span></div><p class="price-lead">All six pieces. Owned outright.</p><ul class="check-list"><li>POS system and payment terminal</li><li>Cash drawer and barcode scanner</li><li>Label printer and receipt printer</li><li>No monthly POS software fee while processing with SleetSystems</li></ul><p class="processing-note">Your processing rate is quoted after we review your past processing statements.</p><a class="button" href="/book/">Talk through your setup</a></article>
-        <article class="price-option placement-option"><h3>Hardware placement</h3><div class="price"><strong>$0</strong><span>upfront hardware cost<br />for eligible merchants</span></div><p class="price-lead">Use our hardware while you process with us.</p><ul class="check-list"><li>Available with our eligible 4% dual-pricing program</li><li>The same six-piece hardware setup</li><li>No monthly placement or standard POS software fee while processing with us</li><li>Equipment remains owned by SleetSystems</li></ul><p class="processing-note">When service ends, return the POS system and payment terminal within two weeks to avoid equipment fees. Your agreement sets the full terms.</p><a class="button button-outline" href="/book/">Discuss placement eligibility</a></article>
+<section><h3>Clover</h3><p><a href="https://www.clover.com/Kitchen-display-system">Kitchen display</a> · <a href="https://www.clover.com/pos/accessories">Printers</a> · <a href="https://docs.clover.com/dev/docs/understand-merchant-service-plans">Modifiers &amp; plans</a> · <a href="https://www.clover.com/pos-solutions/boutique-clothing">Retail label apps</a> · <a href="https://docs.clover.com/dev/docs/using-custom-activities-with-rest-pay-display">Custom video activities</a> · <a href="https://www.clover.com/pos/integration-services">Integration services</a> · <a href="https://www.clover.com/pricing">Software plans</a></p></section>
+<section><h3>Toast</h3><p><a href="https://pos.toasttab.com/hardware/kitchen-display-system">Kitchen display</a> · <a href="https://support.toasttab.com/en/article/Managing-Prep-Stations-with-Multi-Location-Management">Kitchen tickets</a> · <a href="https://support.toasttab.com/en/article/Creating-Modifier-Groups-and-Modifiers-1492803987509">Modifiers</a> · <a href="https://support.toasttab.com/en/article/Get-Started-Toast-for-Restaurant-Retail?lang=en_US">Retail labels</a> · <a href="https://support.toasttab.com/en/article/Guest-Facing-Display">Customer display</a> · <a href="https://support.toasttab.com/en/article/Guest-facing-display-upsell-offers?lang=en_US">Display offers</a> · <a href="https://doc.toasttab.com/doc/devguide/apiCustomIntegrationOverview.html">Custom integrations</a> · <a href="https://pos.toasttab.com/pricing">Software plans</a> · <a href="https://support.toasttab.com/en/article/Toast-Dual-Pricing-FAQ">Dual pricing</a></p></section>
+<section><h3>Square</h3><p><a href="https://squareup.com/help/us/en/article/8171-complete-orders-with-square-kds">Kitchen display</a> · <a href="https://squareup.com/help/us/en/article/5194-print-order-tickets">Kitchen tickets</a> · <a href="https://squareup.com/help/us/en/article/5119-create-and-manage-item-modifiers">Modifiers</a> · <a href="https://squareup.com/help/us/en/article/6093-create-and-print-bar-code-labels-with-square-for-retail">Barcode labels</a> · <a href="https://squareup.com/help/us/en/article/5424-customize-digital-receipts-and-invoices">Customer display branding</a> · <a href="https://squareup.com/us/en/partner-directory">Development partners</a> · <a href="https://squareup.com/us/en/point-of-sale/retail/pricing">Software plans</a></p></section>
+<section><h3>Lightspeed</h3><p><a href="https://www.lightspeedhq.com/pos/restaurant/kitchen-display-system/">Restaurant KDS</a> · <a href="https://k-series-support.lightspeedhq.com/hc/en-us/articles/4403006478107-How-printing-works">Restaurant tickets</a> · <a href="https://k-series-support.lightspeedhq.com/hc/en-us/articles/51623634913051-Understanding-modifiers-and-modifier-groups">Restaurant modifiers</a> · <a href="https://retail-support.lightspeedhq.com/hc/en-us/articles/228842627-Printing-labels">Retail labels</a> · <a href="https://retail-support.lightspeedhq.com/hc/en-us/articles/360042245893-Setting-up-Customer-Facing-Display">Retail customer display</a> · <a href="https://www.lightspeedhq.com/pos/retail/api/">Custom integrations</a> · <a href="https://www.lightspeedhq.com/pos/retail/pricing/">Retail plans</a> · <a href="https://www.lightspeedhq.com/pos/restaurant/pricing/">Restaurant plans</a></p></section>
+</div></details></dialog>
+  </div>
+  <div id="pricing-view" hidden>
+    <section class="shell offers price-request" id="pricing" aria-labelledby="pricing-title">
+      <div class="price-studio">
+        <h1 id="pricing-title">Hardware pricing</h1>
+        <img src="/assets/store/turntable.webp" width="1536" height="1344" alt="Dual-screen SleetPOS register" loading="lazy">
       </div>
-      <div class="pricing-disclosure"><h3>Hardware ownership and cloud access</h3><p>Owning your hardware does not include lifetime cloud service. If you stop processing with SleetSystems and continue using our hosted software, a separate monthly subscription applies. We’ll confirm that price and the supported payment setup before you sign up. Optional services and any hardware installments have their own charges.</p></div>
-    </div>
-  </section>
 
-  <section class="section shell" id="upgrades" aria-labelledby="upgrades-title">
-    <div class="section-heading"><div><p class="section-label">Room to grow</p><h2 id="upgrades-title">Add what your<br />business needs.</h2></div><p>Start with your POS. Build on it with tools and services that fit your operation.</p></div>
-    <div class="upgrade-list">
+      <div class="price-steps">
+        <form method="post" action="/api/store-visit" id="price-contact" aria-labelledby="store-title">
+          <h2 id="store-title" tabindex="-1">Your store</h2>
+          <label for="business">Store name</label>
+          <input id="business" name="business" autocomplete="organization" maxlength="100" required>
+          <label for="person">Your name</label>
+          <input id="person" name="person" autocomplete="name" maxlength="100" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="180" required>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" required>
+          <button type="submit" class="button" disabled>Continue</button>
+        </form>
+
+        <form method="post" action="/api/store-visit" id="price-volume" aria-labelledby="volume-title" hidden>
+          <h2 id="volume-title" tabindex="-1">Card sales</h2>
+          <label for="volume">Average monthly card volume</label>
+          <div class="cash-field"><span>$</span><input id="volume" name="volume" inputmode="decimal" maxlength="24" autocomplete="off" aria-describedby="volume-note" required><span>/ month</span></div>
+          <p id="volume-note" role="alert"></p>
+          <p class="price-note" id="price-note">SleetPOS may call or email you about your quote. <a href="/privacy">Privacy</a></p>
+          <div class="price-actions">
+            <button type="submit" class="button">See my pricing</button>
+            <button type="button" class="edit" id="price-back">Edit store details</button>
+          </div>
+        </form>
+
+        <div id="price-offer" hidden>
+          <div class="offer-sheet">
+            <div id="options" role="group" aria-label="Hardware options" hidden></div>
+            <div aria-live="polite">
+              <h2 id="plan-name" tabindex="-1"></h2>
+              <p id="cost"></p>
+              <p id="plan-description"></p>
+              <small class="conditions" id="quote-confirmation" hidden></small>
+            </div>
+            <ul class="included" aria-label="Included hardware">
+              <li>Dual-screen POS system</li><li>Card terminal</li><li>Barcode scanner</li><li>Receipt printer</li><li>Cash drawer</li>
+            </ul>
+            <label class="printer"><input type="checkbox" id="printer">Add a label printer <strong>+$90</strong></label>
+            <a class="button" href="/book/" id="next-visit">Book a visit</a>
+            <small class="conditions">No monthly POS software fees as long as you process cards with us and your reported volume is accurate. Processing fees and offer terms apply. Placement is subject to approval. <a href="#faq">See terms</a>.</small>
+          </div>
+          <p class="call-out" id="price-call">Ask if you qualify for placement with no upfront cost. Sleet owns the five-piece setup. Call <a href="tel:+19149242638">914-924-2638</a>.</p>
+        </div>
+      </div>
+    </section>
+    <section class="shell conditions-area" id="faq" hidden aria-labelledby="terms-title">
+      <h2 id="terms-title">Pricing and terms</h2>
+      <div><details><summary>What does buying the hardware include?</summary><p>You own the POS system, card terminal, barcode scanner, receipt printer and cash drawer. A label printer is $90 extra.</p></details>
+    <details><summary>Are there any monthly fees?</summary><p>There are no monthly standard POS software fees while you process cards with Sleet and your reported volume is accurate. Processing, hardware and optional services have separate charges. Offer terms apply.</p></details>
+    <details><summary>How does placement work?</summary><p>If approved, you can use our equipment while you process cards with us. Sleet owns the five-piece setup. Return all placement equipment within two weeks after service ends. Review your agreement before signing.</p></details>
+    <details><summary>How do you set my processing rate?</summary><p>We review your past processing statements and quote a rate for your business. We’ll explain your rate before you agree to process cards with us.</p></details>
+    <details><summary>What happens if I stop processing with you?</summary><p>Return all placement equipment within two weeks after service ends to avoid equipment fees. This includes the POS system, card terminal, barcode scanner, receipt printer and cash drawer.</p><p>You keep any hardware you purchased, including the optional $90 label printer. Any remaining equipment payment obligations follow your agreement.</p><p>Continuing to use our cloud software requires a separate monthly subscription and a supported payment arrangement.</p></details>
+    <details><summary>Does SleetPOS work for food businesses as well as retail?</summary><p>Yes. SleetPOS supports restaurants, cafés and delis with item modifiers, a kitchen display for paid menu orders, printed pickup slips and restaurant kitchen tickets. Retail tools include barcode checkout, inventory and cash/card shelf labels. </p></details>
+    <details><summary>Can you build a website or a custom feature?</summary><p>Yes. We offer connected business websites and custom software projects. A website connected to the POS with online payments is $300 to set up and $75 per month for upkeep and menu changes. Other websites and custom features are scoped and quoted for your business.</p></details>
+
+        <details id="upgrades"><summary>Optional hardware and services</summary><div class="upgrade-list">
       <article><div class="upgrade-name"><h3>Kitchen display system</h3><p>Give your prep team a dedicated screen for orders.</p></div><div class="upgrade-price"><strong>$399</strong><span>purchase outright</span></div><div class="upgrade-detail">6- or 12-month lease options.<br />Request payment and early-exit terms.</div></article>
       <article><div class="upgrade-name"><h3>Self-service kiosk</h3><p>Add a customer ordering station to your business.</p></div><div class="upgrade-price"><strong>$899</strong><span>purchase outright</span></div><div class="upgrade-detail">6- or 12-month lease options.<br />Request payment and early-exit terms.</div></article>
       <article><div class="upgrade-name"><h3>Connected business website</h3><p>A website connected to your POS, with online payments.</p></div><div class="upgrade-price"><strong>$300</strong><span>setup + $75/month</span></div><div class="upgrade-detail">We handle upkeep and menu changes.<br />Other website projects are quoted individually.</div></article>
       <article><div class="upgrade-name"><h3>Custom software &amp; features</h3><p>Have a workflow your business needs? Let’s scope it together.</p></div><div class="upgrade-price"><strong class="quote-price">Custom quote</strong><span>based on your project</span></div><div class="upgrade-detail">Business software and requested features,<br />planned around your requirements.</div></article>
     </div>
-    <div class="upgrade-footer"><p>Lease options require a term commitment. Early termination carries a fee. Monthly payments and exact terms are provided in your quote.</p><a class="text-link" href="/book/">Build your setup with us</a></div>
-  </section>
-
-  <section class="section shell faq-section" id="faq" aria-labelledby="faq-title"><div><p class="section-label">Before you decide</p><h2 id="faq-title">Good questions.<br />Clear answers.</h2><p>Have something else in mind?<br /><a href="mailto:support@sleetsystems.com">Talk to the SleetSystems team.</a></p></div><div class="faq-list">
-    <details><summary>What exactly does the $700 include?</summary><p>The POS system, cash drawer, barcode scanner, label printer, receipt printer, and payment terminal. With the outright purchase, you own all six pieces.</p></details>
-    <details><summary>Are there any monthly fees?</summary><p>There is no monthly standard POS software fee while you process with SleetSystems. Payment processing is separate. Optional services have their own charges: for example, our connected website has a $75 monthly upkeep fee. Hardware lease payments also apply if you choose to lease an upgrade.</p></details>
-    <details><summary>How do you set my processing rate?</summary><p>We review your past processing statements and quote a rate for your business. We’ll explain the offer before you sign up.</p></details>
-    <details><summary>What happens if I stop processing with you?</summary><p>Hardware you purchased belongs to you. Continuing to use our cloud software requires a separate monthly subscription and a supported payment setup. For placement equipment, return the POS system and payment terminal within two weeks after ending service to avoid equipment fees. Any remaining equipment payment obligations follow your agreement.</p></details>
-    <details><summary>Does SleetPOS work for food businesses as well as retail?</summary><p>Yes. SleetPOS supports restaurants, cafés and delis with item modifiers, a kitchen display for paid menu orders, printed pickup slips and restaurant kitchen tickets. Retail tools include barcode checkout, inventory and cash/card shelf labels. We walk through your business’s workflow during your demo and configure the setup with you.</p></details>
-    <details><summary>Can you build a website or a custom feature?</summary><p>Yes. We offer connected business websites and custom software projects. A website connected to the POS with online payments is $300 to set up and $75 per month for upkeep and menu changes. Other websites and custom features are scoped and quoted for your business.</p></details>
-  </div></section>
-
-</div>
+    <div class="upgrade-footer"><p>Lease options require a term commitment. Early termination carries a fee. Monthly payments and exact terms are provided in your quote.</p><a class="text-link" href="/book/">Book a visit</a></div>
+</details>
+      </div>
+    </section>
+  </div>
 </main>
-<footer class="site-footer"><div class="shell footer-top"><div class="footer-brand"><a href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a><p>POS and business software<br />by Sleet Systems, New York.</p></div><div><h3>Products &amp; Services</h3><a href="/websites/">Websites</a><a href="/store-signage/">Store Displays &amp; Signage</a><a href="/#dual-price-labels">Dual-price labels</a><a href="/#difference">Why SleetPOS</a><a href="/#customer-promotions">Customer promotions</a><a href="/#product-views">Product views</a><a href="/features/">POS features</a><a href="/#food-service">Kitchen &amp; menus</a><a href="/#store-setup">Store setup</a><a href="/#compare">Compare POS systems</a><a href="/#businesses">Your business</a><a href="/?view=pricing">Pricing</a></div><div><h3>Let’s talk</h3><a href="/book/">Book a demo</a><a href="/support">Support</a><a href="/partnerships/">Partnerships</a><a href="mailto:support@sleetsystems.com">Email our team</a></div><div><h3>Your account</h3><a href="/login/">Log in</a><a href="/signup/">Sign up</a><a href="https://sleetsystems.com/">About Sleet Systems</a></div></div><div class="shell footer-bottom"><p>© 2026 Sleet Systems Inc.</p><div><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></footer>
-<dialog class="screen-dialog" aria-labelledby="screen-dialog-title"><div class="screen-dialog-header"><h2 id="screen-dialog-title">SleetPOS screen</h2><button type="button" class="screen-dialog-close" aria-label="Close full-screen preview">Close <span aria-hidden="true">×</span></button></div><img alt="" /></dialog>
+<footer class="site-footer">
+  <div class="shell">
+    <div class="store-map">
+      <div><a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems"><img src="/assets/sleet-mark.svg" width="33" height="38" alt=""><span class="footer-name">SleetPOS<small>Powered by Sleet Systems</small></span></a><a href="tel:+19149242638">914-924-2638</a></div>
+      <div><h2>Products</h2><a href="/#processing">Payments</a><a href="/features/">POS features</a><a href="/?view=pricing">Get pricing</a></div>
+      <div><h2>Services</h2><a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/partnerships/">Partnerships</a></div>
+      <div><h2>Get in touch</h2><a href="/book/">Book a visit</a><a href="mailto:sales@sleetsystems.com">Contact sales</a><a href="/support/">Support</a></div>
+      <div><h2>Account</h2><a href="/login/">Log in</a><a href="/signup/">Sign up</a></div>
+    </div>
+    <div class="fine"><a href="https://sleetsystems.com/">© 2026 Sleet Systems Inc.</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button></div>
+  </div>
+</footer>
 </body>
 </html>

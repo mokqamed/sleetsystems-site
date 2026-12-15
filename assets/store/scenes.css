@@ -1,0 +1,156 @@
+/* The countertop stays in the shot. The wall picks up each store's light. */
+#showcase[data-store=cafe]{--tone:#f2dabf;--tint:#6a3723}
+#showcase[data-store=grocery]{--tone:#c4dfc4;--tint:#1a5135}
+#showcase[data-store=restaurant]{--tone:#f0c5b3;--tint:#8e3522}
+#showcase[data-store=convenience]{--tone:#d3cff7;--tint:#333185}
+#showcase[data-store]:not([data-store=all]) .counter-scene{background-color:var(--tone);background-blend-mode:luminosity}
+#showcase.show-demo .model-space{position:absolute;visibility:hidden;pointer-events:none}
+#showcase.show-demo #hero-title span{color:var(--tint)}
+#showcase.show-demo #hero-title{font-size:min(6.05vw,93px,11.7svh);line-height:1.02}
+#showcase.show-demo[data-store=convenience] #hero-title{font-size:min(5.75vw,89px,11svh)}
+#showcase[data-store=all] .hero-text #hero-title{font-size:min(4.88vw,74px,9.8svh)}
+#showcase.show-demo[data-store=cafe] .hero-text #hero-title{font-size:min(5.15vw,79px,10.5svh)}
+#hero-title .business-toggle{
+  color:inherit;font:inherit;letter-spacing:inherit;word-spacing:inherit;line-height:inherit;
+  background:none;box-shadow:none;padding:0;height:auto;margin:0;gap:.14em;border-radius:.12em
+}
+#hero-title .business-toggle svg:first-child{display:none}
+#hero-title .business-chevron{flex:none;width:.56em;height:.56em;padding:.08em;border-radius:50%;background:#ffffff7a;stroke-width:2}
+#hero-title .business-toggle:is(:hover,[aria-expanded=true]) .business-chevron{background:white}
+#showcase[data-store=all] .hero-text:has([aria-expanded=true]) h1{opacity:1;filter:none}
+#business-picker button svg,#business-picker button::after{flex-shrink:0}
+#hero-title strong{font-weight:760}
+#business-demo{
+  position:absolute;bottom:1%;right:-1.75%;width:56%;height:100%;max-height:min(63vw,965px);
+  container-type:size;display:grid;place-items:center;isolation:isolate;
+  -webkit-tap-highlight-color:transparent;user-select:none
+}
+#business-demo .prop{
+  position:absolute;width:min(100cqw,93cqh);aspect-ratio:8/7;bottom:9.2%;container-type:inline-size
+}
+#business-demo .equipment{width:100%;pointer-events:none}
+#business-demo .register .equipment{
+  mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(to top,transparent,#000 2%,#000);
+  mask-composite:intersect
+}
+#showcase[data-store]:not([data-store=all]) .counter-scene::before{
+  content:"";position:absolute;inset:0;pointer-events:none;background:url(counter.webp) center bottom/100% 127% no-repeat;
+  mask-image:linear-gradient(transparent 72%,#000c 75%,black)
+}
+.counter-scene{position:relative}
+#business-demo button{touch-action:manipulation}
+#business-demo :focus-visible{outline-offset:1px}
+#business-demo .glass{
+  position:absolute;left:11.36%;top:12.55%;width:77.28%;height:47.9%;
+  transform-origin:50% 0;transform:perspective(324cqw) rotateX(17deg);
+  overflow:hidden;font:400 2.35cqw/1.15 TestStore,Arial,sans-serif;
+  color:#0c2c40;background:#f0f9ff
+}
+#business-demo .scene-foot{
+  position:absolute;inset:auto 0 1.5%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-height:38px;font-size:clamp(13px,1.05vw,16px);font-weight:590;letter-spacing:-.02em
+}
+.scene-choices,.scene-pill{
+  display:inline-flex;align-items:center;background:#ffffff8a;backdrop-filter:blur(16px);border-radius:30px;padding:4px;
+  box-shadow:inset 0 0 0 1px #fff9,0 4px 13px #1423310d
+}
+.scene-choices button,.scene-foot .scene-pill{
+  border-radius:44px;padding:8px clamp(12px,1.3vw,19px);min-height:37px;
+  font-weight:620;font-size:clamp(13px,1vw,15px);letter-spacing:-.018em
+}
+.scene-choices button:hover,.scene-foot .scene-pill:hover{background:#fff}
+.scene-choices button[aria-pressed=true]{color:white;background:var(--ink)}
+#business-demo .scene-foot small{font-size:11px;font-weight:520;letter-spacing:-.01em;margin-top:6px}
+/* A label follows the slot on the SleetPOS printer, at the same 2.25:1.25 ratio as the shelf film. */
+#business-demo .print-demo{bottom:13%;width:min(100cqw,94cqh)}
+.print-demo .printer{position:absolute;width:77%;right:-1%;bottom:1%}
+.print-demo .pack{position:absolute;bottom:7%;left:-5%;width:47%;z-index:1;transform-origin:center bottom}
+.pack img{width:100%;filter:drop-shadow(-.25cqw .9cqw 1.2cqw #1322153d)}
+.pack::before{
+  content:"";position:absolute;bottom:1%;left:10%;width:77%;height:10%;
+  background:radial-gradient(ellipse closest-side,#19190e7d,transparent);filter:blur(.75cqw)
+}
+.printer .outlet{
+  position:absolute;top:60.48%;width:63%;left:18.5%;padding:0 3.8% 5%;overflow:hidden;
+  perspective:90cqw;
+}
+.printed{
+  background:linear-gradient(#c5c5be 0,#faf9f1 13%,#fffefb 70%,#f8f7ef);color:#171813;
+  aspect-ratio:1.8;display:grid;grid-template-columns:55% 45%;padding:6% 4% 5%;
+  box-shadow:0 1cqw 2.4cqw #0f141f66;transform-origin:top;transform:rotateX(10deg);
+  font:700 1.95cqw/1.04 TestStore,sans-serif
+}
+/* The separate, wall-mounted kitchen screen. */
+#business-demo .kitchen{aspect-ratio:1.68;bottom:29%;width:min(97cqw,100cqh)}
+.kds{
+  position:absolute;inset:0;background:#f1f5f9;color:#0f172a;
+  border:2cqw solid #1d2023;border-radius:1.4cqw;
+  box-shadow:0 -.23cqw .1cqw #919497,0 0 0 .28cqw #0d1012,0 .63cqw 0 .24cqw #42444a,-1.4cqw 3.3cqw 4.7cqw #50230b41;
+  display:grid;grid-template-rows:11% 73% 16%;font:400 2.25cqw/1.27 TestStore,sans-serif
+}
+.kds-top,.kds-bottom{display:flex;align-items:center;justify-content:space-between;padding:0 2%}
+.kds-top{background:#e2e8f0;font-weight:700}
+.kds .queue{display:flex;gap:2%;padding:2%;align-items:flex-start}
+.order{
+  flex:0 0 32%;min-width:0;text-align:left;border-radius:1.5cqw;background:white;padding:2.3% 1.6% 3.1%;
+  box-shadow:0 0 0 1px #e0e6ec;line-height:1.35
+}
+.order:hover{box-shadow:0 0 0 .32cqw #0090ce}
+.order .number{display:flex;align-items:center;justify-content:space-between;font-size:4.15cqw;font-weight:700}
+.order time{color:white;background:#64748b;font-size:1.9cqw;font-weight:700;border-radius:2.5cqw;padding:.55cqw 1.1cqw}
+.order time[data-late=amber]{background:#c87400}
+.order time[data-late=red]{background:#cc2026}
+.order .dish{display:block;margin-top:1.6cqw;font-size:2.67cqw;letter-spacing:-.035em}
+.order small{display:block;padding-left:1.8cqw;font-size:2.44cqw;color:#465769}
+.order .omit{color:#c42322;font-weight:700}
+.kds-bottom button,.empty-kitchen button{color:white;background:#334155;border-radius:1.1cqw;padding:1.1cqw 2cqw;font-weight:600}
+.kds-bottom button:disabled{opacity:.64}
+.kds-bottom span{margin:auto;color:#19734d;font-weight:700}
+.empty-kitchen{margin:auto;display:grid;justify-items:center;gap:1.6cqw;font-size:2.74cqw}
+.empty-kitchen svg{width:6cqw;stroke:#fff;stroke-width:2;fill:#14895a;background:#14895a;border-radius:50%}
+#business-demo .kitchen-foot{bottom:14%}
+
+@media(prefers-reduced-motion:no-preference){
+  #showcase .counter-scene{transition:background-color .56s}
+  #business-demo .prop{animation:stage-in .59s cubic-bezier(.18,.72,.22,1) both}
+  .modifier button[aria-pressed=true] svg{animation:key-check .28s cubic-bezier(.2,.85,.25,1.4) both}
+  .kds .order,.empty-kitchen{animation:ticket-in .3s ease-out}
+  .pack img{animation:ticket-in .42s cubic-bezier(.2,.75,.25,1)}
+  .printed{animation:feed .73s .15s cubic-bezier(.16,.52,.32,1) both}
+  @keyframes stage-in{from{opacity:0;transform:translateY(3.1%) scale(.91)}}
+  @keyframes ticket-in{from{opacity:.3;transform:translateY(8%)}}
+  @keyframes feed{from{transform:translateY(-104%) rotateX(0)}}
+  @keyframes key-check{from{transform:scale(.15)}}
+}
+@media(max-width:549px),(max-width:710px) and (min-height:550px),(max-width:1100px) and (max-aspect-ratio:1/1){
+  #showcase.show-demo[data-store] .hero-text #hero-title{font-size:clamp(34px,min(13vw,6.25svh),78px)}
+  #showcase[data-store=all] .hero-text #hero-title{font-size:clamp(30px,min(10.85vw,5.8svh),76px)}
+  #showcase.show-demo[data-store=cafe] .hero-text #hero-title{font-size:clamp(33px,min(11.65vw,6.1svh),76px)}
+  #showcase[data-store]:not([data-store=all]) .counter-scene::before{
+    background-size:auto 116%;background-position:68% bottom;mask-image:linear-gradient(transparent 75%,#000c 77%,black)
+  }
+  #business-demo{position:relative;width:113%;flex:1;min-height:0;max-height:60svh;right:auto;bottom:auto;margin:10px 0 max(8px,1.5svh)}
+  #business-demo .prop{width:min(103cqw,95cqh);bottom:max(12%,(100cqh - 90cqw)*.48 + 7%)}
+  #business-demo .print-demo{width:min(100cqw,92cqh);bottom:16%}
+  #business-demo .kitchen{width:min(91cqw,111cqh);bottom:34%}
+  #business-demo .scene-foot{bottom:1%}
+  #business-demo .scene-foot small{font-size:10.5px;margin-top:3px}
+  #business-demo .kitchen-foot{bottom:17%}
+}
+@media(max-height:680px){
+  #business-demo .scene-choices button,#business-demo .scene-foot .scene-pill{min-height:31px;font-size:12px;padding:6px 13px}
+  #business-demo .scene-foot{font-size:12px;min-height:32px;bottom:0}
+  #business-demo .scene-foot small{margin-top:1px;font-size:10px}
+  #business-demo .register{bottom:13%;width:min(100cqw,95cqh)}
+  #business-demo .print-demo{bottom:20%;width:min(100cqw,87cqh)}
+  #business-demo .kitchen{width:min(91cqw,120cqh);bottom:22%}
+  #business-demo .kitchen-foot{bottom:4%}
+}
+@media(max-height:549px) and (min-width:550px){
+  #showcase.show-demo[data-store] .hero-text #hero-title{font-size:min(5.38vw,9.65svh)}
+  #showcase[data-store=all] .hero-text #hero-title,#showcase.show-demo[data-store=cafe] .hero-text #hero-title{font-size:min(4.9vw,9.45svh)}
+  #business-demo{right:-3%;width:54%;max-height:100%}
+  #business-demo .register{bottom:15%;width:min(100cqw,94cqh)}
+  #business-demo .print-demo{bottom:23%;width:min(100cqw,83cqh)}
+  #business-demo .scene-choices button{padding-inline:10px}
+}

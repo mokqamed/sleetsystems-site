@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SleetPOS · Register</title>
+<link rel="icon" href="/assets/sleet-mark.svg">
+<link rel="stylesheet" href="./counter.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Manrope,-apple-system,BlinkMacSystemFont,sans-serif;background:radial-gradient(ellipse 72% 75% at 50% 35%,white 18%,#f5f7f8 74%,#e9edef);color:var(--ink)}
+button{font:inherit;cursor:pointer}
+[hidden]{display:none!important}
+svg{fill:none;stroke:currentColor;stroke-width:1.5}
+.model-space{margin:0;width:100%}
+#turntable{display:grid;grid-template-rows:auto 1fr auto auto;height:100dvh;min-height:400px;padding:0 0 max(22px,env(safe-area-inset-bottom));overflow:hidden}
+header,h1,.palette,.finishes{display:flex;align-items:center}
+header{padding:22px 3%;justify-content:space-between;gap:12px}
+h1{margin:0;letter-spacing:-.06em;font-size:25px;font-weight:580;gap:7px}
+.palette{gap:16px}
+.finishes{padding:4px;border-radius:44px;background:#fff}
+#turntable .palette button{padding:10px 15px;min-width:94px;font-size:13px;font-weight:620;gap:8px;border-radius:38px}
+#turntable .palette [data-display]{border:1px solid #dae0e4;background:#ffffff80;color:#324250;min-width:115px}
+#turntable .palette [data-display][aria-pressed=false]{background:#121c25;color:white}
+[data-finish]::before{content:'';width:14px;height:14px;background:linear-gradient(120deg,#858689,#23262a 72%);border-radius:50%;border:1px solid #0002}
+[data-finish=champagne]::before{background:linear-gradient(120deg,#fff3e5,#c9b6a1 72%)}
+#turntable .model{height:100%;min-height:0}
+#turntable .model canvas{touch-action:none}
+#turntable .inspect{display:none}
+.model-space .zoom{display:flex;bottom:4%;right:3%;box-shadow:0 0 0 1px #1112}
+#turntable .zoom button{font-size:23px}
+#turntable .views{flex-wrap:wrap;border-radius:29px}
+#turntable .views button{padding:10px clamp(10px,1.7vw,25px)}
+@media(max-width:690px){
+  header{padding:16px 12px;gap:6px}
+  h1{font-size:19px;gap:4px}h1 img{width:19px;height:22px}
+  .palette{gap:6px}
+  #turntable .palette button{font-size:11px;padding:8px;gap:4px;min-width:0}
+  #turntable .palette [data-display]{min-width:83px}
+  #turntable .palette [data-finish]::before{width:11px;height:11px}
+  #turntable .views{width:94%;max-width:402px}
+  #turntable .views button{padding:9px 12px;min-width:24%;font-size:12px}
+  .model-space .zoom{bottom:6px}
+}
+@media(max-width:430px){header{flex-direction:column;gap:12px;padding-bottom:2px}#turntable .palette button{padding:9px 12px;font-size:12px}}
+@media(max-height:560px){header{flex-direction:row;padding:5px 12px}#turntable{min-height:315px;padding-bottom:6px}#turntable .views{margin-top:0}.model-caption{display:none}}
+</style></head><body>
+    <div class="model-space">
+      <div id="turntable" data-studio role="group" aria-label="Explore the SleetPOS register">
+        <header>
+          <h1><img src="/assets/sleet-mark.svg" width="26" height="30" alt="">SleetPOS</h1>
+          <div class="palette">
+            <div class="finishes" role="group" aria-label="Compare finishes">
+              <button data-finish="graphite" aria-pressed="false">Graphite</button>
+              <button data-finish="champagne" aria-pressed="true">Champagne</button>
+            </div>
+            <button data-display aria-pressed="true" title="Toggle the displays">Screens on</button>
+          </div>
+        </header>
+        <div class="model">
+          <img class="poster" src="/assets/counter/register.png" alt="SleetPOS dual-screen register on a graphite stand" width="1280" height="1120" fetchpriority="high">
+          <canvas tabindex="0" aria-label="3D register. Drag or use arrow keys to turn. Tap a screen for a closer look. Home resets the view."></canvas>
+          <button type="button" class="inspect" aria-label="Expand register">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+          </button>
+          <div class="zoom"><button type="button" data-zoom="-.18" aria-label="Zoom out">−</button><button type="button" data-zoom=".18" aria-label="Zoom in">+</button></div>
+        </div>
+        <div class="model-caption"><svg class="turn-hint" viewBox="0 0 32 20" aria-hidden="true"><path d="M10 15c-5-.8-8-2.6-8-5 0-3.4 6-6 14-6s14 2.6 14 6-6 6-14 6m4-4-4 4 4 3"/></svg><span class="detail" aria-live="polite">Drag to rotate</span></div>
+        <div class="views" role="group" aria-label="Register angles">
+          <button type="button" data-perspective="counter" aria-pressed="true">Overview</button>
+          <button type="button" data-perspective="cashier">Cashier</button>
+          <button type="button" data-perspective="side">Profile</button>
+          <button type="button" data-perspective="customer">Customer</button>
+          <button data-perspective="hinge">Hinges</button>
+          <button data-perspective="ports">Ports</button>
+          <button data-perspective="base">Base</button>
+        </div>
+      </div>
+    </div>
+    <dialog id="inspect" aria-label="Expanded register"></dialog>
+<script type="module" src="./viewer.js"></script></body></html>

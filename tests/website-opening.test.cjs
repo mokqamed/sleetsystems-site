@@ -25,22 +25,44 @@ function page(options = {}) {
   const document = events({
     readyState: options.readyState || 'loading', hidden: false, fonts: { ready: fonts },
     querySelectorAll: () => options.images || [hero],
-    documentElement: { append: node => nodes.push(node) },
+    documentElement: {
+      append: node => nodes.push(node),
+      hasAttribute: key => key === 'data-storefront' && options.storefront,
+      classList: {
+        values: new Set(),
+        add(name) { this.values.add(name); },
+        remove(...names) { names.forEach(name => this.values.delete(name)); },
+        contains(name) { return this.values.has(name); },
+      },
+    },
+    dispatchEvent(event) { this.dispatch(event.type); },
+    querySelector(selector) {
+      return selector.includes('.crystal') ? crystal : mark;
+    },
     createElement(tag) {
       const node = { tag, style: {}, children: [], attrs: {}, setAttribute(k,v) { this.attrs[k] = v; }, append(...children) { this.children.push(...children); }, remove() { nodes.splice(nodes.indexOf(this), 1); } };
       Object.defineProperty(node, 'src', { get() { return this.url; }, set(url) { this.url = url; requests.push(url); } });
       return node;
     },
   });
-  const window = events();
+  const crystal = events({
+    getBoundingClientRect: () => ({ left: 450, top: 340, width: 100, height: 120 }),
+    style: { setProperty(key, value) { this[key] = value; } },
+  });
+  const mark = {
+    getBoundingClientRect: () => ({ left: 50, top: 20, width: 30, height: 36 }),
+    naturalWidth: 222, decode() { return Promise.resolve(); },
+  };
+  const window = events({scrollY: 0});
   vm.runInNewContext(script, { document, window, innerWidth: 1000, innerHeight: 800,
-    performance: { now: () => now, getEntriesByType: () => [{ type: options.navigation || 'navigate' }] },
+    AbortController, Event, URLSearchParams, location: {search: '', hash: '', ...options.location},
+    performance: { now: () => now, getEntriesByType: type => type === 'paint' ? [] : [{ type: options.navigation || 'navigate' }] },
     sessionStorage: { getItem: key => { if (options.blockedStorage) throw Error('blocked'); return storage.get(key); }, setItem: (k,v) => storage.set(k,v) },
     matchMedia: () => motion,
     setTimeout: (fn, delay) => { timers.set(++nextId, { fn, at: now + delay }); return nextId; },
     clearTimeout: id => timers.delete(id),
   });
-  return { nodes, requests, storage, document, window, motion, hero, resolveFonts,
+  return { nodes, requests, storage, document, window, motion, hero, resolveFonts, crystal, classes: document.documentElement.classList,
     advance(ms) { now += ms; for (const [id, timer] of [...timers]) if (timer.at <= now && timers.has(id)) { timers.delete(id); timer.fn(); } },
     domReady() { document.readyState = 'interactive'; document.dispatch('DOMContentLoaded'); },
   };
@@ -95,7 +117,7 @@ test('a failed animation falls back to a still without an image retry loop', () 
 
 test('the public entry pages all use the non-blocking opening script', () => {
   const root = path.join(__dirname, '..');
-  const pages = ['index.html', ...['book','features','partnerships','signup','support','websites','store-signage'].map(p => `product/${p}/index.html`), 'product/index.html', ...['privacy','terms'].map(p => `${p}/index.html`)];
+  const pages = ['index.html', ...['book','dual-pricing','features','partnerships','signup','support','websites','store-signage'].map(p => `product/${p}/index.html`), 'product/index.html', ...['privacy','terms'].map(p => `${p}/index.html`)];
   for (const name of pages) {
     const html = fs.readFileSync(path.join(root, name), 'utf8');
     assert.equal((html.match(/<script async src="\/assets\/sleet-opening.js"><\/script>/g) || []).length, 1, name);
@@ -113,4 +135,48 @@ test('the 2x opening is a two-second single play with 60 fps movement', () => {
   assert.equal(loop, 1); assert.equal(duration, 2000);
   assert.ok(frames > 80); // Static holds are coalesced; moving frames retain the 60 fps timeline.
   assert.ok(data.length < 900000, '2x opening must stay below 900 KB for slow connections');
+});
+
+test('the homepage draws the mark, docks it over the real header, and never fetches a second splash', async () => {
+  const p = page({ storefront: true });
+  assert.ok(p.classes.contains('arriving'));
+  p.domReady(); p.resolveFonts(); p.advance(640); await flush();
+  assert.ok(p.classes.contains('landing'));
+  assert.equal(p.crystal.style['--dock-x'], '-435px');
+  assert.equal(p.crystal.style['--dock-y'], '-362px');
+  assert.equal(p.crystal.style['--dock-scale'], .3);
+  p.crystal.dispatch('animationend', {animationName: 'dock-mark'});
+  assert.ok(p.classes.contains('landed'));
+  p.advance(910);
+  assert.ok(p.classes.contains('signed'));
+  assert.equal(p.classes.contains('arriving'), false);
+  assert.deepEqual(p.requests, []);
+  assert.equal(page({storefront: true, storage:p.storage}).classes.contains('arriving'),false);
+  assert.equal(page({storefront: true, storage:p.storage, navigation:'reload'}).classes.contains('arriving'),true);
+});
+
+test('the homepage stays clear for direct links, pricing, reduced motion and history navigation', () => {
+  for (const options of [{location:{hash:'#processing'}}, {location:{search:'?view=pricing'}},
+    {reduced:true}, {navigation:'back_forward'}, {blockedStorage:true}]) {
+    const p = page({ storefront:true, ...options });
+    p.advance(9000);
+    assert.equal(p.classes.contains('arriving'),false);
+    assert.deepEqual(p.requests,[]);
+  }
+});
+
+test('interaction skips the opening immediately and a stalled font cannot keep the register covered', async () => {
+  for (const type of ['scroll','pointerdown','focusin','keydown','pagehide','change']) {
+    const p = page({storefront:true});
+    p.domReady();
+    (type === 'change' ? p.motion : p.window).dispatch(type);
+    assert.ok(p.classes.contains('signed'));
+    p.advance(3000); await flush();
+    assert.equal(p.classes.contains('landing'),false);
+  }
+  const slow = page({storefront:true});
+  slow.domReady(); slow.advance(1300); await flush();
+  assert.ok(slow.classes.contains('landing'));
+  slow.advance(910);
+  assert.ok(slow.classes.contains('signed'));
 });

@@ -43,3 +43,13 @@ test('invalid input never starts a loading state', () => {
   assert.equal(p.button.disabled,false);
   assert.match(p.status.textContent,/Please fill in/);
 });
+
+test('the product thumbnail pass stays covered until the first 3D register frame', () => {
+  const read = name => fs.readFileSync(path.join(__dirname,'..',name),'utf8');
+  const home = read('product/index.html');
+  const viewer = read('tools/register-viewer.js');
+  const css = read('assets/store/main.css');
+  assert.match(home, /id="turntable"[^>]*>\s*<div class="model">\s*<img class="poster"[^>]*>\s*<canvas\b/);
+  assert.match(css, /#turntable\s+\.poster:not\(\[hidden\]\)\s*\+\s*canvas\s*\{\s*visibility:\s*hidden/);
+  assert.match(viewer, /renderer\.render\(scene,camera\);\s*if\(!poster\.hidden\)poster\.hidden=true/);
+});

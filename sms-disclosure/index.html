@@ -2,31 +2,7 @@
 <html lang="en">
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18447036836"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'AW-18447036836');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="Optional Sleet Systems account and service text alerts: consent, frequency, costs, help and cancellation." />
@@ -35,9 +11,7 @@ function gtag_report_conversion(url) {
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>@font-face{font-family:Manrope;src:url(/assets/counter/manrope.ttf) format("truetype");font-weight:200 800;font-display:swap}</style>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -102,10 +76,12 @@ function gtag_report_conversion(url) {
   }
 </style>
 <meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
-<script defer src="/_vercel/insights/script.js"></script>
+
 <link rel="stylesheet" href="/assets/merchant-documents.css" />
 <link rel="stylesheet" href="/assets/brand.css" />
 <link rel="stylesheet" href="/assets/policies.css" />
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
 <body>
 
@@ -113,10 +89,10 @@ function gtag_report_conversion(url) {
   <div class="container">
     <nav class="nav">
       <a href="/" class="logo">
-        <span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span>
+        <span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span>
       </a>
       <ul class="nav-links">
-        <li><a href="/#product" class="nav-top">Product</a></li>
+        <li><a href="https://www.sleetpos.com/#showcase" class="nav-top">Product</a></li>
         <li><a href="/features/" class="nav-top">Features</a></li>
         <li><a href="/partnerships/" class="nav-top">Partnerships</a></li>
         <li><a href="/support" class="nav-top">Support</a></li>
@@ -133,7 +109,7 @@ function gtag_report_conversion(url) {
   <div class="container-narrow">
     <div class="page-eyebrow">Legal</div>
     <h1>SMS Messaging Disclosure</h1>
-    <p class="effective-date">Effective: April 30, 2026 · Updated: November 29, 2026</p>
+    <p class="effective-date">Effective April 30, 2026 · Updated <time datetime="2026-12-15">December 15, 2026</time></p>
   </div>
 </div>
 
@@ -148,7 +124,7 @@ function gtag_report_conversion(url) {
 
     <h2>Optional consent</h2>
     <p>When enrollment opens, the <a href="https://sleetsystems.com/sms-consent-form">printable consent form</a> is provided separately with your Sleet Systems service agreement. To choose texts, check the blank box, enter your mobile number, and sign and date the form. Leave it blank to decline. <strong>Consent is not a condition of purchasing or using SleetPOS.</strong> A confirmation text will identify the program after enrollment is recorded.</p>
-    <p>This is a paper consent process. This website does not collect a mobile number or submit a text enrollment.</p>
+    <p>Enrollment in account and service text alerts requires a separate paper consent form. Giving us your phone number when you sign up, request pricing or book a visit does not enroll you in text alerts.</p>
 
     <h2>Cancel or get help</h2>
     <p><strong>Reply STOP to cancel.</strong> You may receive one opt-out confirmation, then no further program messages unless you opt in again. <strong>Reply HELP for help</strong> or email <a href="mailto:support@sleetsystems.com">support@sleetsystems.com</a>. Contact support if your mobile number changes.</p>
@@ -174,14 +150,14 @@ function gtag_report_conversion(url) {
 
 <footer>
   <div class="container">
-    <a href="/" class="footer-logo"><span class="sleet-wordmark sleet-wordmark-inverse" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
+    <a href="/" class="footer-logo"><span class="sleet-wordmark sleet-wordmark-inverse" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
     <div class="footer-row">
       <span>© 2026 Sleet Systems Inc. All rights reserved.</span>
       <span>
         <a href="/">Home</a>
         <a href="/support">Support</a>
         <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+        <a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button>
       </span>
     </div>
   </div>

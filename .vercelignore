@@ -1,0 +1,10 @@
+/.gitignore
+/.vercel
+/.env*
+/docs
+/tools
+/tests
+/README.md
+/TYPOGRAPHY.md
+/node_modules
+**/.DS_Store

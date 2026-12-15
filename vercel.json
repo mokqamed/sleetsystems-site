@@ -2,6 +2,8 @@
   "redirects": [
     {"source": "/sms-signup", "destination": "https://sleetsystems.com/sms-consent-form", "permanent": false},
     {"source": "/sms-signup/", "destination": "https://sleetsystems.com/sms-consent-form", "permanent": false},
+    {"source": "/dual-pricing", "destination": "https://www.sleetpos.com/dual-pricing", "permanent": true},
+    {"source": "/dual-pricing/", "destination": "https://www.sleetpos.com/dual-pricing", "permanent": true},
     {"source": "/features", "destination": "https://www.sleetpos.com/features", "permanent": true},
     {"source": "/features/", "destination": "https://www.sleetpos.com/features", "permanent": true},
     {"source": "/signup", "destination": "https://www.sleetpos.com/signup", "permanent": true},

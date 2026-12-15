@@ -12,7 +12,7 @@ const content = Object.freeze({
   depositCents: 0,
   category: 'Bakery',
 });
-const dual = Object.freeze({ enabled: true, pct: 4, flatCents: 0 });
+const dual = Object.freeze({ enabled: true, pct: 3, flatCents: 0 });
 
 function text(type, x, y, w, h, fontScale, extra = {}) {
   return { type, x, y, w, h, align: 'center', fontMode: 'fixed', fontScale, maxLines: 1, ...extra };
@@ -85,7 +85,7 @@ export async function createLabelSamples() {
       wIn: template.wIn,
       hIn: template.hIn,
       src: renderLabelDataUrl(template, content, dual, 2),
-      alt: `${example.title}, ${example.size}. Fictional Granola sample: cash $4.99, card $5.19. ${example.id === 'shelf' ? '' : 'Sample Bakery brand name. '}Barcode 012345678905.`,
+      alt: `${example.title}, ${example.size}. Fictional Granola sample: cash $4.99, card $5.14. ${example.id === 'shelf' ? '' : 'Sample Bakery brand name. '}Barcode 012345678905.`,
     }))).catch((error) => {
       samplesPromise = undefined;
       throw error;

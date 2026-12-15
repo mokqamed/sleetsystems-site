@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-330 0 1130 650" fill="none">
+<defs>
+ <g id="b"><path d="M0 0 Q85 -167 341 -95 Q219 58 0 0" fill="currentColor"/><path d="M-2 0Q111 -61 284 -84Q136 -58 -2 7" fill="#ffefbe"/></g>
+ <g id="flower" fill="#fffdec"><ellipse cy="-24" rx="17" ry="27"/><ellipse cy="-24" rx="17" ry="27" transform="rotate(72)"/><ellipse cy="-24" rx="17" ry="27" transform="rotate(144)"/><ellipse cy="-24" rx="17" ry="27" transform="rotate(216)"/><ellipse cy="-24" rx="17" ry="27" transform="rotate(288)"/><circle r="11" fill="#ffaf13"/></g>
+ <g id="fruit"><circle r="178" fill="#ffad10"/><path d="M-155 87 A178 178 0 0 0 166 64 Q20 184 -155 87" fill="#f97813"/><path d="M-124 -67 Q-94 -127 -25 -139 Q-79 -114 -118 -63" fill="#fff3ce"/><path d="M5 -166 Q0 -191 -17 -201 L-8 -209 Q12 -192 15 -166" fill="#064633"/></g>
+</defs>
+<use href="#b" color="#127756" transform="translate(928 246) rotate(229) scale(1.26)"/>
+<use href="#b" color="#044537" transform="translate(620 33) rotate(-100) scale(.82 -1)"/>
+<use href="#b" color="#044537" transform="translate(894 263) rotate(174) scale(1.04)"/>
+<use href="#b" color="#137852" transform="translate(467 140) rotate(-20) scale(.98)"/>
+<use href="#b" color="#064634" transform="translate(763 570) rotate(-41) scale(1.3)"/>
+<use href="#fruit" transform="translate(750 500) rotate(18) scale(1.23)"/>
+<use href="#b" color="#086145" transform="translate(791 291) rotate(186) scale(1 -1)"/>
+<use href="#b" color="#128564" transform="translate(640 710) rotate(-27) scale(1.15)"/>
+<use href="#b" color="#043f32" transform="translate(807 565) rotate(176) scale(1.16)"/>
+<use href="#flower" transform="translate(720 584) rotate(18) scale(.86)"/>
+<use href="#flower" transform="translate(666 122) rotate(-18) scale(.7)"/>
+<use href="#b" color="#096145" transform="translate(435 613) rotate(216) scale(.86)"/>
+<use href="#fruit" transform="translate(265 741) rotate(-19) scale(1.17)"/>
+<use href="#b" color="#0e7951" transform="translate(185 544) rotate(152) scale(.58)"/>
+<use href="#flower" transform="translate(179 557) scale(.57)"/>
+</svg>

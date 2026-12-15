@@ -1,0 +1,55 @@
+.guide{--gap:clamp(54px,7vw,110px);font-size:clamp(16px,1.29vw,20px);line-height:1.6;letter-spacing:-.015em}
+.guide .shell{width:min(89%,1216px)}
+.guide :is(h1,h2){font-weight:550;letter-spacing:-.054em;line-height:1.045;text-wrap:balance}
+.guide h1{font-size:clamp(54px,5.85vw,92px);max-width:11ch}
+.guide h2{font-size:clamp(38px,3.7vw,60px)}
+.guide p{max-width:55ch;text-wrap:pretty}
+.guide p+p{margin-top:.9em}
+.guide strong{font-weight:695;color:var(--ink)}
+.guide :is(.return,.state-link,.demo){display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:630;letter-spacing:-.023em;font-size:clamp(15px,1.12vw,17px)}
+.guide :is(.return,.state-link,.demo):hover{color:#00598a;text-decoration:underline;text-underline-offset:4px}
+.guide svg{flex:none;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;width:1.05em;height:1.05em;stroke-width:1.65}
+.guide-intro{background:#e8f2f8;overflow:hidden}
+.guide-intro .shell,.examples section,.rules .shell{display:grid;grid-template-columns:45% 48%;gap:7%;align-items:center}
+.guide-intro .shell{padding-block:clamp(38px,4vw,62px) var(--gap);gap:4%;grid-template-columns:46% 50%}
+.guide-intro .return{margin-bottom:clamp(16px,2vw,30px)}
+.guide-intro img{width:100%;height:auto;aspect-ratio:1.8;object-fit:cover;object-position:50% 12%;border-radius:20px}
+.guide-intro p{font-size:clamp(18px,1.45vw,23px);line-height:1.46;max-width:39ch;margin-top:24px;letter-spacing:-.022em}
+.examples{padding-block:var(--gap);display:grid;row-gap:var(--gap)}
+.examples section:nth-child(odd){grid-template-columns:48% 45%}
+.examples section:nth-child(odd) img{grid-column:1;grid-row:1}
+.examples img{width:100%;height:auto;border-radius:20px}
+.examples h2{margin-bottom:.46em}
+.examples p,.rules p{color:#3f5364}
+.guide .demo{margin-top:16px}
+.guide .demo::before{content:"";border:solid transparent;border-left-color:currentColor;border-width:6px 0 6px 10px}
+.rules{padding-block:var(--gap);background:var(--cloud)}
+.rules .shell{align-items:start;gap:10%;grid-template-columns:36% 54%}
+.rules h2{max-width:13ch}
+.rules h3{font-size:1.17em;font-weight:650;line-height:1.25;letter-spacing:-.033em;margin:1.55em 0 .4em}
+.rules h3:first-child{margin-top:0}
+.rules .penalty{margin-top:1.65em;padding-top:1.5em;border-top:1px solid #cfdae2}
+.rules .penalty a{text-decoration:underline;text-underline-offset:3px}
+.rules .state-link{margin-top:14px}
+.rules .note{margin-top:24px;font-size:14px;line-height:1.55;color:var(--soft);max-width:65ch}
+.guide-end{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:var(--gap)}
+@media(max-width:980px){
+  .rules .shell{grid-template-columns:33% 61%;gap:6%}
+  .guide h1{font-size:clamp(47px,6vw,58px)}
+  .guide h2{font-size:35px}
+  .guide-intro p{font-size:17px}
+}
+@media(max-width:760px){
+  .guide .shell{width:min(89%,520px)}
+  .guide-intro .shell,.examples section,.examples section:nth-child(odd),.rules .shell{grid-template-columns:minmax(0,1fr);gap:28px}
+  .guide-intro .shell{padding-block:20px 34px}
+  .guide-intro .return{margin-bottom:13px}
+  .guide h1{font-size:clamp(45px,12vw,62px)}
+  .guide-intro p{margin-top:16px}
+  .guide h2{font-size:clamp(32px,8.85vw,45px)}
+  .examples section:nth-child(odd) img{grid-row:auto;grid-column:auto}
+  .guide img{border-radius:15px}
+  .guide .demo{margin-top:8px}
+  .examples section{gap:16px}
+  .guide-end{flex-direction:column;align-items:start}
+}

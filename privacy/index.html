@@ -2,31 +2,7 @@
 <html lang="en">
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18447036836"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'AW-18447036836');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="How Sleet Systems collects, uses, and protects information across SleetPOS." />
@@ -35,9 +11,7 @@ function gtag_report_conversion(url) {
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>@font-face{font-family:Manrope;src:url(/assets/counter/manrope.ttf) format("truetype");font-weight:200 800;font-display:swap}</style>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -102,10 +76,12 @@ function gtag_report_conversion(url) {
   }
 </style>
 <meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
-<script defer src="/_vercel/insights/script.js"></script>
+
 <link rel="stylesheet" href="/assets/merchant-documents.css" />
 <link rel="stylesheet" href="/assets/brand.css" />
 <link rel="stylesheet" href="/assets/policies.css" />
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
 <body>
 
@@ -113,10 +89,10 @@ function gtag_report_conversion(url) {
   <div class="container">
     <nav class="nav">
       <a href="/" class="logo">
-        <span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span>
+        <span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span>
       </a>
       <ul class="nav-links">
-        <li><a href="/#product" class="nav-top">Product</a></li>
+        <li><a href="https://www.sleetpos.com/#showcase" class="nav-top">Product</a></li>
         <li><a href="/features/" class="nav-top">Features</a></li>
         <li><a href="/partnerships/" class="nav-top">Partnerships</a></li>
         <li><a href="/support" class="nav-top">Support</a></li>
@@ -133,13 +109,23 @@ function gtag_report_conversion(url) {
   <div class="container-narrow">
     <div class="page-eyebrow">Legal</div>
     <h1>Privacy Policy</h1>
-    <p class="effective-date">Effective: April 30, 2026 · Updated: August 8, 2026</p>
+    <p class="effective-date">Effective April 30, 2026 · Updated <time datetime="2026-12-15">December 15, 2026</time></p>
   </div>
 </div>
 
 <section class="legal-body">
   <div class="container-narrow">
     <p>Sleet Systems Inc ("Sleet Systems," "we," "our," or "us") operates SleetPOS, point-of-sale software licensed to retail merchants ("Merchants") who use it to process transactions and communicate with their own customers ("End Customers"). This Privacy Policy describes how we collect, use, and disclose information when Merchants and End Customers interact with our products and services.</p>
+
+    <h2>Website Visits and Requests</h2>
+    <p>When you request pricing, book a visit or sign up, we use the details you submit to respond. These may include your name, business, phone number, email, store address, estimated monthly card sales and preferred visit time. We check store addresses with the U.S. Census Bureau’s geocoding service. For account requests, we record when you accepted the Terms and acknowledged this policy, along with the version shown.</p>
+    <p>When you contact us about a partnership or a signage project, we email your contact details and the information you provide to the team handling your request.</p>
+
+    <h2>Cookies and Browser Storage</h2>
+    <p>Each website remembers your cookie choices in this browser for 90 days. If you visit both the SleetPOS and Sleet Systems websites, you can set your preferences separately on each. We use browser storage to remember your demo choices and carry your quote and contact details into the booking form in the same tab. You can sign up, get pricing and book a visit with optional tracking switched off.</p>
+    <p><strong>Optional analytics.</strong> If you allow analytics, Vercel measures page views and we can remember activity in this browser for up to 90 days. This can include the type of referral that brought you here, pages you opened, features you explored and demos you watched. When you submit a signup, quote or booking form, we can attach a summary of that activity to your request. This helps our team understand your interests, tailor its response and see which campaigns lead to requests. We do not use this history to match you across devices.</p>
+    <p><strong>Optional advertising.</strong> If you separately allow advertising, Google Ads may use cookies and receive information about your browser, page visits and completed actions to measure ad performance. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses this information</a>.</p>
+    <p>Both options start off. Use <strong>Cookie choices</strong> in the footer to change your settings at any time. Changes apply to future tracking in this browser. Turning analytics off clears the activity summary stored on this device. We keep summaries already attached to a submitted request with that request. To ask about information already attached to a request, contact <a href="mailto:developer@sleetsystems.com">developer@sleetsystems.com</a>.</p>
 
     <h2>Information We Collect</h2>
     <p><strong>From Merchants:</strong> business name, owner name, email address, phone number, business address, EIN, payment processor credentials, and store configuration data.</p>
@@ -156,7 +142,7 @@ function gtag_report_conversion(url) {
     </ul>
 
     <h2>Sharing</h2>
-    <p>We do not sell End Customer personal information. We share data only with: (a) service providers under contract who help us deliver the service (Twilio for SMS, Resend for email, Google Firebase for hosting and authentication), (b) authorities when legally required, and (c) successors in the event of a corporate transaction.</p>
+    <p>We do not sell End Customer personal information. We work with providers including Google Firebase for account access and data storage, Vercel for website hosting, Resend for email and a messaging service for text delivery. The address check and optional website tracking described above involve the providers named in those sections. We may also share information with authorities when legally required and with successors in the event of a corporate transaction.</p>
 
     <h2>SMS and Mobile Information</h2>
     <p>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing with subcontractors in support services, such as customer service, is permitted. All other use-case categories exclude text messaging originator opt-in data and consent; text messaging opt-in data and consent will not be shared with, sold to, or rented to any third parties.</p>
@@ -187,14 +173,14 @@ function gtag_report_conversion(url) {
 
 <footer>
   <div class="container">
-    <a href="/" class="footer-logo"><span class="sleet-wordmark sleet-wordmark-inverse" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
+    <a href="/" class="footer-logo"><span class="sleet-wordmark sleet-wordmark-inverse" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.svg" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
     <div class="footer-row">
       <span>© 2026 Sleet Systems Inc. All rights reserved.</span>
       <span>
         <a href="/">Home</a>
         <a href="/support">Support</a>
         <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+        <a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button>
       </span>
     </div>
   </div>

@@ -1,0 +1,148 @@
+/* Four payment tabs share the same line, even on a smaller phone. */
+.pay-tabs{justify-content:space-between;gap:10px}
+.pay-tabs button{font-size:clamp(13px,1.06vw,16px)}
+#overview-view #passes h2{max-width:none}
+.reel .ads .still{background:#fff;border:1px solid var(--line)}
+.reel .ads img{object-fit:contain;scale:1.33}
+.reel .ads:hover img{scale:1.4}
+@media(max-width:1080px){.pay-tabs button{font-size:clamp(12px,1.47vw,15px)}}
+@media(max-width:740px){.pay-tabs button{font-size:clamp(12px,3.35vw,16px)}}
+@media(max-width:365px){.pay-tabs{gap:4px}.pay-tabs button{font-size:clamp(11px,3.32vw,12px)}}
+/* Pass showcase. The second brand changes the full composition. */
+.rewards{
+  --paper:#ecf3dd;--brand:#043e31;
+  margin-top:var(--space);border-radius:26px;position:relative;overflow:hidden;isolation:isolate;
+  display:grid;grid-template-columns:48% 52%;align-items:center;color:var(--brand);background:var(--paper);
+  transition:color .4s,background-color .5s
+}
+.rewards[data-wallet=google]{--paper:#ffe3bb;--brand:#61261f}
+.pass-copy{position:relative;z-index:1;container-type:inline-size;padding:clamp(48px,5vw,83px) 0 clamp(48px,5vw,83px) 15%}
+#overview-view .rewards h2{font-size:clamp(46px,5.5vw,86px);line-height:1.025;letter-spacing:-.057em}
+.pass-copy p{font-size:clamp(16px,1.37vw,22px);line-height:1.5;letter-spacing:-.02em;max-width:33ch;margin-top:21px;text-wrap:pretty}
+.pass-options{display:flex;gap:25px;margin:clamp(14px,1.9vw,34px) 0 clamp(21px,2vw,30px)}
+.pass-options button{min-height:46px;position:relative;font-weight:600;font-size:clamp(14px,1.11vw,17px);letter-spacing:-.018em;white-space:nowrap;opacity:.76}
+.pass-options button[aria-pressed=true],.pass-options button:hover{opacity:1}
+.pass-options button[aria-pressed=true]::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;border-radius:3px;background:currentColor}
+.pass-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 26px}
+.pass-actions button{white-space:nowrap}
+#watch-pass{background:var(--brand);color:#fff;gap:10px;padding:7px 22px 7px 8px}
+#watch-pass:hover{background:color-mix(in srgb,var(--brand) 88%,#fff)}
+#watch-pass .cue{background:#ffbd35;color:#07392c}
+.rewards[data-wallet=google] #watch-pass .cue{background:#ffab79;color:#4e1b14}
+#watch-pass .cue::before{content:attr(data-gain);font-size:15px;letter-spacing:-.055em;font-variant-numeric:tabular-nums;font-weight:800}
+#watch-phone{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-size:15px;font-weight:620;letter-spacing:-.02em}
+#watch-phone:hover{text-decoration:underline;text-underline-offset:4px}
+@container (max-width:350px){
+ .pass-actions{column-gap:18px}
+ #watch-pass,#watch-phone{font-size:14px;min-height:44px;gap:6px}
+ #watch-pass{padding:6px 15px 6px 6px}
+ #watch-pass .cue{width:32px}
+}
+@container (max-width:296px){
+ .pass-actions{column-gap:8px}
+ #watch-pass,#watch-phone{font-size:13px;gap:5px}
+ #watch-pass{padding:5px 9px 5px 5px}
+ #watch-pass .cue{width:30px}
+}
+.pass-art{position:relative;align-self:stretch;min-height:clamp(480px,45vw,690px)}
+.art-layer{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .45s}
+.art-layer::before{content:"";position:absolute;inset:0;background:right bottom / cover no-repeat;pointer-events:none}
+.grove::before{background-image:url(grove.svg)}
+.daybreak::before{background-image:url(daybreak.svg);mask-image:linear-gradient(90deg,transparent,#000 23%)}
+.pass-card{height:100%;width:auto;max-width:none}
+.pass-face{
+  width:max-content;height:76%;position:absolute;left:46%;top:50%;border-radius:4.5% / 3.25%;
+  transform:translate(-50%,-50%) rotate(-7deg);box-shadow:0 1px 2px #122a1929,0 6px 10px #122a1933,0 25px 37px -10px #0a221e5c,0 45px 75px -24px #0c2c2766;
+  transition:transform .83s cubic-bezier(.2,.86,.29,1.02),opacity .45s;
+}
+.daybreak .pass-face{transform:translate(-50%,-50%) rotate(6deg);height:83%;border-radius:6.67% / 3.69%;box-shadow:0 3px 6px #4c1c1438,0 30px 50px -12px #52221494}
+.art-layer[aria-hidden=true]{opacity:0;pointer-events:none}
+.art-layer[aria-hidden=true] .pass-face{transform:translate(-48%,-31%) rotate(16deg) scale(.88);opacity:0}
+/* A single pass of light over the selected code, timed to the point reveal. */
+.pass-face::after{
+ content:"";position:absolute;left:24%;width:52%;top:59%;height:30%;opacity:0;pointer-events:none;
+ background:linear-gradient(to right,transparent,#ff733a 8%,#f83816 50%,#ff733a 92%,transparent) center top / 100% 3px no-repeat;
+ filter:drop-shadow(0 0 4px #ff411c)
+}
+.daybreak .pass-face::after{top:69%;height:23%}
+@media(prefers-reduced-motion:no-preference){
+ .rewards:has(#watch-pass.cueing) .art-layer:not([aria-hidden=true]) .pass-face::after{animation:read-pass .68s ease-in-out var(--cue-delay,0s)}
+}
+@keyframes read-pass{
+ 0%{opacity:0;transform:translateY(0)}
+ 18%,80%{opacity:1}
+ 100%{opacity:0;transform:translateY(100%)}
+}
+/* Keep the artwork clear of the phone control at tablet widths. */
+@media(min-width:741px) and (max-width:1080px){
+ .grove::before{mask-image:linear-gradient(90deg,transparent 35%,#000 47%)}
+}
+@media(max-width:1080px){
+ .rewards{grid-template-columns:47% 53%}
+ .pass-copy{padding:42px 0 42px 12%}
+ .pass-art{min-height:clamp(428px,49vw,530px)}
+ .pass-face{height:69%;left:47%}
+ .pass-options{gap:19px}
+ .pass-copy p{max-width:28ch}
+}
+@media(max-width:740px){
+ .rewards{grid-template-columns:1fr;text-align:center;border-radius:20px}
+ .pass-copy{padding:40px min(4vw,18px) 0}
+ #overview-view .rewards h2{font-size:clamp(39px,9vw,60px)}
+ .pass-copy p{font-size:15px;margin:14px auto 0;max-width:31ch}
+ .pass-options{margin:9px 0 18px;justify-content:center;gap:23px}
+ .pass-options button{font-size:14px}
+ .pass-actions{justify-content:center}
+ #pass-film{width:calc(100% - 16px);max-width:100%;padding:0 0 20px}
+ #pass-film .dialog-top{padding:14px 16px}
+ #pass-film .actions{justify-content:center;margin:20px 12px 0;column-gap:14px}
+ #pass-film .button{padding-inline:16px;font-size:14px;min-height:44px}
+ .pass-art{min-height:0;height:min(109vw,520px)}
+ .pass-face{height:73%;left:49%}
+ .art-layer::before{mask-image:linear-gradient(transparent,#000 28%);background-position:60% bottom}
+ .daybreak .pass-face{height:81%}
+}
+@media(prefers-reduced-motion:reduce){.pass-face,.art-layer,.rewards{transition:none}}
+@media(min-width:741px){
+ .grove::before{left:-65%;right:min(0px,calc(46vw - 428px));background-size:auto 100%;background-position:right bottom}
+ .daybreak::before{mask-image:linear-gradient(90deg,transparent,#000 19%)}
+}
+@media(max-width:740px){.grove::before{background-position:right bottom}}
+.ad-samples{display:flex;align-items:center;gap:clamp(14px,1.6vw,24px);margin-top:13px}
+.ad-samples button{display:flex;align-items:center;gap:7px;min-height:42px;font-size:14px;font-weight:600;color:var(--soft);letter-spacing:-.015em}
+.ad-samples button:before{content:"";border:1px solid currentColor;border-radius:50%;width:13px;height:13px}
+.ad-samples button[aria-pressed=true]{color:var(--ink)}
+.ad-samples button[aria-pressed=true]:before{box-shadow:inset 0 0 0 3px white;background:currentColor}
+#buyer-view .actions{margin-top:12px}
+@media(max-width:940px){.ad-samples button{font-size:13px}.ad-samples{gap:16px}}
+@media(max-width:400px){.ad-samples{gap:14px}.ad-samples button{font-size:13px;gap:5px}}
+
+#overview-view .payment-copy #buyer-view h2{max-width:none;line-height:1.08;letter-spacing:-.051em;font-size:clamp(39px,4.45vw,73px);font-weight:465}
+#buyer-view h2 strong{font-weight:800}
+#buyer-view h2 span{display:block}
+@media(max-width:740px){#overview-view .payment-copy #buyer-view h2{font-size:clamp(33px,8.85vw,49px)}}
+
+/* Keep playback controls off the QR and the final balance, even when paused. */
+.pass-player{display:grid;justify-items:center;gap:12px}
+.pass-player video{cursor:pointer;border-radius:14px}
+.pass-player:fullscreen,#pass-film[data-expanded] .pass-player{display:flex;flex-direction:column;align-items:center;justify-content:center;background:white}
+.pass-player:fullscreen video,#pass-film[data-expanded] .pass-player video{max-height:calc(100dvh - 80px);border-radius:0}
+.pass-controls{display:flex;align-items:center;gap:10px;background:var(--cloud);border-radius:50px;width:min(85%,400px);padding-inline:4px}
+.pass-controls input{flex:1;min-width:0;height:36px;margin:0;cursor:pointer;appearance:none;background:transparent;--bar:linear-gradient(90deg,var(--ink) var(--played,0%),#c8d5df var(--played,0%))}
+.pass-controls input::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:var(--bar)}
+.pass-controls input::-webkit-slider-thumb{appearance:none;width:12px;height:12px;margin-top:-4.5px;border-radius:50%;background:var(--ink)}
+.pass-controls input::-moz-range-track{height:3px;border-radius:3px;background:var(--bar)}
+.pass-controls input::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:var(--ink)}
+.pass-controls button{position:static;flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:transparent;box-shadow:none}
+.pass-controls button:hover{background:#dce5eb}
+@media(max-width:740px){.pass-player video{border-radius:0}}
+@media(max-height:720px) and (min-width:741px){
+ #pass-film{padding-bottom:16px}
+ #pass-film .dialog-top{padding-block:10px}
+ #pass-film .actions{margin-top:15px}
+ #pass-film:not([data-expanded]) .pass-player:not(:fullscreen) video{max-height:max(180px,calc(90dvh - 211px))}
+}
+
+#pass-film[data-expanded]{width:100vw;height:100dvh;max-height:none;max-width:none;padding:0;border-radius:0}
+#pass-film[data-expanded] .pass-player{height:100%}
+#pass-film[data-expanded] :is(.actions,.dialog-top){display:none}

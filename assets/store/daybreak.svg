@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650">
+ <defs>
+ <pattern id="cloth" width="134" height="104" patternUnits="userSpaceOnUse" patternTransform="matrix(1,0,-.34,1,0,0)"><path fill="#fff5d8" d="M0 0H67V52H0ZM67 52H134V104H67Z"/></pattern>
+ <path id="ray" d="M27 -3 135 0 27 3Z" fill="#df6332"/>
+ <path id="star" fill="#fff9ea" d="M0 -39Q3 0 30 0Q3 1 0 39Q-3 0 -30 0Q-3 -2 0 -39"/>
+ </defs>
+ <circle cx="458" cy="370" r="301" fill="#fe8246"/>
+ <g transform="translate(458,370)">
+  <use href="#ray" transform="rotate(-116) translate(289)"/><use href="#ray" transform="rotate(-102) translate(289)"/>
+  <use href="#ray" transform="rotate(-88) translate(289)"/><use href="#ray" transform="rotate(-74) translate(289)"/>
+  <use href="#ray" transform="rotate(-60) translate(289)"/><use href="#ray" transform="rotate(-46) translate(289)"/>
+  <use href="#ray" transform="rotate(-32) translate(289)"/><use href="#ray" transform="rotate(-18) translate(289)"/>
+  <use href="#ray" transform="rotate(-4) translate(289)"/>
+ </g>
+ <use href="#star" transform="translate(688 245)"/><use href="#star" transform="translate(727 292) scale(.52)"/><use href="#star" transform="translate(198 295) scale(.74)"/>
+ <path d="M145 565Q306 368 598 449Q740 478 810 364V660H168Z" fill="#69281f"/>
+ <path d="M56 516H810V655H56Z" fill="#f79c66"/><path d="M56 516H810V655H56Z" fill="url(#cloth)"/>
+</svg>

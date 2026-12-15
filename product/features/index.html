@@ -2,57 +2,33 @@
 <html lang="en">
 <head>
 <script async src="/assets/sleet-opening.js"></script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18447036836"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'AW-18447036836');
-</script>
-<!-- Event snippet for Contact conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
-<script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18447036836/6828CLG-ifkcEKTjndxE',
-      'event_callback': callback
-  });
-  return false;
-}
-</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Explore SleetPOS checkout, kitchen displays, printed order tickets, menu modifiers, inventory and owner tools, with hands-on setup from our team." />
-<title>SleetPOS Features — Checkout, Kitchen & Business Setup</title>
+<meta name="description" content="Explore SleetPOS checkout, dual pricing, labels, kitchen displays, inventory and staff tools." />
+<title>Features | SleetPOS</title>
 <link rel="canonical" href="https://www.sleetpos.com/features" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SleetPOS" />
-<meta property="og:title" content="SleetPOS Features — Checkout, Kitchen & Business Setup" />
-<meta property="og:description" content="Explore SleetPOS checkout, kitchen displays, printed order tickets, menu modifiers, inventory and owner tools, with hands-on setup from our team." />
+<meta property="og:title" content="Features | SleetPOS" />
+<meta property="og:description" content="Explore SleetPOS checkout, dual pricing, labels, kitchen displays, inventory and staff tools." />
 <meta property="og:url" content="https://www.sleetpos.com/features" />
-<meta property="og:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta property="og:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SleetPOS Features — Checkout, Kitchen & Business Setup" />
-<meta name="twitter:description" content="Explore SleetPOS checkout, kitchen displays, printed order tickets, menu modifiers, inventory and owner tools, with hands-on setup from our team." />
-<meta name="twitter:image" content="https://www.sleetpos.com/assets/og-sleetpos.jpg" />
+<meta name="twitter:title" content="Features | SleetPOS" />
+<meta name="twitter:description" content="Explore SleetPOS checkout, dual pricing, labels, kitchen displays, inventory and staff tools." />
+<meta name="twitter:image" content="https://www.sleetpos.com/assets/store/share.jpg" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "SleetPOS Features — Checkout, Kitchen & Business Setup",
-  "description": "Explore SleetPOS checkout, kitchen displays, printed order tickets, menu modifiers, inventory and owner tools, with hands-on setup from our team.",
+  "name": "Features | SleetPOS",
+  "description": "Explore SleetPOS checkout, dual pricing, labels, kitchen displays, inventory and staff tools.",
   "url": "https://www.sleetpos.com/features",
   "about": {
     "@id": "https://www.sleetpos.com/#software"
@@ -62,352 +38,258 @@ function gtag_report_conversion(url) {
   }
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-<link rel="stylesheet" href="/assets/merchant.css" />
-<link rel="stylesheet" href="/assets/merchant-system.css" />
-<link rel="stylesheet" href="/assets/merchant-pages.css" />
-<script src="/assets/merchant-shell.js" defer></script>
+<link rel="preload" as="font" type="font/ttf" crossorigin href="/assets/counter/manrope.ttf">
+<link rel="stylesheet" href="/assets/sleet-loading.css">
 <meta name="google-site-verification" content="xqmrzdfFpGR3f4cwdjIoa0PygFE5FzW4LtJEWn3XnU0" />
-<script defer src="/_vercel/insights/script.js"></script>
-<link rel="stylesheet" href="/assets/services-nav.css" />
-<link rel="stylesheet" href="/assets/brand.css" />
+
+<script type="module" src="/assets/counter/feature-player.js"></script>
+<link rel="stylesheet" href="/assets/store/base.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<link rel="stylesheet" href="/assets/counter/feature-player.css">
+<script defer src="/assets/store/nav.js"></script>
+<link rel="stylesheet" href="/assets/store/choices.css">
+<script type="module" src="/assets/store/choices.js"></script>
 </head>
-<body class="merchant-subpage">
+<body class="merchant-store">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="shell header-inner">
-<a class="brand" href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></button>
-<nav id="site-nav" aria-label="Main navigation">
-<a href="/" data-main-tab="overview">Overview</a>
-<div class="services-menu">
-<button class="services-toggle" type="button" aria-expanded="false" aria-controls="services-panel">Products &amp; Services <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
-<div class="services-panel" id="services-panel" hidden>
-<a href="/features/"><strong>POS Systems</strong><span>Checkout, equipment &amp; kitchen displays</span></a>
-<a href="/websites/"><strong>Websites</strong><span>For cafés, shops &amp; other businesses</span></a>
-<a href="/store-signage/"><strong>Store Displays &amp; Signage</strong><span>Menu boards, light boxes &amp; shelving strips</span></a>
-</div></div>
-<a href="/#businesses">Your business</a><a href="/?view=pricing" data-main-tab="pricing">Pricing</a><a class="login-link" href="/login/">Log in</a><a class="button button-small" href="/book/">Book a demo</a>
-</nav>
-</div></header>
-<main id="main" class="subpage-main">
-
-<section class="page-intro" aria-labelledby="features-title">
-  <div class="shell">
-    <div class="section-label">Features</div>
-    <h1 id="features-title">From the counter to the kitchen.</h1>
-    <p class="lead">Explore checkout, menu options, kitchen screens and owner tools for cafés, delis, restaurants and retail businesses. Our team helps you get set up.</p>
-  </div>
-</section>
-
-<section class="lib" id="library">
-  <div class="shell">
-    <div class="lib-layout">
-      <nav class="lib-nav" aria-label="Feature groups">
-        <div class="lib-nav-label">Contents</div>
-        <a href="#g-register" data-g="g-register">At the register <span>05</span></a>
-        <a href="#g-food" data-g="g-food">Food &amp; drink <span>03</span></a>
-        <a href="#g-owner" data-g="g-owner">For the owner <span>07</span></a>
-        <a href="#g-staff" data-g="g-staff">For your staff <span>02</span></a>
-        <a href="#g-setup" data-g="g-setup">We set up your business <span>02</span></a>
-      </nav>
-      <div class="lib-main">
-      <section class="lib-group" id="g-register">
-        <h2>At the register</h2>
-        <p class="lib-note">The counter screen your cashier works on all day.</p>
-        <div class="lib-list">
-          <article class="ft" id="f-checkout">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-1">
-              <span class="ft-idx">01</span>
-              <span class="ft-txt"><span class="ft-name">Checkout and scanning</span><span class="ft-sum">Scan, tap or search — the ticket adds itself up</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-1" hidden><div><div class="ft-body">
-              <div><p>Scan an item, tap a product tile, or search by name. Deals, discounts and tax are applied as you go, so the total on the screen is always the total you charge.</p><ul><li>Barcode scanning straight into the ticket</li><li>Product tiles with pictures for anything without a barcode</li><li>Deals and discounts applied automatically</li></ul></div>
-              <div class="ft-media"><img src="/assets/current_register_cafe.webp" loading="lazy" alt="Current SleetPOS register with product tiles and an order in the cart" /></div>
-            </div></div></div>
-          </article>
-          <article class="ft" id="f-pricing">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-2">
-              <span class="ft-idx">02</span>
-              <span class="ft-txt"><span class="ft-name">Cash and card pricing</span><span class="ft-sum">Both prices on the shelf, on both screens, and on the receipt</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-2" hidden><div><div class="ft-body">
-              <div><p>Cash and card prices follow your store’s dual-pricing settings. Show both at checkout and print them on your shelf labels. Print updated labels after catalogue changes so your shelf prices stay current.</p><ul><li>Shelf labels with the item name, barcode and both prices</li><li>Print at the register, or send them from the dashboard or your phone</li><li>Reprint a whole shelf after a price change without retyping anything</li></ul></div>
-              <div class="ft-media">
-                <div class="ft-fig"><img src="/assets/shelf_after_1000.webp" loading="lazy" alt="Shelf labels showing a cash price and a card price for each item" /><div class="ft-cap">Printed shelf labels — cash and card price on every tag</div></div>
-                <div class="ft-fig"><img src="/assets/current_customer_cart.webp" loading="lazy" alt="Current customer display showing the cart, cash and card totals, and a latte promotion" /><div class="ft-cap">Cash and card totals alongside a featured offer</div></div>
-              </div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-3">
-              <span class="ft-idx">03</span>
-              <span class="ft-txt"><span class="ft-name">The customer-facing screen</span><span class="ft-sum">Your customer watches the sale build</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-3" hidden><div><div class="ft-body solo">
-              <div><p>The second screen shows the cart, the running total and both prices while you ring items up. Between sales it shows your own promotions.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-4">
-              <span class="ft-idx">04</span>
-              <span class="ft-txt"><span class="ft-name">Clocking in and out</span><span class="ft-sum">Staff start and end their shifts at the register</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-4" hidden><div><div class="ft-body solo">
-              <div><p>Each person clocks in at the register when they start and clocks out when they finish. The hours collect in one place, so you are not reading a paper sheet at the end of the week.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-5">
-              <span class="ft-idx">05</span>
-              <span class="ft-txt"><span class="ft-name">Shift and day reports</span><span class="ft-sum">What came in, and how it was paid</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-5" hidden><div><div class="ft-body solo">
-              <div><p>Close out a shift or a day and get the totals broken down by how customers paid, including refunds — printed at the counter or read later in the dashboard.</p></div>
-            </div></div></div>
-          </article>
+<header class="site-header">
+  <div class="mast shell">
+    <a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems">
+      <img src="/assets/sleet-mark.svg" width="418" height="480" alt="">
+      <span class="brand-type">SleetPOS</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation" id="main-links">
+      <a href="/#processing">Payments</a>
+      <a href="/features/" aria-current="page">Features</a>
+      <div class="site-more">
+        <button type="button" aria-expanded="false" aria-controls="more-links">More<svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="m1 1.5 5 5 5-5"/></svg></button>
+        <div id="more-links" hidden>
+          <a href="/?view=pricing" data-price-link>Get pricing</a>
+          <a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/support/">Support</a><a href="/partnerships/">Partnerships</a>
         </div>
-      </section>
-      <section class="lib-group" id="g-food">
-        <h2>Food &amp; drink</h2>
-        <p class="lib-note">Menu choices, kitchen screens and printed tickets for businesses that prepare orders.</p>
-        <div class="lib-list">
-          <article class="ft" id="f-kitchen-display">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-kitchen-display">
-              <span class="ft-idx">06</span>
-              <span class="ft-txt"><span class="ft-name">Kitchen display</span><span class="ft-sum">Paid menu orders and their choices on one kitchen screen</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-kitchen-display" hidden><div><div class="ft-body solo">
-              <div><p>With kitchen display mode enabled, completed menu orders appear on Sleet Kitchen with order numbers, quantities and selected modifiers. Your team can follow order timers, mark orders done and bring a completed order back from Past orders.</p><ul><li>New-order sounds and late-order alerts</li><li>A shared order board for your store</li><li>An optional printed customer pickup ticket alongside the kitchen display</li></ul></div>
-            </div></div></div>
-          </article>
-          <article class="ft" id="f-kitchen-tickets">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-kitchen-tickets">
-              <span class="ft-idx">07</span>
-              <span class="ft-txt"><span class="ft-name">Kitchen and pickup tickets</span><span class="ft-sum">Clear order details for prep and pickup</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-kitchen-tickets" hidden><div><div class="ft-body solo">
-              <div><p>Menu items can print a numbered pickup ticket after checkout. In dine-in mode, saving a table order prints a kitchen ticket for its new items on the register’s connected USB receipt printer.</p><ul><li>Item quantities and selected options on both ticket types</li><li>Table numbers and order notes on dine-in kitchen tickets</li><li>Pickup tickets with order numbers, without prices</li></ul></div>
-            </div></div></div>
-          </article>
-          <article class="ft" id="f-modifiers">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-modifiers">
-              <span class="ft-idx">08</span>
-              <span class="ft-txt"><span class="ft-name">Menu modifiers</span><span class="ft-sum">Sizes, milk choices, toppings and extras</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-modifiers" hidden><div><div class="ft-body solo">
-              <div><p>Build choices for each item, such as size, milk or toppings. Let the cashier choose one option or several, make a choice required, and add a price for extras where needed. The checkout total reflects the selected options.</p><p>For menu items, those choices also appear on the kitchen display or printed pickup ticket when that output is enabled.</p></div>
-            </div></div></div>
-          </article>
-        </div>
-      </section>
-      <section class="lib-group" id="g-owner">
-        <h2>For the owner</h2>
-        <p class="lib-note">The same store, from your phone or from any browser — whichever you have open.</p>
-        <div class="lib-list">
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-6">
-              <span class="ft-idx">09</span>
-              <span class="ft-txt"><span class="ft-where">Phone and dashboard</span><span class="ft-name">Sales history</span><span class="ft-sum">Every sale you have ever rung up, searchable</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-6" hidden><div><div class="ft-body solo">
-              <div><p>Look up any day, any register, any single ticket — what was on it, who rang it, how it was paid and whether any of it came back as a refund.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-7">
-              <span class="ft-idx">10</span>
-              <span class="ft-txt"><span class="ft-where">Phone and dashboard</span><span class="ft-name">What is selling</span><span class="ft-sum">Top sellers, slow movers, busiest hours</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-7" hidden><div><div class="ft-body">
-              <div><p>See which items are moving and which are sitting, how today compares to last week, and when your busy hours actually are — so you order and staff around what the store really does.</p></div>
-              <div class="ft-media"><img src="/assets/iphone_dashboard.webp" loading="lazy" alt="The SleetPOS app on an iPhone showing store totals" /></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-8">
-              <span class="ft-idx">11</span>
-              <span class="ft-txt"><span class="ft-where">Phone and dashboard</span><span class="ft-name">Invoice scanning</span><span class="ft-sum">Photograph an invoice, the products fill in</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-8" hidden><div><div class="ft-body solo">
-              <div><p>Take a picture of a supplier invoice with your phone, or upload it in the dashboard, and SleetPOS reads the lines — item, quantity and cost — then lines them up against the products you carry. You approve it before anything in your store changes. And it remembers your answers — match a supplier's line to your product once, and the next invoice from that supplier fills in on its own.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft" id="f-inventory">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-9">
-              <span class="ft-idx">12</span>
-              <span class="ft-txt"><span class="ft-where">Phone and dashboard</span><span class="ft-name">Products and inventory</span><span class="ft-sum">One product list behind every screen</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-9" hidden><div><div class="ft-body solo">
-              <div><p>Add products, set prices, and watch counts move as sales happen. Change something here and the register has it.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-10">
-              <span class="ft-idx">13</span>
-              <span class="ft-txt"><span class="ft-where">Phone and dashboard</span><span class="ft-name">Staff and permissions</span><span class="ft-sum">Who can do what, on the register and off it</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-10" hidden><div><div class="ft-body solo">
-              <div><p>Give each person their own login and decide what they can reach — the register, refunds, reports, or the dashboard itself.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-11">
-              <span class="ft-idx">14</span>
-              <span class="ft-txt"><span class="ft-where">Phone and dashboard</span><span class="ft-name">Wholesale accounts</span><span class="ft-sum">A second price list for the trade</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-11" hidden><div><div class="ft-body solo">
-              <div><p>Give wholesale customers their own pricing and account numbers, and keep those sales separate in your reports.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-12">
-              <span class="ft-idx">15</span>
-              <span class="ft-txt"><span class="ft-where">Phone and dashboard</span><span class="ft-name">Ordering and receiving</span><span class="ft-sum">Build an order from the shelf, check it in when it lands</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-12" hidden><div><div class="ft-body solo">
-              <div><p>Walk the aisle scanning what is low and the order builds itself, grouped by vendor. Save it as a draft or send it, then check the delivery in against it when it arrives. Creating an order is yours and your managers' — cashiers can help receive it.</p></div>
-            </div></div></div>
-          </article>
-        </div>
-      </section>
-      <section class="lib-group" id="g-staff">
-        <h2>For your staff</h2>
-        <p class="lib-note">What your team can do from their own phone, without reaching anything you would rather they did not.</p>
-        <div class="lib-list">
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-13">
-              <span class="ft-idx">16</span>
-              <span class="ft-txt"><span class="ft-where">Phone</span><span class="ft-name">Counting and receiving</span><span class="ft-sum">Scan a shelf to check it, check a delivery in</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-13" hidden><div><div class="ft-body solo">
-              <div><p>Your team point their phone at a barcode to pull the product up, check the count against the shelf and correct it on the spot. When a delivery arrives they can check it in against the order without walking back to the register.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-14">
-              <span class="ft-idx">17</span>
-              <span class="ft-txt"><span class="ft-where">Phone</span><span class="ft-name">Their own hours</span><span class="ft-sum">Each person can see their shift and their hours</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-14" hidden><div><div class="ft-body solo">
-              <div><p>Staff can see whether they are currently clocked in and look back at the shifts they have worked, without being able to see the rest of the store.</p></div>
-            </div></div></div>
-          </article>
-        </div>
-      </section>
-      <section class="lib-group" id="g-setup">
-        <h2>We set up your business</h2>
-        <p class="lib-note">Hands-on help with your products, your menu and the people who use the POS.</p>
-        <div class="lib-list">
-          <article class="ft" id="f-assisted-setup">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-assisted-setup">
-              <span class="ft-idx">18</span>
-              <span class="ft-txt"><span class="ft-name">Setup with your team</span><span class="ft-sum">We walk through the business with you and your employees</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-assisted-setup" hidden><div><div class="ft-body solo">
-              <div><p>We help build your product list, organize your menu choices and work through the register with your team. You bring the knowledge of your business; we help put it into SleetPOS and show your employees how to use it.</p></div>
-            </div></div></div>
-          </article>
-          <article class="ft" id="f-scan-setup">
-            <button class="ft-q" type="button" aria-expanded="false" aria-controls="ft-scan-setup">
-              <span class="ft-idx">19</span>
-              <span class="ft-txt"><span class="ft-name">Scan the product. Scan its price.</span><span class="ft-sum">Two scans capture a known item and its selling price</span></span>
-              <svg class="ft-plus" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="ft-a" id="ft-scan-setup" hidden><div><div class="ft-body solo">
-              <div><p>During assisted setup, we choose a category, scan the product barcode, then scan its price barcode. Recognized product details fill in; missing names can be added by voice or typed in.</p><p>We review the catalog together before importing it into your POS. Category choices carry forward as we work through the next items.</p></div>
-            </div></div></div>
-          </article>
-        </div>
-      </section>
       </div>
+      <a class="visit-mobile" href="/book/">Book a visit</a>
+      <a class="login-mobile" href="/login/">Log in</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="visit-wide" href="/book/">Book a visit</a>
+      <a class="login-wide" href="/login/">Log in</a>
+      <a class="book-link" href="/signup/">Sign up</a>
+      <button class="toggle-site" aria-label="Menu" aria-controls="main-links" aria-expanded="false" type="button"><i></i><i></i></button>
     </div>
   </div>
-</section>
+</header>
+<main id="main" class="showroom" data-videos="/assets/counter/features/" data-dept="register">
+  <section class="spotlight" aria-labelledby="feature-title">
+    <div class="shell feature-layout">
+      <div class="story" aria-live="polite" aria-atomic="true">
+        <h1 id="feature-title">Scan to cart.</h1>
+        <p id="feature-desc">Scan an item to add its photo, name and price to the cart.</p>
+        <div class="story-actions">
+          <button type="button" class="learn" aria-haspopup="dialog">How it works <span aria-hidden="true">+</span></button>
+          <a class="other-view" hidden><svg width="12" height="14" viewBox="0 0 14 16" aria-hidden="true"><path d="M2 1.7Q2 .5 3.2 1.25L13 7.3Q14 8 13 8.7L3.2 14.75Q2 15.5 2 14.3Z" fill="currentColor"/></svg><span></span></a>
+        </div>
+        <small id="feature-note" hidden></small>
+      </div>
+      <figure class="player" data-state="Play" data-clip="checkout">
+<div class="feature-frame">
+<video muted playsinline preload="none" poster="/assets/store/scan.webp" aria-label="Checkout and scanning"></video>
+<button type="button" class="blocked" hidden>Play video</button>
+</div>
+<div class="media-bar">
+<button type="button" data-step="-1" aria-label="Previous feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M18 5 8 12l10 7Z"/></svg></button>
+<button data-play type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true">
+<path class="ico-play" d="M6 4.5 20 12 6 19.5Z"/><path class="ico-pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/><path class="ico-replay" d="M5 8a8.3 8.3 0 1 1-1 6M5 3v5h5"/></svg></button>
+<button type="button" data-step="1" aria-label="Next feature"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M6 5l10 7-10 7Z"/></svg></button>
+<input type="range" min="0" max="1000" step="1" value="0" aria-label="Video position">
+<button data-full type="button" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></button>
+</div>
 
-<section class="closing-section"><div class="shell"><div><h2>Want this in your store?</h2><p>Sign up in about a minute. We set everything up and you ring your first sale.</p></div><a href="/signup/" class="button button-white">Sign up</a></div></section>
+</figure>
 
-
+    </div>
+  </section>
+  <section class="shell library" aria-labelledby="library-title">
+    <div class="shelf-top">
+      <h2 id="library-title">Explore features</h2>
+      <nav aria-label="Feature groups" class="feature-groups"><a data-group="register" href="#f-checkout" aria-current="true">Checkout</a>
+<a data-group="customers" href="#f-apple-wallet">Rewards</a>
+<a data-group="ads" href="#f-lemon">Display ads</a>
+<a data-group="labels" href="#f-shelf-label">Labels</a>
+<a data-group="food" href="#f-modifiers">Kitchen</a>
+<a data-group="owner" href="#f-inventory">Inventory</a>
+<a data-group="reports" href="#f-reports">Sales</a>
+<a data-group="staff" href="#f-clock">Staff</a>
+</nav>
+    </div>
+    <div class="feature-choices"><div class="choices" data-choices="register" aria-label="Checkout" role="group">
+<a class="feature-choice" data-key="checkout" href="#f-checkout" aria-current="true" data-title="Scan to cart." data-desc="Scan an item to add its photo, name and price to the cart.">
+  <span class="indicator"><img src="/assets/store/scan.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Barcode scanning<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="checkout" data-note=""><div><p>Scan an item, tap a product tile, or search by name. The total updates as you add items, apply discounts and calculate tax.</p><ul><li>Barcode scanning straight into the ticket</li><li>Product tiles with pictures for anything without a barcode</li><li>Deals and discounts applied automatically</li></ul></div></template>
+<a class="feature-choice" data-key="pricing" href="#f-pricing" data-title="Cash or card." data-desc="Show both prices for every item and the total for each way to pay.">
+  <span class="indicator"><img src="/assets/counter/features/pricing.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Dual pricing<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="pricing" data-note=""><div><p>Cash and card prices follow your store’s dual-pricing settings. Show both at checkout and print them on your shelf labels. Print updated labels after catalogue changes so your shelf prices stay current.</p><ul><li>Shelf labels with the item name, barcode and both prices</li><li>Print at the register, or send them from the dashboard or your phone</li><li>Reprint a whole shelf after a price change without retyping anything</li></ul></div></template>
+<a class="feature-choice" data-key="customer" href="#f-customer" data-title="Customer display." data-desc="Customers can follow the order as each item rings up.">
+  <span class="indicator"><img src="/assets/store/buyer.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Customer display<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="customer" data-note=""><div><p>The second screen shows the cart, the running total and both prices. Run your own ads beside the cart and between sales. <a href="#f-ads">Watch the ad demo</a>.</p></div></template>
+<a class="feature-choice" data-key="wholesale" href="#f-wholesale" data-title="Wholesale pricing." data-desc="Select a business account to apply its prices at checkout.">
+  <span class="indicator"><img src="/assets/counter/features/wholesale.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Wholesale accounts<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="wholesale" data-note=""><div><p>Give wholesale customers their own pricing and account numbers, and keep those sales separate in your reports.</p></div></template>
+</div>
+<div class="choices" data-choices="customers" aria-label="Rewards" role="group" hidden>
+<a class="feature-choice" data-key="apple-wallet" href="#f-apple-wallet" data-title="Apple Wallet." data-phone="apple-phone" data-desc="Alex earns 15 points at Grove Market. The pass updates from 120 to 135 points.">
+  <span class="indicator"><img src="/assets/counter/features/apple-wallet.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Apple Wallet<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="apple-wallet" data-note=""><p>Members can save your rewards pass to Apple Wallet on their iPhone. Scan the code on the pass to find their account. When they earn points, the balance updates on the pass.</p></template>
+<a class="feature-choice" data-key="google-wallet" href="#f-google-wallet" data-title="Google Wallet." data-phone="google-phone" data-desc="Alex earns 8 points at Daybreak Café. The pass updates from 74 to 82 points.">
+  <span class="indicator"><img src="/assets/counter/features/google-wallet.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Google Wallet<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="google-wallet" data-note=""><p>Members can save your rewards pass to Google Wallet on Android. Scan the code at checkout to find their account. The pass shows their updated points after a qualifying purchase.</p></template>
+<a class="feature-choice" data-key="wallet" href="#f-wallet" data-title="Your own passes." data-desc="Use your logo, colors and artwork on both Apple Wallet and Google Wallet passes.">
+  <span class="indicator"><img src="/assets/counter/features/wallet.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Store branding<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="wallet" data-note=""><p>Make the pass recognizable at a glance. Each member gets their own code and balance, whether they shop with an iPhone or Android phone.</p></template>
+</div>
+<div class="choices" data-choices="ads" aria-label="Display ads" role="group" hidden>
+<a class="feature-choice" data-key="lemon" href="#f-lemon" data-title="Your ads at your checkout." data-desc="Play a full-screen video on the customer display while the register is idle.">
+  <template data-heading><strong>Your</strong> ads at <span><strong>your</strong> checkout.</span></template>
+  <span class="indicator"><img src="/assets/counter/features/lemon.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Lemon water<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="lemon" data-note=""><p>Add your videos and images to the customer display playlist. Choose the order and schedule for each promotion.</p></template>
+<a class="feature-choice" data-key="lunch" href="#f-lunch" data-title="Your playlist." data-desc="Show a different promotion for the time of day or a specific date range.">
+  <span class="indicator"><img src="/assets/counter/features/lunch.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Lunch special<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="lunch" data-note=""><p>Choose which videos run between sales and which offers appear beside the cart. Pause a promotion without removing it from your playlist.</p></template>
+<a class="feature-choice" data-key="ads" href="#f-ads" data-title="$1,050 more in your pocket!" data-desc="30-day example · 10 extra lattes a day. After added costs, before tax.">
+  <template data-heading><strong>$1,050</strong> more <span>in your pocket!</span></template>
+  <span class="indicator"><img src="/assets/counter/features/ads.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Holiday café<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="ads" data-note=""></template>
+</div>
+<div class="choices" data-choices="labels" aria-label="Labels" role="group" hidden>
+<a class="feature-choice" data-key="shelf-label" href="#f-shelf-label" data-title="Scan. Print. Peel." data-desc="Scan a barcode and print both prices on one shelf label.">
+  <span class="indicator"><img src="/assets/counter/features/shelf-label.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Shelf labels<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="shelf-label" data-note="Printer model may vary."><p>In Shelf labels, choose Scan and turn on Print each scan. The example shows the item, barcode and both prices on one 2.25 × 1.25 inch label.</p></template>
+<a class="feature-choice" data-key="nutrition" href="#f-nutrition" data-title="Nutrition labels." data-desc="Preview ingredients, allergens and serving sizes on a 3 × 6 inch label.">
+  <span class="indicator"><img src="/assets/counter/features/nutrition.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Nutrition labels<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="nutrition" data-note="Design preview · Printer model may vary."><p>The granola artwork uses fictional nutrition values for this preview. The 3 × 6 inch size would require a custom label format.</p></template>
+<a class="feature-choice" data-key="sign" href="#f-sign" data-title="Price signs." data-desc="Preview cash and card prices side by side on a 3 × 2 inch sign.">
+  <span class="indicator"><img src="/assets/counter/features/sign.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Price signs<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="sign" data-note="Design preview · Printer model may vary."><p>This proposed sign puts the product name, size, two prices and barcode on one label. The 3 × 2 inch size would require a custom label format.</p></template>
+</div>
+<div class="choices" data-choices="food" aria-label="Kitchen" role="group" hidden>
+<a class="feature-choice" data-key="modifiers" href="#f-modifiers" data-title="Make it a large." data-desc="Choose a size and milk. The price updates with each tap.">
+  <span class="indicator"><img src="/assets/counter/features/modifiers.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Menu modifiers<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="modifiers" data-note=""><div><p>Add a photo to each option in the dashboard. Make a choice required, allow one or several selections, and set a price for extras. The kitchen sees the selected options under each item.</p></div></template>
+<a class="feature-choice" data-key="kitchen-display" href="#f-kitchen-display" data-title="Sleet Kitchen." data-desc="See each order and its modifiers on a dedicated kitchen screen. Tap a ticket when it’s ready.">
+  <span class="indicator"><img src="/assets/counter/features/kitchen-display.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Kitchen display<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="kitchen-display" data-note=""><div><p>Order numbers and timers help the kitchen track what’s next. Tap an order to clear it, use Undo to bring it right back, or reopen it from Past orders.</p></div></template>
+<a class="feature-choice" data-key="kitchen-tickets" href="#f-kitchen-tickets" data-title="Prep and pickup tickets." data-desc="Print table numbers and modifiers for the kitchen, or an order number for pickup.">
+  <span class="indicator"><img src="/assets/counter/features/kitchen-tickets.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Kitchen tickets<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="kitchen-tickets" data-note=""><div><p>Save a table order to print the table number, new items, modifiers and notes in the kitchen. For pickup, the customer gets a numbered ticket after checkout.</p></div></template>
+</div>
+<div class="choices" data-choices="owner" aria-label="Inventory" role="group" hidden>
+<a class="feature-choice" data-key="inventory" href="#f-inventory" data-title="Product catalog." data-desc="Change prices and check stock in your dashboard.">
+  <span class="indicator"><img src="/assets/counter/features/inventory.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Product catalog<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="inventory" data-note=""><div><p>Find a product in Inventory Manager, edit its selling price and save. The updated price appears in the product list.</p></div></template>
+<a class="feature-choice" data-key="invoices" href="#f-invoices" data-title="Scan invoices by phone." data-desc="Photograph a supplier invoice and review the matched products and costs.">
+  <span class="indicator"><img src="/assets/counter/features/invoices.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Invoice scanning<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="invoices" data-note=""><div><p>Check the quantities, costs and matches before you apply the invoice. You can also add the items to stock.</p></div></template>
+<a class="feature-choice" data-key="receiving" href="#f-receiving" data-title="Check in a delivery." data-desc="Scan what arrived with your phone and compare it with the order.">
+  <span class="indicator"><img src="/assets/counter/features/receiving.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Receiving<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="receiving" data-note=""><div><p>Review the quantities received for each item. Save the delivery to add those units to stock.</p></div></template>
+<a class="feature-choice" data-key="counting" href="#f-counting" data-title="Count stock by phone." data-desc="Scan once to check the count. Scan again to adjust it.">
+  <span class="indicator"><img src="/assets/counter/features/counting.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Stock counts<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="counting" data-note=""><div><p>Compare the count on your phone with what’s on the shelf. Review your changes before you save.</p></div></template>
+</div>
+<div class="choices" data-choices="reports" aria-label="Sales" role="group" hidden>
+<a class="feature-choice" data-key="reports" href="#f-reports" data-title="Daily report." data-desc="See how customers paid and how much each person sold on this register.">
+  <span class="indicator"><img src="/assets/counter/features/reports.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Daily reports<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="reports" data-note=""><div><p>Review sales by payment method and team member in the register’s Daily Report.</p></div></template>
+<a class="feature-choice" data-key="sales" href="#f-sales" data-title="Find a sale." data-desc="Enter the last four digits of a card to find the receipt.">
+  <span class="indicator"><img src="/assets/counter/features/sales.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Sales history<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="sales" data-note=""><div><p>Open the sale in Sales History to see each item, the payment method and who rang it up.</p></div></template>
+<a class="feature-choice" data-key="sellers" href="#f-sellers" data-title="Top sellers." data-desc="Rank products by units sold, revenue or profit.">
+  <span class="indicator"><img src="/assets/counter/features/sellers.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Top sellers<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="sellers" data-note=""><div><p>Open Product Performance and change the sort order to compare your highest earners with your most popular items.</p></div></template>
+</div>
+<div class="choices" data-choices="staff" aria-label="Staff" role="group" hidden>
+<a class="feature-choice" data-key="clock" href="#f-clock" data-title="Clock in at the register." data-desc="Start or end a shift with a personal PIN.">
+  <span class="indicator"><img src="/assets/counter/features/clock.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Time clock<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="clock" data-note=""><div><p>Team members enter their PIN to clock in or out and see their hours for the week.</p></div></template>
+<a class="feature-choice" data-key="hours" href="#f-hours" data-title="See exact shift times." data-desc="Check when each shift started and how long it lasted, right from your phone.">
+  <span class="indicator"><img src="/assets/counter/features/hours.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Shift history<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="hours" data-note=""><div><p>See who’s currently clocked in and how long they’ve been working. Past shifts show the start time and duration.</p></div></template>
+<a class="feature-choice" data-key="permissions" href="#f-permissions" data-title="Who can give refunds?" data-desc="Choose when cashiers need a manager’s PIN for refunds and voids.">
+  <span class="indicator"><img src="/assets/counter/features/permissions.webp" alt="" width="1600" height="900" loading="lazy"></span>
+  <span class="choice-name">Permissions<span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86L21 11.14a1 1 0 0 1 0 1.72l-13.5 7.5a1 1 0 0 1-1.5-.86z"/></svg></span></span>
+</a>
+<template data-copy="permissions" data-note=""><div><p>In Team, open Permissions and choose Cashiers or Managers. For refunds and voids, select Allowed, Ask for manager PIN or Off, then save.</p></div></template>
+</div>
+</div>
+  </section>
+  <dialog id="feature-info" aria-labelledby="detail-title">
+    <button type="button" class="dismiss" aria-label="Close details">×</button>
+    <h2 id="detail-title"></h2><div class="feature-copy"></div>
+    <div class="info-actions"><a class="button" href="/book/">Book a visit</a><a href="/?view=pricing">Get pricing</a></div>
+  </dialog>
+  <noscript><p class="shell">Enable JavaScript to switch demos or <a href="/assets/counter/features/checkout.mp4">watch the checkout video</a>.</p></noscript>
 </main>
-<footer class="site-footer"><div class="shell footer-top"><div class="footer-brand"><a href="/" aria-label="SleetPOS home"><span class="sleet-wordmark" role="img" aria-label="SleetPOS"><img src="/assets/sleet-mark.png" width="30" height="34" alt="" /><span aria-hidden="true">SleetPOS</span></span></a><p>POS and business software<br />by Sleet Systems, New York.</p></div><div><h3>Products &amp; Services</h3><a href="/websites/">Websites</a><a href="/store-signage/">Store Displays &amp; Signage</a><a href="/#dual-price-labels">Dual-price labels</a><a href="/#difference">Why SleetPOS</a><a href="/#customer-promotions">Customer promotions</a><a href="/#product-views">Product views</a><a href="/features/">POS features</a><a href="/#food-service">Kitchen &amp; menus</a><a href="/#store-setup">Store setup</a><a href="/#compare">Compare POS systems</a><a href="/#businesses">Your business</a><a href="/?view=pricing">Pricing</a></div><div><h3>Let’s talk</h3><a href="/book/">Book a demo</a><a href="/support">Support</a><a href="/partnerships/">Partnerships</a><a href="mailto:support@sleetsystems.com">Email our team</a></div><div><h3>Your account</h3><a href="/login/">Log in</a><a href="/signup/">Sign up</a><a href="https://sleetsystems.com/">About Sleet Systems</a></div></div><div class="shell footer-bottom"><p>© 2026 Sleet Systems Inc.</p><div><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div></div></footer>
-<script>
-(() => {
-  const links = [...document.querySelectorAll('.lib-nav a')];
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        links.forEach(link => {
-          const current = link.dataset.g === entry.target.id;
-          link.classList.toggle('on', current);
-          if (current) link.setAttribute('aria-current', 'location');
-          else link.removeAttribute('aria-current');
-        });
-      });
-    }, { rootMargin: '-20% 0px -70% 0px' });
-    document.querySelectorAll('.lib-group').forEach(group => observer.observe(group));
-  }
-  const rows = [...document.querySelectorAll('.ft')];
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  rows.forEach(row => {
-    const button = row.querySelector('.ft-q');
-    button.addEventListener('click', () => {
-      const wasOpen = row.classList.contains('open');
-      rows.forEach(other => {
-        other.classList.remove('open');
-        other.querySelector('.ft-q').setAttribute('aria-expanded', 'false');
-        other.querySelector('.ft-a').hidden = true;
-        other.querySelector('video')?.pause();
-      });
-      if (wasOpen) return;
-      row.classList.add('open');
-      button.setAttribute('aria-expanded', 'true');
-      row.querySelector('.ft-a').hidden = false;
-      const slot = row.querySelector('.ft-media[data-video]');
-      if (slot && !slot.dataset.loaded) {
-        slot.dataset.loaded = '1';
-        const video = document.createElement('video');
-        video.src = slot.dataset.video;
-        if (slot.dataset.poster) video.poster = slot.dataset.poster;
-        video.controls = true;
-        video.muted = true;
-        video.playsInline = true;
-        video.preload = 'metadata';
-        video.setAttribute('aria-label', row.querySelector('.ft-name').textContent + ' demonstration');
-        slot.appendChild(video);
-      }
-      if (!reducedMotion.matches) row.querySelector('video')?.play().catch(() => {});
-    });
-  });
-  const openLinkedFeature = () => {
-    const row = location.hash && document.getElementById(location.hash.slice(1));
-    if (!row || !row.classList.contains('ft')) return;
-    if (!row.classList.contains('open')) row.querySelector('.ft-q').click();
-    row.scrollIntoView({ block: 'start' });
-  };
-  window.addEventListener('hashchange', openLinkedFeature);
-  openLinkedFeature();
-})();
-</script>
+<footer class="site-footer">
+  <div class="shell">
+    <div class="store-map">
+      <div><a class="sleet-brand" href="/" aria-label="SleetPOS home, powered by Sleet Systems"><img src="/assets/sleet-mark.svg" width="33" height="38" alt=""><span class="footer-name">SleetPOS<small>Powered by Sleet Systems</small></span></a><a href="tel:+19149242638">914-924-2638</a></div>
+      <div><h2>Products</h2><a href="/#processing">Payments</a><a href="/features/">POS features</a><a href="/?view=pricing">Get pricing</a></div>
+      <div><h2>Services</h2><a href="/websites/">Websites</a><a href="/store-signage/">Store signage</a><a href="/partnerships/">Partnerships</a></div>
+      <div><h2>Get in touch</h2><a href="/book/">Book a visit</a><a href="mailto:sales@sleetsystems.com">Contact sales</a><a href="/support/">Support</a></div>
+      <div><h2>Account</h2><a href="/login/">Log in</a><a href="/signup/">Sign up</a></div>
+    </div>
+    <div class="fine"><a href="https://sleetsystems.com/">© 2026 Sleet Systems Inc.</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><button type="button" data-cookie-choices>Cookie choices</button></div>
+  </div>
+</footer>
 </body>
 </html>

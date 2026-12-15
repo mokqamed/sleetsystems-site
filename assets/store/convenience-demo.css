@@ -1,0 +1,37 @@
+/* Project the native customer screen onto the stand. The idle movie always
+   keeps the full display width, even while the checkout layer slides in. */
+#business-demo .ad-screen{
+  left:9.99%;width:80.02%;top:3.71%;height:49.87%;background:#0b2440;
+  transform:perspective(319cqw) rotateX(16deg);color:#151e24
+}
+#business-demo .ad-screen video,
+#business-demo .ad-screen.selling video{
+  position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;
+  transition:none
+}
+.ad-screen .checkout-view{
+  position:absolute;inset:0;background:#fff;display:grid;
+  grid-template-columns:560fr 806fr;overflow:hidden;
+  visibility:hidden;opacity:0;pointer-events:none
+}
+.ad-screen .checkout-view svg{width:100%;height:100%;display:block;min-width:0}
+.ad-screen .checkout-view .sale-preview{
+  position:static;transform:none;background:white;color:#0e0f12;
+  padding:0;font-family:TestStore,Arial,sans-serif;border-right:1px solid #e2e6e9
+}
+.ad-screen.selling .checkout-view{visibility:visible;opacity:1}
+.ad-screen .lemon-product{filter:drop-shadow(-12px 20px 15px #0a437345)}
+.ad-screen .ad-play{
+  position:absolute;bottom:4%;right:2%;width:max(6cqw,28px);aspect-ratio:1;display:grid;place-items:center;
+  border-radius:50%;color:white;background:#0b253bcc
+}
+.ad-play::after{content:"";width:26%;height:32%;border-inline:.58cqw solid currentColor;box-sizing:border-box}
+.ad-play:not([data-state=Pause])::after{width:34%;height:40%;border:0;background:white;clip-path:polygon(13% 0,100% 50%,13% 100%)}
+@media(prefers-reduced-motion:no-preference){
+  .ad-screen .checkout-view{transition:opacity .27s,visibility 0s .27s}
+  .ad-screen.selling .checkout-view{transition-delay:0s}
+  .ad-screen.selling .sale-preview{animation:order-sheet .46s cubic-bezier(.16,.78,.2,1)}
+  .ad-screen.selling .lemon-product{animation:offer-arrives .64s .06s cubic-bezier(.15,.85,.26,1.1) backwards;transform-origin:75% 55%}
+  @keyframes order-sheet{from{transform:translateX(-28%);opacity:0}}
+  @keyframes offer-arrives{from{transform:translateY(12%) rotate(-13deg);opacity:0}}
+}

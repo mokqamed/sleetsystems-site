@@ -1,13 +1,15 @@
-/* One opening per tab session, only while the first page's visible content is slow. */
+/* One opening per tab. An explicit homepage refresh also replays the signature. */
 (() => {
   'use strict';
   const key = 'sleet.website-opening.v1';
   const threshold = 600;
   const deadline = 8000;
   const navigation = performance.getEntriesByType('navigation')[0];
-  if (navigation && navigation.type !== 'navigate') return;
+  const storefront = document.documentElement.hasAttribute?.('data-storefront');
+  const replay = storefront && navigation?.type === 'reload';
+  if (navigation && navigation.type !== 'navigate' && !replay) return;
   try {
-    if (sessionStorage.getItem(key)) return;
+    if (!replay && sessionStorage.getItem(key)) return;
     // A fast first visit counts too: later page changes must not introduce a splash.
     sessionStorage.setItem(key, '1');
   } catch (_) {
@@ -15,6 +17,8 @@
     return;
   }
   if (document.readyState === 'complete' || performance.now() >= deadline) return;
+
+  if (storefront) return storefrontOpening();
 
   let finished = false;
   let overlay;
@@ -82,4 +86,63 @@
   listen(document, 'visibilitychange', () => { if (document.hidden) finish(); });
   if (document.readyState === 'loading') listen(document, 'DOMContentLoaded', checkContent);
   else checkContent();
+
+  // The storefront shares one mark between the opening and the masthead.
+  // Its arrival is skippable, and never waits for WebGL, video, or analytics.
+  function storefrontOpening() {
+    const root = document.documentElement;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    if (location.hash || new URLSearchParams(location.search).get('view') === 'pricing' ||
+        reduced.matches || document.hidden || window.scrollY ||
+        performance.getEntriesByType('paint').some(entry => entry.name === 'first-contentful-paint')) return;
+
+    const events = new AbortController();
+    const on = (target, type, fn) => target.addEventListener(type, fn, {passive:true, signal:events.signal});
+    function reveal() {
+      document.dispatchEvent(new Event('sleet:reveal'));
+    }
+    let doneTimer;
+    function end() {
+      if (events.signal.aborted) return;
+      events.abort();
+      clearTimeout(doneTimer);
+      if (!root.classList.contains('landing')) reveal();
+      root.classList.remove('arriving', 'landing', 'landed');
+      root.classList.add('signed');
+    }
+    function dock() {
+      if (events.signal.aborted) return;
+      const mark = document.querySelector('.mast .sleet-brand img');
+      const crystal = document.querySelector('#sleet-arrival .crystal');
+      if (!mark?.naturalWidth || !crystal || window.scrollY) return end();
+      const to = mark.getBoundingClientRect(), from = crystal.getBoundingClientRect();
+      if (!to.width || !from.width) return end();
+      crystal.style.setProperty('--dock-x', (to.left + to.width/2 - from.left - from.width/2) + 'px');
+      crystal.style.setProperty('--dock-y', (to.top + to.height/2 - from.top - from.height/2) + 'px');
+      crystal.style.setProperty('--dock-scale', to.width / from.width);
+      root.classList.add('landing');
+      reveal();
+      on(crystal, 'animationend', e => {
+        if (e.animationName === 'dock-mark') root.classList.add('landed');
+      });
+      clearTimeout(doneTimer);
+      doneTimer = setTimeout(end, 910);
+    }
+    function prepare() {
+      const image = document.querySelector('.mast .sleet-brand img');
+      const poster = document.querySelector('#turntable .poster');
+      if (!image || !poster || events.signal.aborted) return end();
+      // Hold the finished mark only if the first image is still arriving.
+      const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+      const ready = Promise.allSettled([image.decode?.(), poster.decode?.(), document.fonts?.ready]);
+      Promise.all([delay(640), Promise.race([ready, delay(1300)])]).then(dock, end);
+    }
+    on(reduced, 'change', end);
+    on(document, 'visibilitychange', end);
+    for (const type of ['pointerdown','keydown','scroll','resize','pagehide','hashchange','focusin']) on(window,type,end);
+    doneTimer = setTimeout(end, 2450);
+    root.classList.add('arriving');
+    if (document.readyState === 'loading') on(document, 'DOMContentLoaded', prepare);
+    else prepare();
+  }
 })();

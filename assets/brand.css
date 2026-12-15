@@ -26,3 +26,21 @@
   .sleet-wordmark { font-size: 27px; gap: 8px; }
   .sleet-wordmark img, .footer-brand .sleet-wordmark img { width: 28px; height: 32px; }
 }
+
+/* One centered signature across SleetPOS marketing and company policy headers. */
+.mast .sleet-brand,
+header .logo .sleet-wordmark {
+  gap: 8px;
+  min-height: 44px;
+  font: 550 24px/1 Manrope, sans-serif;
+  letter-spacing: -.046em;
+  color: #0c2132;
+}
+.mast .sleet-brand img,
+header .logo .sleet-wordmark img { width: 28px; height: auto; flex: none; }
+@media (max-width: 800px) {
+  .mast .sleet-brand,
+  header .logo .sleet-wordmark { gap: 7px; font-size: 21px; }
+  .mast .sleet-brand img,
+  header .logo .sleet-wordmark img { width: 24px; }
+}
